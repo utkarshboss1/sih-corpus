@@ -1,0 +1,169 @@
+Title: RSPC
+URL: http://rspc.iiitdmj.ac.in/pub2015.php?pid=3
+Category: scholarships/financial-aid
+Status: historical
+
+RSPC
+About
+People
+Call for Proposals
+Project & Patents
+Publications
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+2010
+2009
+2008
+2007
+Conference/Seminar
+Research Facilities
+Students Corner
+Travel Grants
+Fellowships
+Home
+Back
+Quick Links
+Industry Collaboration
+Research Projects
+Patents
+Short Term Courses
+General Information
+Gallery
+Publication 2015
+Patel, Divyansh and Tandon, Puneet, Experimental investigations of thermally enhanced abrasive water jet machining of hard-to-machine materials, CIRP Journal of Machining Science and Technology (2015), Vol. 10, pp. 92-101.
+Gupta, T.V.K.,Ramkumar J.,Tandon, Puneet, and Vyas, N.S., Application of Artificial Neural Networks in Abrasive Water Jet Milling, Procedia CIRP (2015), Vol. 37, pp. 225-229.
+Goel, V.K., Khanduja, D., Garg, T.K. & Tandon Puneet, Computational Support in Design and Fabrication of Traditional Indian Jewellery, Computer Aided Design & Applications (2015), Vol. 12/4.
+Tiwari, Varun, Jain, P.K. and Tandon, Puneet, Design decision automation support through knowledge template CAD model, Computer Aided Design & Applications, Vol. 12/ 1, pp.	96-103.
+Gupta, Vikas and Tandon, Puneet, Heterogeneous object modeling with geometric references, Computer Aided Design (2015),	Vol. 62, pp. 236-247.
+Kumar, Vimlesh, Sambhav, Kumar, and Tandon, Puneet,  Force Modeling in Ball-end Milling and its Application to Sculptured Surface Machining, Journal of Material Science and Mechanical Engineering (JMSME) (2015), Vol. 2/6, pp. 4-8.
+Shrivastava, Parnika and Tandon, Puneet, Investigation of the effect of grain size on forming forces in Single Point Incremental Sheet Forming, Procedia Manufacturing (2015), Vol. 2, pp. 41-45.
+Kumar, Narendra, Shiakh, Saquib, Jain, P.K. and Tandon, Puneet, Effect of fractal curve based toolpath on part strength in fused deposition modelling, Int. J. Rapid Manufacturing (2015), Vol. 5/2, pp. 186-198.
+Rai Preeti and Khanna Pritee, An illumination, expression, and noise invariant Gender Classifier using Two-Directional 2DPCA on real Gabor space, Journal of Visual Language and Computing (2015), Vol. 26, pp. 15-28.
+Gupta Nidhi and Khanna Pritee, A Fast and Efficient Computer Aided Diagnostic System to Detect Tumor from Brain Magnetic Resonance Imaging, International Journal of Imaging System and Technology (2015), Vol. 25(2), pp. 123-130.
+Pandey S., Khanna Pritee, and Yokota H. , An effective use of adaptive combination of visual features to retrieve image semantics from a hierarchical image database, Journal of Visual Communication and Image Representation (2015), Vol. 30(5), pp. 136-152.
+Kaur Harkeerat and Khanna Pritee, Gaussian Random Projection based Non-invertible Cancelable Biometric Templates, Procedia Computer Science (2015), Vol. 54, pp. 661-670.
+Kaur Harkeerat and Khanna Pritee, Biometric Template Protection using Cancelable Biometrics and Visual Cryptography Techniques, Multimedia Tools and Applications (2015).
+Tamrakar Deepti, Khanna Pritee, Noise and rotation invariant RDF descriptor for palmprint identification, Multimedia Tools and Applications (2015).
+Tamrakar Deepti and Khanna Pritee, Occlusion Invariant Palmprint Recognition with ULBP Histograms, Procedia Computer Science (2015), Vol. 54, pp. 491-500.
+Sharma Shubhi and Khanna Pritee, Computer-Aided Diagnosis of Malignant Mammograms using Zernike Moments and SVM, Journal of Digital Imaging (2015), Vol. 28(1), pp. 77-99.
+Kane Lalit and Khanna Pritee, A framework for live and cross platform fingerspelling recognition using modified shape matrix variants on depth silhouettes, Computer Vision and Image Understanding (2015), Vol. 141, pp. 138-151.
+Tamrakar Deepti, Khanna Pritee, Palmprint Verification with XOR-SUM Code, Signal, Image and Video Processing (2015), Vol. 9(3), pp. 535-542.
+Tamrakar Deept and Khanna Pritee, Blur and occlusion invariant palmprint recognition with block-wise local phase quantization histogram, Journal of Electronic Imaging (2015), Vol. 24(4).
+Pandey S. and Khanna Pritee, Modifying Eigen Vectors Arrangement to Better Represent Images in Low Dimension, Procedia Computer Science (2015), Vol. 54, pp. 683-689.
+Deepak Kumar Jha, Bhupendra Gupta & Subir Singh Lamba, L2-norm-based prior for haze-removal from single image, IET (2015).
+Lokendra Balyan & Subir Singh Lamba, Rate of convergence esti- mates for second order elliptic eigenvalue problems on polygonal domains using spectral element methods, Journal of Numerical Analysis, Indus- trial and Applied Mathematics (2015).
+Achin Srivastav and Sunil Agrawal, On single item time weighted mixture inventory models with independent stochastic lead times, International Journal of Services and Operations Management (2015), Vol. 22/1, pp. 101-121.
+Achin Srivastav and Sunil Agrawal, Multi-objective optimization of a mixture inventory system using a MOPSO-TOPSIS hybrid approach, Transactions of the Institute of Measurement and Control (2015).
+Mayank Tiwari, Bhupendra Gupta & Manish Shrivastava,	High Speed Quantile Based Histogram Equalization for Brightness Preservation and Contrast Enhancement, IET Image Processing (2015), Vol. 9(1), pp. 80-89.
+Bhupendra Gupta, Jyoti Pandey,	Non-existence of Isolated Nodes in Secure Wireless Sensor Network, Wireless Personal Communications (2015), Vol. 85(3), pp. 1367-1380.
+V Vakharia, VK Gupta, PK Kankar, Ball Bearing Fault Diagnosis Using Supervised and Unsupervised Machine Learning Methods, International Journal of Acoustics and Vibrations (2015), Vol. 20 (4), pp. 244-250.
+V Vakharia, VK Gupta, PK Kankar, A multiscale permutation entropy based approach to select wavelet for fault diagnosis of ball bearings, Journal of Vibration and Control (2015), Vol. 21(16), pp. 3123-3131.
+R Tiwari, VK Gupta, PK Kankar, Bearing fault diagnosis based on multi-scale permutation entropy and adaptive neuro fuzzy classifier, Journal of Vibration and Control (2015), Vol. 21(3), pp. 461-467.
+Ankur Baruah, Tanuja Sheorey and Vijay K. Gupta, Model based design of a parallel HEV, Int. Journal of Research and Scientific Innovation (2015), Vol. III(1), pp. 59-66.
+Swapnil Nema and Prabin K.Padhy, Identification of two-input two-output process using state-space analysis	IET Control Theory & Applications (2015), pp. 2029-2038.
+K. K.Soundra Pandian and K. C. Ray, Five Decade Evolution of Feedback Shift Register: Algorithms, Architectures and Applications, Int. J. of Communication Networks and Distributed Systems (2015), Vol. 15/(2/3), pp. 279 – 312.
+K. K.Soundra Pandian and K. C. Ray, Non-singular sequence folding-based pseudorandom key generation algorithm for cryptographic processor, Security and Communication Networks (2015), pp. 4019-4027.
+Sachin K Jain, An Algorithm for Dealing with Time-Varying Signal within Sliding-Window for Harmonics Estimation, IET Science, Measurement & Technology (2015), pp. 1023-1031.
+Lokendra K. Balyan and Subir Singh Lamba, Rate of convergence estimates for second order elliptic eigenvalue problems on polygonal domain using spectral element method, J. of Numer Anal Ind. App. Maths (2015), Vol. 10 (1-2).
+G. Dutta, R. Maitri, C. Zhang and J. Jiang, Numerical Models to Predict Steady and Unsteady Thermal-Hydraulic Behaviour of Supercritical Water Flow in Circular Tubes, Nuclear Engineering and Design (2015), Vol. 289, pp. 155-165.
+G. Dutta, C. Zhang and J. Jiang, Numerical Analysis to Investigate the Effect of Thermal-Hydraulic Instabilities on Deterioration Heat Transfer and Wall Temperature in CANDU Supercritical Water Reactor,  ASME	 (2015).
+G. Dutta, C. Zhang and J. Jiang, Analysis of Flow Induced Density Wave Oscillations in the CANDU Supercritical Water Reactor, Nuclear Engineering and Design (2015), Vol. 286, pp. 150-162.
+G. Dutta, C. Zhang and J. Jiang, Analysis of Parallel Channel Instabilities in the CANDU Supercritical Water Reactor, Annals of Nuclear Energy (2015), Vol. 83, pp. 264-273.
+B.Muralidharan, H.Chelladurai, Praveen Singh, Mukesh kumar roy, Single spark analysis of electro-discharge deposition process, Materials and Manufacturing Process (2015).
+Neeraj Rao and V.Dinesh Kumar, Gain enhancement of microstrip patch antenna using sierpinski fractal-shaped EBG, International Journal of Microwave and Wireless Technologies, EuMA, Cambridge University press (2015).
+Sudeep Baudha and Dinesh Kumar V., Corner Truncated Broadband Patch Antenna with Circular Slots, Microwave and Optical Technology Letters (2015), Vol. 57/4, pp. 845-849.
+Anand Kumar, Dinesh Kumar V.,Jitendra Mohan and Hari Om Gupta, Investigation of grid metamaterial and EBG structures and its application to patch antenna, International Journal of Microwave and Wireless Technologies, EuMA, Cambridge University press (2015).
+Neeraj Rao, Ankit Malik, Rahul Kumar, Shobhit Goel, Dinesh Kumar V., Novel star-shaped fractal antenna for multiband applications, International Journal of Microwave and Wireless Technologies, EuMA, Cambridge University press (2015).
+Rahul S. Rautela, Dinesh Vishwakarma, A ramp type planar monopole antenna for WLAN and Wi-MAX application, Microwave and Optical Technology Letters (2015), Vol. 57/6, pp. 1485-1487.
+Nitesh Kashyap and V. Dinesh Kumar, Cross Dielectric Slab Loaded Archimedean Spiral Antenna, IEEE Antennas and Wireless Propagation Letters (2015), Vol. 15, pp. 589 – 592.
+Sudeep Baudha and Dinesh Kumar V., A compact broadband printed monopole antenna with U-shaped slit and rectangular parasitic patches for multiple applications, International Journal of Microwave and Wireless Technologies, EuMA, Cambridge University press (2015).
+Zamir Wani and Dinesh Kumar V., Dual Band Notched Antenna for UWB MIMO Applications, International Journal of Microwave and Wireless Technologies, EuMA, Cambridge University press (2015).
+Juned, A. Siddiqui., Arora, V., Mulaveesala, R., and Amarnath M, Infrared Thermal Wave Imaging for Nondestructive Testing of Fibre Reinforced Polymers, Experimental Mechanics (2015), Vol. 55.
+M. Amarnath, Sang-Kwon Lee, Assessment of surface contact fatigue failure in a spur geared system based on the tribological and vibration parameter analysis, Measurement (2015), Vol. 76, pp. 32-44.
+Amarnath, M., and C. Sujatha, Surface Contact Fatigue Failure Assessment in Spur Gears Using Lubricant Film Thickness and Vibration Signal Analysis, Tribology Transactions (2015), Vol. 58.2, pp. 327-336.
+A. K. Bhandari, A. Kumar and G. K. Singh, Improved Knee Transfer Function and Gamma Correction Based Method for Contrast and Brightness Enhancement of Satellite Image, AEU-International Journal of Electronics and Communications, (Elsevier) (2015), Vol. 69(2).
+V. Bajaj, and A. Kumar, Features based on intrinsic mode functions for classification of EMG signals, International Journal of Biomedical Engineering and Technology, Vol. 18(2), pp.156-167.
+A. K. Bhandari, A. Kumar and G. K. Singh, Modified Artificial Bee Colony based Computationally Efficient Multilevel Thresholding for Satellite Image Segmentation using Kapurâ€™s, Otsu and Tsallis Functions, Expert Systems with Applications, (Elsevier) (2015), Vol. 42(3).
+B. Kuldeep, A. Kumar and G. K. Singh, Design of quadrature mirror filter bank using polyphase components based on optimal fractional derivative constraints, AEU-International Journal of Electronics and Communications, (Elsevier) (2015), Vol. 69(9), pp. 1254-1264.
+B. Kuldeep, A. Kumar, and G. K. Singh, Design of Multi-Channel Cosine Modulated Filter Bank Based on Fractional Derivative Constraints using Cuckoo Search Algorithm, Circuits, Systems, and Signal Processing (2015), Vol. 34(10), pp. 3325-3351.
+A. Vishwakarma, A. Kumar and G. K. Singh, Design of Near-Perfect-Reconstructed Transmultiplexer using Different Modulation Techniques: A Comparative Study, Journal of King Saud University - Engineering Sciences (2015).
+A. K. Bhandari, A. Kumar and G. K. Singh, Improved Feature Extraction Scheme for Satellite Images using NDVI and NDWI Technique based on DWT and SVD, Arabian Journal of Geosciences, (Springer) (2015), Vol. 8, pp. 6949-6966.
+A. Kumar, S. Anurag and G. K. Singh, An Optimized Cosine-Modulated Nonuniform Filter Bank Design for Subband Coding of ECG signal, Journal of King Saud University - Engineering Sciences (Elsevier) (2015), Vol. 27(2), pp. 158-169.
+A. Kumar, S. Suman, and G.K. Singh, Design of Variable Bandwidth Linear Phase FIR Filter using Bernstein Multiwavelets, International Journal of Electronics (Taylor Francis) (2015), Vol. 102(4),pp. 635-650.
+B. Kuldeep, A. Kumar and G. K. Singh, Hybrid method for designing digital FIR filters based on fractional derivative constraints, ISA Transactions (2015), Vol. 58(1), pp. 493-508.
+M. K. Ahirwal, A. Kumar, and G. K. Singh, Sub-band adaptive filtering method for electroencephalography/event related potential signal using nature inspired optimization techniques, IET Science, Measurement & Technology (2015), Vol. 9(8), pp. 987-997.
+A. K. Bhandari, A. Kumar and G. K. Singh, Tsallis Entropy based Multilevel Thresholding for Colored Satellite Image Segmentation using Evolutionary Algorithms, Expert Systems with Applications, (Elsevier) (2015), Vol. 42(22), pp. 8707-8730.
+I Sharma, B Kuldeep, A Kumar, VK Singh, Performance of swarm based optimization techniques for designing digital FIR filter: A comparative study, 	Engineering Science and Technology, an International Journal (2015).
+A. Kumar, R. Pooja and G.K. Singh, Performance of different window functions for designing quadrature mirror filter bank using closed form method,	Int. J. Signal and Imaging Systems Engineering (2015), Vol. 8(6), pp. 367-379.
+B. Kuldeep, A. Kumar and G. K. Singh, Design of Two-Channel Filter Bank using Nature Inspired Optimization Based Fractional Derivative Constraints, ISA Transactions (Elsevier) (2015), 	Vol. 58, pp. 493-508.
+A. K. Bhandari, A. Kumar and G. K. Singh, A New Beta Differential Evolution Algorithm for Edge Preserved Colored Satellite Image Enhancement	Multidimensional Systems and Signal Processing, (Springer) (2015).
+A. Vishwakarma, A. Kumar, and G. K. Singh, A Prototype Filter Design for Cosine Modulated Transmultiplexer using Weighted Constrained Least Squares Technique, AEU-International Journal of Electronics and Communications (2015), Vol. 69(6).
+P. Patel, B. Mukherjee, J. Mukherjee, A Compact Wideband Rectangular Dielectric Resonator Antenna using Perforations and Edge Grounding, IEEE Antenna and Wireless Propagation Letters (2015), Vol. 14, pp. 490-493.
+B. Mukherjee, A Novel half Hemispherical Dielectric Resonator antenna with array of slots loaded with a circular metallic patch for wireless application, AEUE â€“ International Journal of Electronics and Communication, Elsevier (2015), Vol. 69, 1755-1759.
+B. Mukherjee, P. Patel, J. Mukherjee, A Novel Hemipsherical Dielectric Resonator Antenna with Complementary Split Ring Aperture for Wideband and Low Cross Polar Applications, IEEE Antenna and Propagation Magazine (2015), Vol. 57(1), pp. 120-128.
+J. Gupta, B. Mukherjee, N. Gupta, A Novel Tetraskelion Dielectric Resonator Antenna for Wideband Applications, Microwave and Optical Technology Letters, Wiley (2015), Vol. 57(12), pp. 2781-2786.
+S. Singh and P. N. Kondekar, Dopingless impact ionization MOS-A remedy for complex process flow, Journal of Semiconductors (2015), Vol. 36/07.
+S. Kale and P. N. Kondekar, Design and investigation of double gate Schottky barrier MOSFET using gate engineering, Micro & Nano Letters (2015), pp. 707-711.
+M. Gupta, N. Gaur, S. Singh, N. K. Jaiswal, and P.N. Kondekar, Tailoring the electronic properties of a Z-shaped graphene field effect transistor via B/N doping, Physics Letters A (2015), Vol. 379/07, pp. 710-718.
+A. Naugarhiya, S. Dubey and P. N. Kondekar, Novel strained superjunction VDMOS, Superlattices and Microstructure, Vol. 85, pp. 461-468.
+S. Singh, and P. N. Kondekar, Schottky Tunneling Source Impact Ionization MOSFET (STS-IMOS) with Enhanced Device Performance, International Journal of VLSI design Communication Systems (VLSICS) (2015), pp. 41-47.
+S. Singh, P. N. Kondekar and P. Pal, Non-Hysteretic Behavior of Super Steep Ferroelectric Negative Capacitance Tunnel FET Based on Body Profile Engineering, Journal of low power electronics (2015).
+S. Singh, and P.N. Kondekar, A novel dynamically configurable electrostatically doped silicon nanowire impact ionization MOS, Superlattices and Microstructures (2015), Vol. 88, pp. 695-703.
+S. Kale and P. N. Kondekar, Ambipolar leakage reduction in Ge-n-channel schottky barrier MOSFET, IETE Journal of research, Vol. 61/04, pp. 323-328.
+A. Naugarhiya and P. N. Kondekar, High permittivity material selection for design of optimum Hk VDMOS, Superlattices and Microstructures (2015), Vol. 83, pp. 310-321.
+S. Kale andP. N. Kondekar, Suppression of ambipolar leakage current in Schottky barrier MOSFET using gate engineering, 	Electronics Letters (2015), Vol. 51/19, pp. 1536-1538.
+S. Singh, P. N. Kondekar, and P. Pal, Transient performance estimation of charge plasma based negative capacitance junctionless tunnel FET, Journal of Semiconductors (2015), Vol. 37/02.
+Mukhopadhyay, P., Khan, A, The evaluation of ergonomic risk factors among meat cutters working in Jabalpur, India, International Journal of Occupational and Environmental Health (2015), pp. 92-198.
+Mukhopadhyay, P., Jhodkar, D., Kumar, P., Ergonomic risk factors at bicycle repairing units at Jabalpur, WORK: A Journal of Prevention, Assessment, and Rehabilitation (2015), Vol. 51, pp. 245-254.
+Mamta Anand, Radhakrishnan, A Visionary Muse India, eJournal (2015), Issue 51.
+R. Upadhyay, A. Manglick, D.K. Reddy, P.K. Padhy, P.K. Kankar, Channel optimization and nonlinear feature extraction for Electroencephalogram signals classification, Computers and Electrical Engineering, Vol. 45, pp. 222-234.
+R. Upadhyay, S. Jharia, P.K. Padhy, P.K. Kankar, Application of Wavelet Fractal Features for the Automated Detection of Epileptic Seizure using Electroencephalogram Signals, International Journal of Biomedical Engineering and Technology(2015), Vol. 19 (4), pp. 355-372.
+D.K. Parsediya, J. Singh, P.K. Kankar, Variable Width Based Stepped MEMS Cantilevers for Micro or Pico Level Biosensing and Effective Switching, Journal of Mechanical Science and Technology (2015), Vol. 29(11), pp. 4823-4832.
+NR Jena, Vivek Gaur, PC Mishra, The R-and S-diastereoisomeric effects on the guanidinohydantoin-induced mutations in DNA, Phys. Chem. Chem. Phys. (2015), Vol. 17, pp. 18111-18120.
+Sunil Pandey, Jawar Singh, A low power and high gain CMOS LNA for UWB applications in 90nm CMOS process, Elsevier Microelectronics Journal (2015), Vol. 46(5), pp. 390-397.
+Lokesh Kumar Bramhane, N Upadhyay, JR Veluru, Jawar Singh, Symmetric bipolar charge-plasma transistor with extruded base for enhanced performance, IET Electronics Letters (2015), Vol. 51(13), pp. 1027 – 1029.
+Sunil Pandey, Jawar Singh, A 0.6 V, low-power and high-gain ultra-wideband low-noise amplifier with forward-body-bias technique for low-voltage operations, IET Microwaves, Antennas & Propagation (2015), Vol. 9(8), pp. 728-734.
+Avinash Lahgere, Chitrakant Sahu, Jawar Singh, PVT-Aware Design of Dopingless Dynamically Configurable Tunnel FET, IEEE Transactions on Electron Devices (2015), Vol. 62 (8)6.
+Chitrakant Sahu, Jawar Singh, Potential benefits and sensitivity analysis of dopingless transistor for low power applications, IEEE Transactions on Electron Devices (2015), Vol. 62 (3)7.
+Avinash Lahgere, Chitrakant Sahu, Jawar Singh, An Electrically Doped Dynamically Configurable Field Effect Transistor for Low Power and High Performance Applications, IET Electronics Letters (2015), Vol. 51(16), pp. 1284 – 1286.
+Karthigan G., Mukherjee S. and Ganguli R., Fish Inspired Biomimetic Ionic Polymer Metal Composite Pectoral Fins Using Labriform Propulsion, Mechanics of Advanced Materials and Structures (2015), Vol. 22(11), pp. 933-944.
+Amaresh Chandra Mishra, In-plane hysteresis of permalloy nanorings: a study of micromagnetic simulation, Indian journal of Physics (2015), Vol. 89, pp. 915-921.
+Ravi Dutt Gupta and Manoj Singh Parihar, Dual/wideband hybrid DRA with reconfigurable operation, International Journal of Microwave and Wireless Technologies (In press)(2015).
+Chatterjee Shekhar, Feminine Principles and Prosperity as symbols of the Lotus Motif in Indian Art, Research Journal of the Gujarat Research Society (2015),Vol. LX(1-4), pp. 15-22.
+Chatterjee Shekhar, Representation of Lotus in Myth and Art of India, Horizons in Art, Design and Education (International Journal) (2015), Vol. III, pp. 10-18.
+Chatterjee Shekhar, Pleasure of Visual Culture in Lotus Motif â€œSá¾¹MÄ«PYAâ€, Research Journal of B. J. Institute of Learning and Research (2015), Vol. XXXII (1-4), pp. 23 – 31.
+Manish Bajpai, P Gupta, P Munshi, Fast multi-processor multi GPU based algorithm of tomographic inversion for 3D reconstruction, International Journal of High performance computing applications (2015), Vol. 29(1), pp. 64-72.
+Pankaj Srivastava, Varun Sharma and Neeraj K. Jaiswal, Adsorption of COCl2 gas molecule on armchair boron nitride nanoribbons for nano sensor applications, Microeletronic Engineering (2015), Vol. 146.
+Neeraj K. Jaiswal, Goran KovaÄeviÄ‡ and B. Pivac, Reconstructed graphene nanoribbon as a sensor for nitrogen based molecules, Applie Surfae Science (2015), Vol. 	357.
+Pankaj Srivastava, S. Dhar and Neeraj K. Jaiswal, Potential Spin transport in gold-doped armchair graphene nanoribbons, Physics Letters A (2015), Vol. 379.
+Hari Mohan Rai, Shailendra K. Saxena, Vikash Mishra, Ravikiran Late, Rajesh Kumar, Pankaj R. Sagdeo, Neeraj K. Jaiswal and Pankaj Srivastava, Half-metallicity in Armchair Boron Nitride Nanoribbons: A First-Principles Study, Solid State Communications (2015), Vol. 212.
+V. Bajaj, and A. Kumar, Features based on intrinsic mode functions for classification of EMG signals, International Journal of Biomedical Engineering and Technology (2015), Vol. 18(2), pp. 156-167.
+Ruchir Gupta, Yatindra Nath Singh, Reputation Aggregation in Peer-to-Peer Network Using Differential Gossip Algorithm, Knowledge and Data Engineering, IEEE Transactions(2015), pp. 2812 – 2823.
+Ayan Seal, Debotosh Bhattacharjee, Mita Nasipuri and Dipak Kumar Basu, UGC-JU Face Database and its Benchmarking using Linear Regression Classifier, Multimedia Tools and Applications (2015), Vol. 4/9.
+Dheeraj Sharma and Santosh Kumar Vishvakarma, Analyses of DC and Analog/RF Performances for Short Channel Quadruple-Gate Gate-All-Around MOS- FET, Microelectronics Journal, Elsevier (2015), Vol. 46(8), pp. 731-739.
+Deepmala and A. K. Das	On Solvability for Certain Functional Equations Arising in Dynamic Programming, Mathematics and Computing: Springer Proceedings in Mathematics & Statistics (2015), Vol. 139, pp. 79-94.
+Deepmala and L.N. Mishra, Differential operators over modules and rings as a path to the generalized differential geometry, FACTA UNIVERSITATIS (NIÅ ) Ser. Math. Inform. (2015), Vol. 30(5), pp. 753-764.
+Address
+Office of Dean (RSPC)
+,
+PDPM IIITDM Jabalpur,
+Dumna Airport Road,
+Jabalpur (MP) - 482005,
+India.
+Contact Details
++91-761-2794152
+office.dean.research@iiitdmj.ac.in
+www.iiitdmj.ac.in
+Other Links
+National Institutional Ranking Framework (NIRF)
+deLOGIC Lab
+Social Innovation (Soln) Lab
+Innovations in Design and Manufacturing (IDM)
+© 2017, PDPM IIITDM Jabalpur
+Developed By: Office of Dean (RSPC)

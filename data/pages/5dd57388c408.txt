@@ -1,0 +1,154 @@
+Title: Electronics and ICT Academy - IIITDM Jabalpur
+URL: http://ict.iiitdmj.ac.in/winter-2018/dsp-s.html
+Category: calendars/academic-calendar
+Status: historical
+
+Electronics and ICT Academy - IIITDM Jabalpur
+Home
+Governance
+Programmes
+People
+States
+Contact Us
+Quick Links
+About Us
+About the Academy
+About IIITDM Jabalpur
+About Jabalpur
+Apply Online
+Important Information for all courses
+Job Openings
+Our Partners
+IIITM Gwalior
+IIT Indore
+MANIT Bhopal
+Accommodation
+All the selected participants will be provided boarding & lodging in the institute premise on nominal charges (as mentioned in the table). No Travelling allowance will be paid by the Academy.
+DSP and
+Sensors
+10-14, December
+2018
+Download Brochure
+Programme Schedule
+Application Form
+Last Date for
+Submission of
+application
+form:
+3rd December
+2018
+Selection list
+Intimation by
+E-mail/Display
+in web site:
+5th December
+2018
+Principal
+Coordinator Academy
+Support
+Coordinator Academy
+Participating Academies and Local    Coordinator Details
+Prof.    T. Kishore
+Kumar
+kishorefr@gmail.com
+M: 83329 69353
+NIT    Warangal
+Dr.    C. Periasamy
+cpsamy.ece@mnit.ac.in
+M: 95496 54235
+MNIT    Jaipur
+NIT Warangal -
+Prof. T. Kishore Kumar
+kishorefr@gmail.com
+M:    83329 69353
+MNIT Jaipur -
+Prof. L. Bhargava
+lavab@mnit.ac.in
+M:    95496 54231
+IIITDM Jabalpur -
+Dr. Varun Bajaj
+varunb@iiitdmj.ac.in
+P:    76127 94470
+M: 9425156306
+IIT Guwahati -
+Dr. Gaurav Trivedi
+trivedi@iitg.ac.in
+Phone:    36125 82536 (O)
+NIT Patna -
+Mr. Bikash Chandra Sahana
+sahana@nitp.ac.in M: 94304 27925
+and
+Dr. Rajeev Arya
+M: 97207 62699
+rajeev.arya@nitp.ac.in
+Module details of DSP and Sensors
+S.No.
+Module Name
+Topics
+1.
+Introduction
+Review of Signals and Systems,    Z-Transform and properties, Discrete
+Fourier representation of periodic sequences (DTFT), Properties,
+Frequency response.
+Discrete Fourier Transform: The DFT & its properties; Inverse DFT,
+Linear filtering methods based on DFT, Efficient computation of DFT
+algorithms - Radix 2 (DIT & DIF), Radix 4, Split radix algorithms.
+Linear filtering approach to computation of DFT, Quantization effects
+in the computation of DFT - Direct & FFT method.
+2.
+Filter Design and
+Realization
+Digital Filters: Linear phase FIR    filter, Design of FIR filter - Windowing,
+Frequency sampling, Design of IIR filters from Analog filters - Impulse
+invariance, Bilinear transformation, Matched z-transform.
+Digital Filter Structures: FIR filters - Direct form, Cascade form,
+Frequency sampling, Lattice; IIR filter - Direct form I, Direct form II,
+cascade form, parallel form Lattice & Lattice loader, Quantization of
+coefficients in FIR filters, Round off effects in digital filters.
+3.
+Advanced DSP
+Multirate DSP: Decimation by a    factor D, Interpolation by a factor I,
+Sampling rate conversion by a rational factor I/D
+Adaptive Signal Processing and Applications
+4.
+Introduction and
+Measurement of Physical
+Parameters - I
+Introduction to Sensors, Basic    Requirements, Classification, static
+and dynamic characteristics and Loading effects.
+Various Displacement, Proximity, Force and Pressure sensors
+5.
+Measurement of Physical
+Parameters - II
+Various Velocity, Flow, Level,    Temperature, Motion and Light sensors.
+Target Beneficiaries:
+Interested Faculty of engineering/technical institutions are eligible to attend these winter courses.
+Availability of seats at each offering Academy:
+Fifty (50) seats are available for each winter course to be offered at each Academy/Remote Centre. Participants will
+be selected based on first-cum-first-serve basis by each academy. Selected participants will be communicated
+through e-mail / notified in E&ICT Academy websites.
+Course duration:
+Each winter course is designed for 40 hours (Theory Lectures: 20-25 hours, Hands-on/Design orientation/Activity
+linked problems/Assignments Problem Solving/Case Studies sessions/Quiz Tests: 15-20 hours)
+Accommodation:
+Boarding and Lodging at Hostels/Guest House will be provided at free of cost only at Identified E&ICT Academies.
+For details please refer to respective Academy websites. At identified Remote centres only working lunch and snacks
+will be provided.
+Travel:
+No Travel Allowance will be paid to the participants.
+Registration Fee for each Winter Course:
+No Registration fee is charged for attending this programme planned at any designated academies/Remote centres.
+However, candidate should submit a refundable Demand Draft of Rs.1000/- along with application form and the
+same will be handed over to the participant on the last day of the training. Satisfactory Certificate will be given to
+the participants subject to fulfillment of attending all sessions, submission of assignments and clearing the test(s).
+How to apply:
+A duly filled in application form in the prescribed form signed by the Head of the Institute to which the
+candidate belongs (along with demand draft) should reach by post to the local coordinator of the participating
+academy.
+Government of India norms will be followed for SC/ST category participants.
+The application form along with the DD can also be submitted in the online mode to Local Coordinator of the
+respective academy.
+Remote Nodal Centers for Electronics & ICT Academy, PDPM IIITDM Jabalpur:
+MANIT, BHOPAL, Coordinator: Dr. Lalita Gupta, Contact:-gupta.lalita@gmail.com, 09425017886
+DSPM IIIT Naya Raipur, Coordinator: Dr. Anurag Singh, Contact:- anurag@iiitnr.edu.in, 09085435532
+Copyright © ict.iiitdmj.ac.in

@@ -1,0 +1,375 @@
+Title: IR17-ENGG-2-1-424 SponsoredResearchDetails 20161223054920
+URL: http://nirf.iiitdmj.ac.in/downloads/format/IR17-ENGG-2-1-424_SponsoredResearchDetails_20161223054920.pdf
+Source Page: http://nirf.iiitdmj.ac.in/downloads.html
+Pages: 3
+Category: forms/institutional-forms
+Status: historical
+
+Parameter
+2D.FPPP
+S.No. Financial 
+Year Sl.No.
+Name of Faculty 
+(Principal 
+Investigator)
+Name of the 
+Funding agency Title of the Project Sanctioned order no. Sanctioned date
+Amount 
+Received(In 
+Rupees)
+Amount received 
+(in words)
+1 Prof.V.K.Gupta MHRD ,Govt.of India
+Virtual lab on Manufacturing 
+Processes F/16-35/2009-DL 31/03/2010 0 Zero
+2 Prof. T.Sheorey MHRD ,Govt.of India Virtual lab on Automated System F/16-35/2009-DL 31/03/2010 0 Zero
+3
+Prof. P.Tandon
+BRNS,Department of 
+Atomic Energy Govt. of 
+India
+Process Development for the 
+fabrication of free form Component 
+through incremental Sheet forming
+2012/36/27-BRNS/1657 10-10-2012
+634000
+Six Lakh Thirty 
+Four Thousand 
+Only
+4 Dr. Sachin Kumar 
+Jain SERB ,New Delhi
+Time –Varying Harmonics and 
+Interharmonics Estimation In Real 
+Time for Online Applications
+SB/FTP/ETA-120/2013 31/10/2013
+0 Zero
+5
+Dr. P.K. Jain SERB ,New Delhi
+Development of Additive 
+Subtractive Integrated RP 
+System for Improved part 
+Quality
+SERB/F/7173/2013-14 13/02/2014
+0 Zero
+6 Dr. Amaresh 
+Chandra Mishra SERB ,New Delhi
+Electrodeposition of Magnetic 
+film in the presence of external 
+magnetic field
+SR/FTP/Ps-108/2013 17/03/2015
+0 Zero
+7
+Dr. Neeraj K Jaiswal SERB ,New Delhi
+Electronics and Spintronics 
+properties of Halogen 
+functionalized Graphene 
+Nanoribbons
+SERB/F/1217/2015-16 06-10-2015
+820000
+Eight Lakh 
+Twenty Thousand 
+Only
+8
+Dr. Jawar Singh SERB ,New Delhi
+Design and Development of RF 
+Energy Harvesting Circuits for 
+Low Power electronics Devices
+SB/EMEQ-189/2014 07-06-2015
+1950000
+Ninteen Lakh 
+Fifty Thousand 
+Only
+9 Prof. P.N.Kondekar, 
+Dr. Jawar Singh & 
+Dr. Dheeraj Sharma
+CEERI ,Pilani  Dept.of 
+Electronics and 
+Information 
+Technology
+Special Manpower Development 
+Programme for Chips to System 
+Design
+D.O.NO. 9(1)2014-MDD 
+D.O.NO. 9(1)/2014-
+MDD(Vol.III)
+15/05/2015          
+17/11/2015
+1695000
+One Lakh Fifty 
+Thousand & 
+Fifteen Lakh 
+Forty Five 
+Thousand Only
+10
+Dr. B.Mukherjee
+SERB ,New Delhi
+Fractal Based Dielectric 
+Resonator Antennas for 
+compact wideband and High 
+Gain Applications
+YSS/2015/000502 01-01-2016
+1938666
+Ninteen Lakh 
+Thirty Eight 
+Thousand Six 
+Hundred Sixty Six 
+Only                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+11 Prof. T.Sheorey and 
+Dr. Atul Gupta  DIC,RDVV JBP
+National Initiative for setting up 
+DIC Hub/Spoke Model
+DIC/168 14/03/2016
+100000 One Lakh Only
+Pandit Dwarka Prasad Mishra Indian Institute of Information Technology, Design and 
+Manufacturing (IIITDM), Jabalpur 
+IR17-ENGG-2-1-424
+ENGINEERING
+Institute Name
+Discipline
+India Rankings 2017 
+ID
+Sponsored Research Projects
+1 2015-16
+
+--- PAGE BREAK ---
+
+12 Prof. Puneet 
+Tandon
+Design Clinic Scheme 
+for MSMEs, NID, 
+Ahmedabad
+Design of Stove/Chulla for Rural 
+Masses of India
+DCS-MSMEs India 01-09-2015
+46,808
+Forty Six 
+Thousand Eight 
+Hundred Eight 
+Only
+13
+Prof. V. K. Gupta
+Good Governance, 
+M.P. Government 
+Bhopal 
+Impact Evaluation of public 
+service guarntee act 2010, 
+School of good governance & 
+Policy Analysis - - 0 Zero
+7184474
+1
+Prof. A Ojha
+DST, Ministry of 
+Science & 
+Technology, 
+Government of India
+Constrained Curve Drawing 
+Algorithms for Robot Motion 
+Planning
+SR/S4/MS:514/07 12-04-2009
+0 Zero
+2 Prof.V.K.Gupta MHRD ,Govt.of India
+Virtual lab on Manufacturing 
+Processes F/16-35/2009-DL 31/03/2009 0 Zero
+3 Prof. T.Sheorey MHRD ,Govt.of India
+Virtual lab on Automated 
+System F/16-35/2009-DL 31/03/2010 0 Zero
+4
+Dr. P. K. Padhy
+DST, Ministry of 
+Science & 
+Technology, 
+Government of India
+Brain Controlled Mobile Robot SR/S3/MERC-0034/2011(C) 
+SR/S3/MERC-0034/2011(G)
+16/04/2012          
+16/04/2012
+0 Zero
+5
+Prof. P.Tandon
+BRNS,Department of 
+Atomic Energy Govt. of 
+India
+Process Development for the 
+fabrication of free form 
+Component through 
+incremental Sheet forming
+2012/36/27-BRNS/1657 10-10-2012
+0 Zero
+6
+Dr. Rajesh K 
+Pandey
+DST, Ministry of 
+Science & 
+Technology, 
+Government of India
+Wavelets and Operational 
+Matrix based Techniques for 
+Integral and Differential 
+Eqiations
+SR/FTP/MS-016/2010 26/09/2012
+0 Zero
+7
+Prof. A Ojha
+University Grants 
+Commission New 
+Delhi
+Production on Course Ware E-
+Cpmtemt Development For Post 
+Graduate Subjects (E-PG-
+Pathshala)
+Inf/Accts/EPGP/4.1 17/05/2013
+0 Zero
+8 Dr. Sachin Kumar 
+Jain SERB ,New Delhi
+Time –Varying Harmonics and 
+Interharmonics Estimation In Real 
+Time for Online Applications
+SB/FTP/ETA-120/2013 31/10/2013
+0 Zero
+9
+Dr. P.K. Jain SERB ,New Delhi
+Development of Additive - 
+Subtractive Integrated RP 
+System for Improved Part 
+Quality
+SERB/F/7173/2013-14 13/02/2014
+800000 Eight Lakh  Only
+10 Prof. Puneet 
+Tandon
+Design Clinic Scheme 
+for MSMEs, NID, 
+Ahmedabad
+Design of Stove/Chulla for Rural 
+Masses of India
+DCS-MSMEs India 01-09-2015
+75,000
+Seventy Five 
+Thousand Only
+11 Dr. Amaresh 
+Chandra Mishra SERB ,New Delhi
+Electrodeposition of magnetic film 
+in the presence of external 
+magnetic field
+SR/FTP/Ps-108/2013 17/03/2015
+1550000
+Fifteen Lakh Fifty 
+Thousnad Only
+2
+2014-15
+1 2015-16
+Total
+
+--- PAGE BREAK ---
+
+12
+Prof. V. K. Gupta
+School of Good 
+Governance and 
+Policy Analysis, M.P. 
+Government Bhopal 
+Impact Evaluation of public 
+service guarntee act 2010 - - 0 Zero
+2425000
+1
+Prof. A Ojha
+DST, Ministry of 
+Science & 
+Technology, 
+Government of India
+Constrained Curve Drawing 
+Algorithms for Robot Motion 
+Planning
+SR/S4/MS:514/07 12-04-2009
+200000 Two Lakh Only
+2
+Dr. Asutosh 
+Srivastava
+DST, Ministry of 
+Science & 
+Technology, 
+Government of India
+Electrical Characterization of 
+NANO SCALE MOSFET's 
+Scalability issues and Possible 
+Solutions
+SR/FTP/ETA-065/2009 18/10/2010
+0 Zero
+3 Prof.V.K.Gupta MHRD ,Govt.of India
+Virtual lab on Manufacturing 
+Processes F/16-35/2009-DL 31/03/2010 0 Zero
+4 Prof. T.Sheorey MHRD ,Govt.of India
+Virtual lab on Automated 
+System F/16-35/2009-DL 31/03/2010 300000 Three Lakh Only
+5
+Dr. P. K. Padhy
+DST, Ministry of 
+Science & 
+Technology, 
+Government of India
+Brain Controlled Mobile Robot SR/S3/MERC-0034/2011(C) 
+SR/S3/MERC-0034/2011(G)
+16/04/2012          
+16/04/2012
+0 Zero
+6
+Prof. P.Tandon
+BRNS,Department of 
+Atomic Energy Govt. of 
+India
+Process Development for the 
+fabrication of free form 
+Component through 
+incremental Sheet forming
+2012/36/27-BRNS/1657 10-10-2012
+0 Zero
+7
+Dr. Rajesh K 
+Pandey
+DST, Ministry of 
+Science & 
+Technology, 
+Government of India
+Wavelets and Operational 
+Matrix based Techniques for 
+Integral and Differential 
+Equations
+SR/FTP/MS-016/2010 26/09/2012
+350000
+Three Lakh Fifty 
+Thousand Only
+8
+Prof. A Ojha
+University Grants 
+Commission New 
+Delhi
+Production on Course Ware e-
+Content Development For Post 
+Graduate Subjects'Computer 
+Science' (E-PG-Pathshala)
+Inf/Accts/EPGP/4.1 17/05/2013
+700000 Seven Lakh Only
+9 Dr. Sachin Kumar 
+Jain SERB ,New Delhi
+Time –Varying Harmonics and 
+Interharmonics Estimation In Real 
+Time for Online Applications
+SB/FTP/ETA-120/2013 31/10/2013
+1222000
+Twelve Lakh 
+Twenty Two 
+Thousand Only
+10
+Prof. V. K. Gupta
+Good Governance, 
+M.P. Government 
+Bhopal 
+Impact Evaluation of public 
+service guarntee act 2010, 
+School of good governance & 
+Policy Analysis - - 0 Zero
+2772000
+2
+3
+Total
+Total
+2013-14

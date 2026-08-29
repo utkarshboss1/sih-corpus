@@ -1,0 +1,206 @@
+Title: Faculty Development Program on" Designing for IOT " from 20th Nov to 1st Dec 2017
+URL: http://ict.iiitdmj.ac.in/course/FINAL_IOT.pdf
+Source Page: http://ict.iiitdmj.ac.in/Programmes.html
+Pages: 2
+Category: forms/institutional-forms
+Status: current
+
+ABOUT ELECTRONICS & ICT ACADEMY , IIITDMJ 
+ABOUT THE UNIVERSITY
+ABOUT MESCOE
+Savitribai Phule Pune University, formerly University of Pune and 
+University of Poona, is a university in Pune in western India, found-
+ed in 1949. Spread over a 411 acres campus, the university is home 
+to 43 academic departments. More than 307 research institutions 
+have been recognised by the Savitribai Phule Pune University for 
+research. These include institutions of national importance like the 
+Centre of Development of Advanced Computing(C-DAC), 
+Inter-University Centre for Astronomy and Astrophysics (IUCAA), 
+National Chemical Laboratory (NCL), National Centre For Cell 
+Science (NCCS), National Institute of Virology (NIV), Gokhale 
+Institute of Politics and Economics (GIPE), Documentation 
+Research and Training Centre (DRTC) of the Indian Statistical 
+Institute (ISI) among others. 
+ 
+M.E.S(Modern Education Society) was established in the year
+1999 , with the motto  ” For the spread of light”. M.E.S.C.O.E is 
+affiliated to the Savitribai Phule Pune University and offers U.G and 
+P .G courses in Mechanical Engineering  ,  Computer Engineering,  
+E & TC Engineering. Its mission is to develop industry oriented 
+manpower to accept the challenges of globalization, by promot -
+ing value added education through motivated and trained faculty 
+and maintaining conducive environment at affordable cost by 
+promoting Industry Institute Interaction, by involving alumni.
+Government of India has instituted four Electronics and ICT Acad-
+emies with one academy at IIITDM Jabalpur with the primary 
+objective preparing manpower for two important missions - 
+‘Digital India’ and ‘Make in India’. The Academy aims at the design 
+and implementation of scalable training programmes in niche 
+areas of electronics and ICT for the development of required 
+knowledge base, skills and tools to unleash the talent of Indian 
+population. The Academy at IIITDMJ will partner with IIITM Gwali-
+or, MANIT Bhopal, and IIT Indore run high quality specialized 
+courses for faculty, students and unemployed graduates. In 
+addition, the Academy will conduct customized training 
+programmes and research promotion workshops for corporate 
+sector and educational institutions. The Academy is envisioned to 
+become a central hub of activities on training, consultancy work 
+and entrepreneurship programmes.
+Objectives:
+ To build necessary skills for engineering faculty on developing 
+programs using Python for data acquisition using IOT
+ Making sense (analysis) of the data and generation of alerts and 
+notifications including dash board visualization. 
+ By end of the program, the faculty will be able to build 
+end-to-end prototypes for real world problems that require 
+emerging technologies like IOT & Data Analytics for their 
+solution.
+Course Contents:
+1. IOT – A game changer
+2. Overview of IoT Components & Applications; System  
+ Overview
+3. Protocols & Challenges
+4.  Sensors & IOT
+5. Python for IOT
+6. IOT Gateway
+7. Cloud Computing and its role 
+8. Designing for IOT with Introduction to IIOT
+9. Making Sense of Data
+10. Analytics for IOT
+11. Visualization & GIS Introduction
+Course Dates:  
+20th Nov - 1st Dec, 2017
+Course Fee/Registration Fee:  
+Rs.2200/- PER PARTCIPANT 
+Resource Persons:
+1 Dr. R.S.Nikam, R.S.LABS - DATA SCIENCE
+2. Dr. Uday Wali, C-QUAD - ARTIFICIAL INTELLIGENCE
+3. Dr. Pravin Kondekar, IIITDM - ELECTRONIC DESIGN
+4. Mr. Sunil M. Desai, MOSCHIP- EMBEDDED SYSTEMS
+5. Dr. A. J. Hake, M.E.S.COLLEGE OF ENGINEERING - SENSORS
+6. Mr. Basavaraj Hooli, C-DAC  -  INTERNET OF THINGS
+7. Mr. Amit Kudale, C-DAC- INTERNET OF THINGS
+8. Mr. Jasveer Singh, SENSE IT OUT - INTERNET OF THINGS
+9. Mr. Jayesh Dhamunshe,FIREEYE CYBER SECURITY-PYTHON
+10. Mr. Pavneet Singh, VRLAB TECHNOLOGIES -WEB SERVICES
+  
+Expected Outcomes:
+By the end of the programs, faculty will be able to build end to 
+end prototypes for real world problems.
+Important Dates:
+Last Date of Online Registration: 17th Nov, 2017
+For Registration, Email to iot@mescoepune.org
+What the IOTians say:
+Consumers and corporations alike are embracing the 
+world-changing impact of the Internet of Things (IoT) on global 
+commerce and lifestyle.  Today, the majority of ‘significant and 
+disruptive’ IoT trends are mainly happening in industrial 
+settings such as manufacturing (Industry 4.0), transportation 
+and utilities. Other IoT projects relate to automotive, retail, 
+consumer IoT, adhoc IoT-enabled smart city projects and so 
+forth. 
+While IoT is disrupting the industry and the business models, 
+there are several misconceptions about IoT as technology and 
+the philosophy behind it. This two weeks faculty development 
+program is to introduce IoT in the right perspective. It starts 
+with the way of acquiring data in the IoT world, making sense 
+of data using analytics and building intelligence from it. 
+It will be hands on workshop using Raspberry Pi, developing 
+programs using Python programming language for both data 
+acquisition and analytics and visualizing on GIS platforms. The 
+program also introduces some open source IoT platforms and 
+industry demos. 
+You can make an online payments to the following bank account:
+Account Name: M.E.SOCIETYS RESEARCH AND DEVELOPMENT
+ACCOUNT 98100100007367
+BANK NAME : BANK OF BARODA
+BRANCH  NAME : WADIA COLLEGE,PUNE
+IFSC:BARB0WADCAM (fifth character is Zero)
+MICR CODE : 411012051
+CUSTOMER ID: 062299708
+ADDRESS : 19,LATE PRIN V.K.JOAG PATH ,WADIA COLLEGE 
+CAMPUS ,PUNE 411001
+
+--- PAGE BREAK ---
+
+Name: 
+Designation:
+Category:
+Quali/f_ication:
+Department:
+Organization:
+Mobile:
+Email Id:
+Amount:
+DD/Transaction Number:
+Sender’s Account Number:
+(For Online Transaction)
+Bank Name and Branch:
+ _____________[Online/DD] Date:_____________ 
+SPONSORSHIP CERTIFICATE
+Ms./Mr. __________________________________________
+Designation:_________________ has been autorized to 
+attend all sessions of FDP during the period of 20th  Nov.
+to 1st December, 2017 at the MES College of Engineering,
+Pune.
+OFFICE SEALOFFICE SEAL
+Signature
+Head of Institution
+PATRONS
+Dr. A. A. Keste 
+Principal, MESCOE, Pune
+Prof. P . K. Jain
+Director, IIITDM Jabalpur
+CO-ORDINATORS
+Nabegha Masood
+Assistant Professor, E&TC,
+MESCOE, Pune
+9552562423, 7350775908
+Bharti Narute
+Assistant Professor, E&TC,
+MESCOE, Pune
+9881069547
+Mr. Basvaraj Hooli
+C-DAC, Pune
+9764449718
+Dr. Pravin Kondekar
+Professor & Dean (Planning & Development)
+IIITDM, Jabalpur
+9425805445
+CHIEF PATRON
+Modern Education Society,
+Pune - 01.
+REGISTRATION FORM
+Registration form available on
+www.mescoepune.org/iot.pdf
+ORGANIZING COMMITTEE
+Dr. V. N. Raibhole
+Vice Principal, MESCOE, Pune
+Dr. A. J. Hake
+Life Member, Modern Education Society, Pune
+FACULTY DEVELOPMENT PROGRAM 
+ON
+DESIGNING FOR
+INTERNET OF THINGS
+20th Nov - 1st Dec, 2017
+Organized by:
+Modern Education Society’s
+College of Engineering, Pune
+(Accredited by NAAC with ‘A’ Grade)
+Under:
+E&ICT Academy
+PDPM IIIT Jabalpur
+An initiative of Ministry of Electronics and 
+Information Technology
+Government of India
+Venue:
+MES College of Engineering, Pune
+ (Wadia College Campus)
+P . H. Mohite     8055367443
+R. D. Maknikar    8055146063
+P . M. Pardhi    9404373575
+M. S. Mali      8668457776
+(Asst. Prof. E&TC MESCOE)
+(Asst. Prof. E&TC MESCOE)
+(Asst. Prof. E&TC MESCOE)
+(Asst. Prof. E&TC MESCOE)

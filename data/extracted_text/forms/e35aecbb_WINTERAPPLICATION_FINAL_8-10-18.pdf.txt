@@ -1,0 +1,76 @@
+Title: Application Form
+URL: http://ict.iiitdmj.ac.in/downloads/NKN-Winter-2018/WINTERAPPLICATION FINAL 8-10-18.pdf
+Source Page: http://ict.iiitdmj.ac.in/winter-2018/ai-ml.html
+Pages: 2
+Category: forms/institutional-forms
+Status: historical
+
+3. Specify the stream to which you belongs to :    Faculty / Research Scholar
+4. Name of the Applicant :...........................................................................................
+(in Block letters)
+5. Designation :..........................................................................................................
+6. Name of the Institution along with address to which the candidate belongs to:
+Address :................................................................................................................
+.......................................................................... Telephone No : ................................
+7. Father’s Name :.......................................................................................................
+8. Gender :  Male / Female 9. Date of birth and Age :..................................    ............
+10. E-mail address :...................................................... 11. Mobile No.................................
+12. Do you belong to SC / ST :   Yes / No ( If Yes, attach photo copy of the proof)
+IIT Guwahati    IIITDM Jabalpur     MNIT Jaipur        IIT Kanpur           NIT Patna         IIT Roorkee     NIT Warangal
+1. Name of the Winter Course Applying For: (Please Tick the appropriate one)
+Faculty Development Programmes
+      Course Date
+Introduction to 26th - 30th November, 2018
+Data Structures and
+Programming in C
+Wireless and Mobile 3rd - 7th December, 2018
+Communication
+DSP and Sensors 10th - 14th December, 2018
+AI and Machine Learning 17th - 21st December, 2018
+2. Place of the Aca demy where participant is attending:
+Name of the Electronics & ICT Academy        Tick only one as applicable
+Electronics and ICT Academy at IIITDM Jabalpur
+Electronics and ICT Academy at NIT Warangal
+Electronics and ICT Academy at NIT Patna
+Electronics and ICT Academy at IIT Guwahati
+Electronics and ICT Academy at MNIT Jaipur
+Electronics and ICT Academy at IIT Roorkee
+Electronics and ICT Academy at IIT Kanpur
+E&ICT  ACADEMY
+APPLICATION FORM FOR WINTER COURSES  (November - December 2018)
+Affix recent pass-port
+size photo of the
+applicant
+Note: Submit separate application form in case if you are attending more than one FDP.
+
+
+--- PAGE BREAK ---
+
+13. Demand Draft Amount: Demand Draft Number:
+Drawn in favour of:
+14. Address for Correspondence :
+............................................................................................................................
+............................................................................................................................
+15. Educational Qualifications with specialization :
+............................................................................................................................
+16. Subjects taught so far :
+............................................................................................................................
+17. No. of refresher courses / workshops attended :...........................................................
+18. Experience (in years) :   Teaching :.............  Research :..............  Industry :..................
+19. Accommodation required :     Yes / No
+DECLARATION
+The information provided is true to the best of my knowledge and belief. If selected, I agree to
+abide by the rules and regulations of the FDP and shall attend the course for the entire duration.
+I also undertake the responsibility to inform the Coordinator in case, I am unable to attend the
+course.
+Place:               Signature of the Applicant
+Date:
+SPONSORSHIP CERTIFICATE
+Mr. / Ms. ……………………………….………………………….....……………………………
+is an employee of our Institute/Organization and is hereby sponsored to participate in the FDP
+conducted by Electronics & ICT Academy.
+Place: Signature of Head of Institution
+Date:   (with seal)
+Supported by
+Ministry of Electronics & Information Technology (MeitY)
+Govt. of India

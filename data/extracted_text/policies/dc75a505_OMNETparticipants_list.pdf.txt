@@ -1,0 +1,44 @@
+Title: Participants List
+URL: http://ict.iiitdmj.ac.in/OMNETparticipants list.pdf
+Source Page: http://ict.iiitdmj.ac.in/net_sim.html
+Pages: 1
+Category: policies/general-policies
+Status: current
+
+S.No Discipline Name of Candidate                                
+Gender
+Email ID Mobile No Designation
+1 OMNET Mr. Shobhit Verma M shobhitteachingmaterial@gmail.com 9993201119 Assistant Professor
+2 OMNET Mr. Mohit khilwani M mohitkhilwani@takshshila.org 7725012211 Assistant Professor
+3 OMNET Ms. Chandni Nagvanshi F chandninagvanshi@takshshila.org 7000126756 Assistant Professor
+4 OMNET Mr. Charanpal Singh Gujral M gujralcs@yahoo.com 9425863995 HOD E&TC
+5 OMNET Mr. Kamlesh Waghmare M waghmare.kamlesh@gmail.com 8087372520 Assistant Professor
+6 OMNET Mr. Sharda Prasad Patel M sharda21patel@gmail.com 8889312119 Assistant Professor
+7 OMNET Mr. Shailesh Khaparkar M shaileshkhaparkar@ggits.org 8878829994 Assistant Professor
+8 OMNET Dr G C Manna M gcmanna@ggits.org 9425803500 Professor
+9 OMNET Ms. Papiya Dutta M papiyadutta@ggct.co.in 9827587253 Assistant Professor
+10 OMNET Mr. Rajender Singh Yadav M rajenders.yadav@gmail.com 8818902100 Assistant Professor
+11 OMNET Mr. Sumit K. lal M sumitlal43@yahoo.com 7879724439 Student
+12 OMNET Mr. Dheeraj Singh Rajput M dsrajput@igecsagar.ac.in 9584120261 Assistant Professor
+13 OMNET Mr. Sankalp Shukla, M sankalapshukla@igecsagar.ac.in 9697511229 Assistant Professor
+14 OMNET Ms. Ritu Gupta, F ritugupta@ilecsagal.ac.in 9575536966 Assistant Professor
+15 OMNET Ms.Savita Baraskar F savitabaraskar0101@gmail.com 9617589159 Assistant Professor
+16 OMNET Ms. Sonam Maurya F sonam.m@iiitdmj.ac.in 9407371680 Student
+17 OMNET Ms. Shikha F shikha.s@iiitdmj.ac.in 8989476312 Student
+18 OMNET Ms. Sonali Chaudhari F sonalischaudhari@iiitdmj.ac.in 8989886470 Student
+19 OMNET Mr. Sushil Tiwari M sushil.t@iiitdmj.ac.in 9407829908 Student
+20 OMNET Mr. Raghavendra Mishra M 1611702@iiitdmj.ac.in 8085102581 Student
+21 OMNET Ms. Shikha Maurya F m.shikha@iiitdmj.ac.in 9425450673 Student
+22 OMNET Mr.R. K. Chakrawarty M rkc.mppcl@rediffmail.com 9826419357 Junior Engineer
+23 OMNET Mr. Shubham Jha M jha.shubham15@gmail.com 9425805949 Programmer
+24 OMNET Mr. Anurag Sharma M anuragsharma@iiitdmj.ac.in 9755117592 Mtech
+25 OMNET Mr. Priyank Sharma F 1612602@iiitdmj.ac.in 7566564786 Phd
+26 OMNET Ms. Shruti Kajwadkar F shruti2606kajwadkar@gmail.com 9179794292 Student
+27 OMNET Ms. Pratibha Sharma F bharti5081993@gmail.com 9530272537 Student
+28 OMNET Mr. Avesh Kumar Uprawal M 1611003@iiitdmj.ac.in 8349594396 Student
+29 OMNET Mr. Debanjan Roy Chowdhury M 1611004@iiitdmj.ac.in 8981564669 Student
+30 OMNET Mr Vishwanath Prasad Gupta M vishwanath.cs@gmail.com 8878830433 Assistant Professor
+31 OMNET Mr. Syed Manzoor Ali M manzoor2001in@gmail.com 9039627441 Assistant Professor
+One Week Training Program on"Network Simulation and Tools (NS3 and Omnet++)"
+Under Electronics and ICT Academy at IIITDM Jablapur
+Participants List

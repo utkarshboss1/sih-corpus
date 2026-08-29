@@ -1,0 +1,2097 @@
+Title: Patent details
+URL: http://rspc.iiitdmj.ac.in/Patent Details.pdf
+Source Page: http://rspc.iiitdmj.ac.in/rgroup.php?pid=2
+Pages: 7
+Category: ipr/intellectual-property
+Status: historical
+
+Published_2021 Published_2022 Published_2023 Granted_2021 Granted_2022 Granted_2023 Total Published (2021-2023) Total Granted (2021-2023)
+31 40 33 2 1 24 104 27
+Sl. No. Patent Application No.
+Status of Patent 
+(Published / 
+Granted)
+Inventor/s Name Title of the Patent Applicant/s Name Patent Filed Date (DD/MM/YYYY) Patent Published Date / Granted Date 
+(DD/MM/YYYY)
+Patent Publication 
+Number / Patent 
+Granted Number
+Assignee/s Name (Institute 
+Affiliation/s at time of 
+Appication)
+Here, attach Source Proof 
+Screenshots/URL/ Website 
+Links, etc.
+1 202021024822 Published
+Dr.Manoj Singh Parihar, Prof. Dinesh 
+Kumar Vishwakarma, Mr. Abhishek 
+Pahuja
+SOLAR CELL DEVICE WITH 
+IMPROVED ABSORPTION AND 
+TRAPPING EFFICIENCY AND 
+METHOD OF ITS WORKING 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+12-Jun-2020 17-Dec-2021
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+2 202021015342 Published Prof. Prabin Kumar Padhy, Mr. Bharat 
+Verma
+SYSTEM AND METHOD FOR 
+ONLINE TUNING OF CONTROLLER
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+07-Apr-2020 15-Oct-2021
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+3 202021026301 Published Dr. Ravi Panwar, Mr. Ravi Yadav
+A PROCESS FOR DEVELOPING 
+BROADBAND MICROWAVE 
+ABSORBING COMPOSITE USING 
+HETEROGENEOUS ELECTRONIC 
+WASTE OF DISCARDED 
+BATTERIES AND A PRODUCT 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+22-Jun-2020 24-Dec-2021
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+4 202021016334 Published
+Prof. Tanuja Sheorey
+Prof. V.K. Gupta
+Mr. Rakesh Kumar Haldar
+A wearable blood extraction and 
+sampling device and method of its 
+operation thereof 
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+15-Apr-2020 22-Oct-2021
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+5 202021039785 Published Dr. Biswajeet Mukherjee Ms. Monika 
+Chauhan
+DIELECTRIC RESONATOR 
+ANTENNA (DRA) SYSTEM AND 
+METHOD OF DESIGNING THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+14-Sep-2020 17-Jun-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+6 202021050396 Published Dr. Biswajeet Mukherjee  Ms. Monika 
+Chauhan
+SYSTEM AND METHOD FOR 
+WIRELESS COMMUNICATION 
+USING A THREE PORT DIELECTRIC 
+RESONATOR ANTENNA
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+19-Nov-2020 20-May-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+7 202021030820 Published
+Mr. Soumil Singh Panwar, Ms. Ayushi 
+Gupta, Mr. Mohammad Abdul Ahad, 
+Mr. Tanai Mathur 
+A FRUGAL LAUNDRY SYSTEM AND 
+METHOD OF ITS OPERATION 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+20-Jul-2020 21-Jan-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+8 202021042365 Published
+Prof. Puneet Tandon, Mr. Yogesh 
+Kumar Bhanu, Mr. Nimit Nitinbhai 
+Shah, Mr. Prasad Gadve
+A DEVICE TO TREAT PNEUMO-
+HYDRO THORAX
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+29-Sep-2020 01-Apr-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+9 202021041252 Published Dr. Prabir Mukhopadhyay, Mr. Nimit 
+Nitinbhai Shah
+A BICYCLE CONVERTIBLE TO A 
+TRICYCLE CART SYSTEM AND 
+METHOD OF ITS OPERATION 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+23-Sep-2020 23-Mar-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+10 202021042488 Published Dr. Prabir Mukhopadhyay, Mr. Nimit 
+Nitinbhai Shah
+A SELF CONFIGURABLE MODULAR 
+TRANSPORTATION SYSTEM
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+30-Sep-2020 01-Apr-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+11 202021051605 Published
+Dr. Prabir Mukhopadhyay, Mr. Nimit 
+Nitinbhai Shah, Mr. Prasad Gadve, Mr. 
+Yogeshkumar Bhanu
+ASSISTIVE WALKER FOR 
+WALKING ON INCLINED 
+SURFACES
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+26-Nov-2020 27-May-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+12 202021041871 Published Prof. Puneet Tandon, Ms. Rishika 
+Kedia
+A COLLAPSIBLE GARMENT 
+HANGER
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+26-Sep-2020 17-Jun-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+13 202021050272 Published Dr. Ravi Panwar , Mr. Ravi Yadav, Prof. 
+Dharmendra Singh
+METHOD FOR MANUFACTURING 
+RADAR ABSORBING MATERIAL 
+USING MICROWAVE HEAT 
+TREATED ELECTRONIC WASTE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+18-Nov-2020 20-May-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+14 202021044157 Published Dr. Ravi Panwar, Mr. Ravi Yadav
+PROCESS FOR PRODUCING X-
+BAND RADAR ABSORBING 
+MATERIAL
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+09-Oct-2020 15-Apr-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+15 202021053251 Published Dr. Shivdayal Patel, Prof. Tanuja 
+Sheorey
+TWO-POINT OXYGEN AND/OR AIR 
+SUCTION CARDIO-PULMONARY 
+RESUSCITATION (CPR) DEVICE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+07-Dec-2020 10-Jun-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+16 202021052098 Published Prof. Puneet Tandon, Mr. Yogesh 
+Kumar Bhanu
+AUTOMATED EXTERNAL CARDIAC 
+DEFIBRILLATION SYSTEM BASED 
+ON HIGH-CURRENT RECTILINEAR 
+BIPHASIC WAVEFORM AND 
+METHOD OF OPERATION
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+30-Nov-2020 03-Jun-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+17 202021053250 Published Prof. Puneet Tandon, Mr. Nimit 
+Nitinbhai Shah FLUID DISPENSING DEVICE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+07-Dec-2020 10-Jun-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+18 202121001817 Published
+Prof. Dinesh Kumar Vishwakarma, 
+Dr.Manoj Singh Parihar, Mr. Abhishek 
+Pahuja
+BEAM SCANNING ANTENNA AND 
+A METHOD THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+14-Jan-2021 15-Jul-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+19 202121001943 Published Prof. Vijay Kumar Gupta, Mr. Tejkaran 
+Tejkarn
+SYSTEM AND METHOD FOR 
+HARVESTING ENERGY
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+15-Jan-2021 22-Jul-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+20 202121009802 Published Prof. Vijay Kumar Gupta, Mr. Saurabh 
+Yadav A MULTIPURPOSE HAND TOOL
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+09-Mar-2021 16-Sep-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+21 202121012746 Published
+Dr. Biswajeet Mukherjee, Ms. Shivangi 
+Pande, Mr. Akshay Kenjale, Mr. Aditya 
+Mathure
+SYSTEM AND METHOD FOR A 
+WALKING AID PROVIDING 
+ASSISTED COMMUNICATION FOR 
+A USER
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+24-Mar-2021 30-Sep-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+22 202121025733 Published Prof. Puneet Tandon, Mr. Yogesh 
+Kumar Bhanu
+AN ELECTRIC PLUG AND ITS 
+METHOD OF UNPLUGGING
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+09-Jun-2021 18-Nov-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+23 202121012265 Published
+Dr. Biswajeet Mukherjee, Ms. Shivangi 
+Pande, Mr. Pulugujju Daniel Akhil 
+Kumar
+ASYMMETRIC UMBRELLA WITH A 
+STRAIN REDUCING HAND BAND
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+22-Mar-2021 23-Sep-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+24 202121001774 Published Dr. Varun Bajaj, Mr. Harshit Garg,Mr. 
+Siddhant Lohia, Ms. Kuhu Pyasi
+SYSTEM AND METHOD FOR 
+ASSISTING IN PARKING OF A 
+VEHICLE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+14-Jan-2021 15-Jul-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+25 202121001685 Published Dr. Ravi Panwar, Mr. Varun Chaudhary
+A PROCESS FOR PRODUCING A 
+CUSTOMIZED CONFORMAL 
+ELECTROMAGNETIC 
+INTERFERENCE SHIELDING 
+STRUCTURE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+13-Jan-2021 15-Jul-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+26 202121012756 Published Dr. Prabir Mukhopdhyay, Mr. Sachin 
+Gupta STORAGE CUM BED SYSTEM
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+24-Mar-2021 30-Sep-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+27 202121002300 Published Dr. Irshad Ahmad Ansari, Mr. Rajat 
+Jaiswal
+WATER PURIFIER WITH ON-
+DEMAND TOTAL DISSOLVED 
+SOLIDS AND CONSUMPTION 
+TRACKING
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+18-Jan-2021 22-Jul-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+28 202121012753 Published Dr. Prabir Mukhopdhyay, Mr. Suyash 
+Satyakant Chavan, Ms. Manisha
+CLEANSING APPARATUS FOR ONE 
+HAND AMPUTEE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+24-Mar-2021 30-Sep-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+29 202121013355 Published
+Dr. Prabir Mukhopdhyay, Ms. Krutika 
+Shet, Ms. Samanta Hire, Ms. Shrunoti 
+Tatiya
+FLUID DISPENSING CLEANING 
+APPARATUS
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+26-Mar-2021 30-Sep-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+30 202121001563 Published Prof. Puneet Tandon, Mr. Yogesh 
+Kumar Bhanu
+A SYSTEM FOR SUPPORTING BODY 
+MOVEMENTS WHILE USING A 
+TOILET SEAT
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+13-Jan-2021 15-Jul-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+31 202121026201 Published Dr. Sangeeta Pandit, Mr. Yoha 
+Ashuthosh K
+AN APPARATUS FOR STRIPPING 
+OBJECTS
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+11-Jun-2021 16-Dec-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+32 202121017755 Published Dr. Sangeeta Pandit, Ms.Kailas 
+Parameshwaran
+A WOOD WORKING DIGITAL 
+MARKING GAUGE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+16-Apr-2021 21-Oct-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+33 202221009512 Published Prof. Puneet Tandon, Mr. Yogesh 
+Kumar Bhanu
+A RESTING PLATFORM AND 
+METHOD OF DESIGNING THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+23-Feb-2022 01-Apr-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+34 202221034528 Published
+Dr. Manish Kumar Bajpai, Dr. Kusum 
+Kumari Bharti, Dr. Atul Gupta, Mr. 
+Sourabh Tharwani
+SYSTEM FACILITATING HEALTH 
+MONITORING AND METHOD 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+16-Jun-2022 01-Jul-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+35 202221056330 Published
+Dr. Manish Kumar Bajpai, Dr. Shiv 
+Dayal Patel, Ms. Ayushi Gupta, Mr. 
+Aviral Tiwari
+A MULTI-UTILITY LUGGAGE BAG 
+WITH ERGONOMIC SEATING
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+30-Sep-2022 14-Oct-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+36 202221056283 Published Dr. Sangeeta Pandit, Mr. Sarvesh 
+Tripathi, Dr. Tripti Singh
+AN APPARATUS FOR ALIGNING 
+PLASTERING OVER A SURFACE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+30-Sep-2022 09-Dec-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+37 202221035867 Published
+Mr. Rohit Raghuvanshi, Mr. Subin 
+Krishna, Mr. Sameer Kumar Gupta, Mr. 
+Aditya Panwar
+A NON-BIOMETRIC TOUCH-FREE 
+RAILWAY ATTENDANCE SYSTEM 
+AND A METHOD FOR OPERATION 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+22-Jun-2022 15-Jul-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+38 202221032324 Published Dr. Durgesh Singh, Mr. Bhagvan 
+Krishna Gupta
+SYSTEM FOR RECOMMENDING 
+PRODUCTS AND METHOD 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+06-Jun-2022 24-Jun-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+Patent Details 
+
+--- PAGE BREAK ---
+
+39 202221049356 Published Prof. Tanuja Sheorey, Mr. Chhotelal 
+Prajapati
+MULTI-TIER SOLAR CABINET 
+DRYING APPARATUS
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+30-Aug-2022 14-Oct-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+40 202221031928 Published Dr. Vijaypal Sing Rathor, Dr. Munesh 
+Singh, Dr. Bharat Garg
+SYSTEM AND METHOD FOR 
+IMPLEMENTING INPUT 
+DEPENDENT KEY-BASED LOGIC 
+LOCKING TO SECURE 
+INTEGRATED CIRCUIT
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+03-Jun-2022 17-Jun-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+41 202221040831 Published Dr. Prabin Kumar Padhy, Ms. Rishika 
+Trivedi
+CONTROL SYSTEM AND METHOD 
+FOR OPTIMIZING PARAMETRIC 
+VARIATION IN AN AUTOMOBILE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+18-Jul-2022 09-Sep-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+42 202221058263 Published Dr. Sangeeta Pandit, Mr. Neel Padia A FIXTURE FOR A MEASURING 
+INSTRUMENT
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+12-Oct-2022 21-Oct-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+43 202221059835 Published Prof. Puneet Tandon, Dr. K. Ponappa, 
+Mr. Rahul Soni
+AN IOT ENABLED THREE-
+DIMENSIONAL FOOD PRINTING 
+SYSTEM AND A METHOD FOR 
+OPERATION THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+19-Oct-2022 02-Dec-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+44 202221071229 Published Prof. Puneet Tandon, Dr. K. Ponappa, 
+Mr. Mithilesh Kumar Tiwari
+A HYBRID ADDITIVE 
+MANUFACTURING INCREMENTAL 
+FORMING SYSTEM AND A 
+METHOD FOR OPERATION 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+09-Dec-2022 23-Dec-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+45 202221070532 Published Dr. Harpreet Singh, Mr. Yogendra 
+Kumar Dwivedi
+A METHOD FOR PREPARING 
+MAGNETIC ABRASIVES
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+07-Dec-2022 30-Dec-2022
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+46 202121030901 Published Dr. Sangeeta Pandit, Mr. Rajat Kamble 	BLOCK PRINTING APPPARATUS
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+09-Jul-2021 13-Jan-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+47 202221001817 Published Dr Amrita Bhattacharjee,Mr. Vinu 
+Vimal V J
+A HANDHELD MULTIPURPOSE 
+KITCHEN GRATER, SLICER AND 
+MIXER.
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+12-Jan-2022 14-Jul-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+48 202221004009 Published Dr. Prabir Mukhopadhyay, Mr. Ankit 
+Basak
+MOBILITY ASSISTING DEVICE AND 
+METHOD OF CONFIGURING 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+24-Jan-2022 28-Jul-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+49 202221077132 Published Dr. Varun Bajaj, Dr.Irshad Ahmad 
+Ansari, Mr. Kapil Gupta
+A VIBRATION RECORDING DEVICE 
+FOR CONTROLLING THE AMBIENT 
+TEMPERATURE AND A METHOD 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+30-Dec-2022 27-Jan-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+50 202221075919 Published Dr. Ravi Panwar, Mr.Nikunj Goyal, Mr. 
+Dharmendra Singh
+A METHOD FOR DEVELOPING 
+HETEROGENEOUS COMPOSITE 
+FUSED PERFORATED MICROWAVE 
+ABSORBER
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+27-Dec-2022 13-Jan-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+51 202321001254 Published Dr. Sangeeta Pandit, Mr. Vinu Vimal V 
+J
+A TOOL FOR HARVESTING CROPS 
+AND ITS METHOD THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+29-Dec-2022 10-Mar-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+52 202321017100 Published
+Dr. Abhishek Verma, Dr. Avinash 
+Chandra Pandey, Dr. Jitendra Kumar, 
+Dr. Ashish Kumar Tripathi
+SYSTEM AND METHOD FOR NON-
+INVASIVE CONTINUOUS GLUCOSE 
+MONITORING OF DIABETIC 
+PATIENTS
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+14-Mar-2023 31-Mar-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+53 202321018150 Published Dr. Amrita Bhattacharjee, Mr.Anshuk 
+Asimeet Pani
+A PERSONAL MOBILITY VEHICLE 
+AND ITS METHOD TO OPERATE 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+17-Mar-2023 16-Jun-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+54 202321017102 Published Dr. Vijay Kumar Gupta, Mr. Manish 
+Shukla
+DEVICE FOR KNEE SLIDING AND 
+ROTARY MOTION MEASUREMENT
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+14-Mar-2023 31-Mar-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+55 202321035669 Published Dr. Vijay Kumar Gupta, Mr. Manish 
+Shukla
+AN ADJUSTABLE ORTHOTIC KNEE 
+BRACE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+23-May-2023 30-Jun-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+56 202321034075 Published
+Dr. Abhishek Verma, Dr. Harsh Mohan 
+Yadav, Mr. Yash Sahu, Mr. Janmesh 
+Kumar
+A SYSTEM AND METHOD FOR 
+RECORDING STUDENT 
+ATTENDANCE USING WIRELESS 
+NETWORKING TECHNOLOGY
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+15-May-2023 16-Jun-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+57 202321037352 Published Dr. Varun Bajaj, Mr. Kapil Gupta
+A REPRESENTATION-BASED 
+LEARNING SYSTEM FOR DIABETES 
+DETECTION USING ECG SIGNAL 
+AND A METHOD THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+30-May-2023 30-Jun-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+58 202321045617 Published Dr. Munesh Singh, Dr. Vijaypal Singh 
+Rathor
+AN AUTOMATED AMMONIA 
+TESTING SYSTEM FOR 
+FRESHWATER AQUACULTURE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+07-Jul-2023 22-Sep-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+59 202321053765 Published Ms. S Pavani, Dr. Prabir 
+Mukhopadhyay
+ANTHROPOMETRICALLY 
+DESIGNED INTERACTIVE 
+FURNITURE FOR HUMANS TO 
+REDUCE MUSCULOSKELETAL 
+DISORDERS (MSD)
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+10-Aug-2023 24-Nov-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+60 202321054167 Published Prof. Pravin Neminath Kondekar, Mr. 
+Aman Kushwaha
+AN ELECTRONIC DEVICE FOR 
+MANAGING CALLS AND A 
+METHOD THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+11-Aug-2023 24-Nov-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+61 202321053400 Published
+Dr. Manish Kumar Bajpai, Dr. Kusum 
+Kumari Bharti, Mr. Abhishek Dubey, 
+Mr. Abhijeet Singh
+MOISTURE DETECTION SYSTEM 
+FOR DETECTING MOISTURE 
+CONTENT OF STORED GRAINS 
+AND METHOD OF ITS OPERATION 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+09-Aug-2023 06-Oct-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+62 202321060613 Published
+Prof. Prashant Kumar Jain,Mr. Rahul 
+Kumar Choubey Mr. Gourav Kumar 
+Sharma
+A VACUUM COMPATIBLE 
+EXTRUDER HEAD
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+08-Sep-2023 20-Oct-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+63 202321059918 Published Dr. Amrita Bhattachrjee, Mr. Saad 
+Ahmed Shaikh
+A HUMAN POWERED LIGHT 
+EMITTING GUN TOY
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+06-Sep-2023 13-Oct-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+64 202321075984 Published
+Prof. Vijay Kumar GuptaMs. Ashi Mr. 
+Siddharth Rama Sushil Mr. Salunkhe 
+Mandar Ulhas
+A SENSOR BASED SYSTEM FOR 
+REAL TIME THREE DIMENSIONAL 
+POSITIONING OF CRANE HOOK 
+AND METHOD THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+07-Nov-2023 15-Dec-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+65 202321072375 Published Dr. Sangeeta Pandit Mr. Avinash Sahu 
+Mr. Rajat Kamble
+A WAX THREAD EXTRACTOR 
+MACHINE FOR EXTRACTING WAX 
+THREAD
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+23-Oct-2023 24-Nov-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+66 202321074226 Published
+Dr. Dip Prakash Samajdar Mr. Ekansh 
+Agarwala Mr. Abhijit Das Mr. Amit 
+Kumar
+DUAL-AXIS SOLAR TRACKING 
+SYSTEM
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+31-Oct-2023 08-Dec-2023
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+67 202421017516 Published Ms. Lakshmi
+Prof. Puneet Tandon
+A Braille imprinting device and its 
+method thereof 
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+11-Mar-2024 26-Jul-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+68 202421007931 Published
+Ms. Sakshi Patel
+Ms. Versha Yadav
+Ms. Ananya Varshney
+Prof. Puneet Tandon
+Easy cleaning device for janitors
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+06-Feb-2024 26-Jul-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+69 202421045715 Published
+Mr. Harsh Yadav
+Mr. Saurabh Akella
+Prof. Tanuja Sheorey
+Prof. Vijay Kumar Gupta
+A device for lower body 
+exoskeleton
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+13-Jun-2024 12-Jul-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+70 202421045824 Published
+Mr. Prakhar Raghuvanshi
+Mr. Thakur Ashwani Kumar 
+Mr. Pradeep Kushwaha
+Mr. Devendra Patil
+Mr. Mrinal Raj Tirkey
+Mr. Dugge Shashidhar
+Mr. Nikhilesh Shiva Raman Navile &
+Dr. Sangeeta Pandit
+Lower knee robotic’s exoskeleton 
+device for osteoarthritis patients 
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+13-Jun-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+71 202421050817 Published
+Mr. Ankit Kumar Gupta
+Mr. Harshal Y. Shahare
+Prof. Puneet Tandon
+Continuous Lubricating Ball-Tip 
+Forming Tool
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+03-Jul-2024 16-Aug-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+72 202421016804 Published
+Mr. Vivek Vasanta Bhandarkar
+Mr. Mithilesh Kumar Tiwari
+Prof. Puneet Tandon
+A system and a method for real-
+time detection of defects in 3D 
+printed parts
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+08-Mar-2024 26-Jul-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+73 202421007285 Published Dr. Vijaypal Singh Rathor
+Dr. Munesh Singh
+WI-Fi geofencing system for UAV 
+tracking and activity monitoring in 
+restricted perimeter
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+02-Feb-2024 01-Mar-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+74 202421049185 Published Prof. Prabin Kumar Padhy
+Prof. Vijay Kumar Gupta
+A System for autonomously 
+controlling a bed and its method 
+thereof
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+27-Jun-2024 26-Jul-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+75 202421031099 Published Mr. Trushna Gopalaro Khalode
+Prof. Puneet Tandon
+Mobility and Walking Assistance 
+Device for the Elderly and Disabled 
+persons
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+18-Apr-2024 17-May-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+76 202421028250 Published
+Mr. Shubham Choudhary, 
+Dr. Manish Kumar Bajpai & Dr. Kusum 
+Kumari Bharti  
+A Depressed detection system and 
+a method thereof
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+05-Apr-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+77 202421050264 Published Dr. Sangeeta Pandit Product delivery system
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+01-Jul-2024 06-Sep-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+
+--- PAGE BREAK ---
+
+78 202421045802 Published Prof. Puneet Tandon IoT enabled smart inhaler
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+13-Jun-2024 26-Jul-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+79 202421061536 Published Mr. Aakash Patnaik
+Dr. Pankaj Sharma
+An electronic device and its 
+method of fabrication
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+13-Aug-2024 06-Sep-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+80 202421046750 Published
+Rahul Soni
+Harshal Yadaorao Shahare
+K Ponappa
+P Tandon
+IOT-based culinary 3D printing 
+system with post-processing 
+module
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+18-Jun-2024 19-Jul-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+81 202421062012 Published
+Ashish Yadav
+Pushar Badoniya
+Dr. Manu Srivastava
+Prof. Prashant K. Jain
+Green substrate-based twin-
+shaped metal deposition for image 
+processing of functionally graded 
+deposition
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+14-Aug-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+82 202421072470 Published
+Dr. Manu Srivastava
+Mr. Pushkal Badoniya
+Mr. Ashish Yadav
+Prof. Prashant K. Jain
+An Adaptive Cooling System for 
+Twin Arc-Based Layered 
+Manufacturing (TALM)
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+25-Sep-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+83 202421081274 Published
+Ashish Yadav
+Pushkal Badoniya
+Dr. Manu Srivastava
+Prof. Prashant Kumar Jain
+Method of fabrication of green 
+triangular shaped substrates by 
+shaped metal deposition (SMD) 
+process
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+25-Oct-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+84 202421069044 Published
+Mr. Bhagwan Krishna Gupta
+Dr. Durgesh Singh
+Mr. Abhishek Kumar Chouhan
+System and Method for preventing 
+image of video forgery
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+12-Sep-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+85 427189-001 Published Ms Riya Jain
+Dr. K. Ponappa Bird Feeder
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+16-Aug-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+86 202421053845 Published
+A.A. Kulkarni
+Aadish A. Patel
+Arushi Chandak
+T S Suryawanshi
+Dr. Amrita Bhattarcharjee
+A dual-mode desk lamp and 
+method of operation
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+15-Jul-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+87 202421071250 Published Dr. Amrita Bhattacharjee An integrated Rack-in-Sink 
+Dishwasher 
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+20-Sep-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+88 202421059037 Published Dr. Sachin Kumar Jain
+Dr. Vinod Kumar Jain
+Distribution Transformer Overload 
+Monitoring and Failure 
+Management
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+05-Aug-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+89 202421091552 Published
+Pankaj Kumar
+Rahul Ukey
+Rajat Kamle
+Dr. Sangeeta Pandit
+An adaptable Workstation for 
+Embroidery
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+25-Nov-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+90 202421085309 Published
+Pankaj Kumar
+Rahul Ukey
+Avinash Sahu
+Dr. Sangeeta Pandit
+A raw Mango Cutting Tool
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+07-Nov-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+91 202421080714 Published Tushar Choudhary
+Tanuja Sheorey
+A Double pass solar air heater 
+device and method of operation 
+there of 
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+23-Oct-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+92 202421099126 Published
+Sneha Anil Patni
+Shanu Priya Garg, 
+Sai Pranathi Boda, 
+Charvi Golechha, 
+Falguni    Chandrashekhar Katre &
+Dr. Amrita Bhattacharjee
+An amusement device for power 
+generation 
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+14-Dec-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+93 202421078650 Published
+Fayez Hossain, 
+Parth Sanjay Patil, 
+Tanishq Hemant Kumbhare, 
+Ved Dilip Dabhade, 
+Sarthak Jain & 
+Dr. Amrita Bhattacharjee
+An Oven and method of its 
+operation thereof
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+16-Oct-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+94 202421086942 Published
+Akshra Vajja
+Jyotsana Tripathi
+Rahul N Nadkarni
+Revathy Raj N
+Shraddha Singh
+Vishrut Sagar
+Dr. Amrita Bhattacharjee
+An adaptable tote bag
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+11-Nov-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+95 202421065373 Published Riya Jain
+Anant Prakash Yadav
+A backpack integrated with 
+multifunctional lap
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+29-Aug-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+96 202421065414 Published
+Mr. Sarvesh Tripathi
+Mr. Gaurav Prahlad Chandarkar
+Dr. Tripti Singh
+A system and a method of 
+managing compensation claims 
+from wildlife encounters
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+29-Aug-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+97 202421050733 Published
+Rahul Soni
+Dr. Shekhar Srivastava
+Dr. K. Ponappa
+Dr. Puneet Tandon
+A smart powder dosing system
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+02-Jul-2024 16-Aug-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+98 202421050264 Published
+Dr. Sangeeta Pandit
+Rahul D Uikey
+Pankaj Mishra
+Pushpendra Adhikari
+Product delivery system
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+01-Jul-2024 06-Sep-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+99 202421071250 Published
+Dr. Amrita Bhattacharjee
+Anjali Somnath Sankalp
+Janhavi Prasad Kadam
+Satwik Baruri
+An integrated rack-in-sink 
+dishwasher
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+20-Sep-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+100 202421072793 Published Dr. Manish Bajpai
+Mr. Kailash Kalare
+A method for image reconstruction 
+in computed tomography (CT) scan
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+26-Sep-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+101 202421080493 Published
+Prof. Tanuja Sheorey
+DeviSingh Rawat
+Mayur Mungole
+An embedded microchannel heat 
+sink for cooling processing chip
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+23-Oct-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+102 202421085439 Published
+Dr. Manu Srivastava
+Mr. Ashish Yadav
+Dr. Sandeep Rathee
+Prof. Pulak Mohan Pandey
+A device for providing friction stir 
+welding
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+07-Nov-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+103 202421091087 Published
+Anurodh Kumar, 
+Amit Vishwakarma & 
+Varun Bajaj
+A System for classifying a 
+colorectal tissue and method of 
+operation thereof 
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+22-Nov-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+104 202421092815 Published
+Mr. K. Gnaneshwar
+Prof. P.K. Padhy
+Rishika Trivedi
+Pushkar Prakash Arya
+A system and method for tracking 
+maximum solar energy
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+27-Nov-2024
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+105 201621038901 Granted Prof. Puneet Tandon, Mr. Ganesh S. 	ENERGY EFFICIENT COOKING 
+DEVICE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+15-Nov-2016 16-Aug-2022 403582
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+106 202021030820 Granted
+Mr. Soumil Singh Panwar Ms. Ayushi 
+Gupta Mr. Mohammad Abdul AhadMr. 
+Tanai Mathur 
+A FRUGAL LAUNDRY SYSTEM AND 
+METHOD OF ITS OPERATION 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+20-Jul-2020 28-Dec-2022 415695
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+107 201721006539 Granted
+Prof	 Puneet Tandon
+Satwik Priyadarshi,
+Saurabh Verma, 
+Prashant K. Jain 
+AN INCREMENTAL SHEET 
+FORMING PROCESS
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+02-Jun-2017 23-Jan-2024 502564
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+108 201821039737 Granted Prof. Puneet Tandon
+Mr. Nishant Kumar
+A LAPAROSCOPIC CLIP 
+APPLICATOR AND METHOD 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+24-Apr-2020 28-Feb-2024 516328
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+109 201821038852 Granted Prof. Puneet Tandon                        Mr. 
+Dawn Varghese 
+A WEARABLE DEVICE FOR 
+POSTURE MONITORING AND 
+METHOD THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+17-Apr-2020 01-Dec-2023 479857
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+110 201821038853 Granted Mr. Nirmal Kumar
+ Prof. Puneet Tandon
+A LAPAROSCOPIC DEVICE AND 
+METHOD THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+17-Apr-2020 23-Feb-2024 514782
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+111 202021016334 Granted
+Prof. Tanuja Sheorey
+Prof. V.K. Gupta
+Mr. Rakesh Kumar Haldar
+A WEARABLE BLOOD 
+EXTRACTION AND SAMPLING 
+DEVICE AND METHOD OF ITS 
+OPERATION THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+22-Oct-2021 15-Mar-2024 527640
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+112 202021024822 Granted
+Dr. Dinesh Kumar V.
+Dr. Manoj Singh Parihar
+Mr. Abhishek Pahuja
+SOLAR CELL DEVICE WITH 
+IMPROVED ABSORPTION AND 
+TRAPPING EFFICIENCY AND 
+METHOD OF ITS WORKING 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+17-Dec-2021 30-Aug-2024 549350
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+113 202021026301 Granted Dr. Ravi Panwar                                 Mr. 
+Ravi Yadav
+A PROCESS FOR DEVELOPING 
+BROADBAND MICROWAVE 
+ABSORBING COMPOSITE USING 
+HETEROGENEOUS ELECTRONIC 
+WASTE OF DISCARDED 
+BATTERIES AND A PRODUCT 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+24-Dec-2021 30-Nov-2023 475548
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+114 202021039785 Granted Dr. Biswajeet Mukherjee
+Dr. Monika Chauhan 
+DIELECTRIC RESONATOR 
+ANTENNA (DRA) SYSTEM AND 
+METHOD OF DESIGNING THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+17-Jun-2022 24-Jun-2024 542625
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+115 202021000848 Granted
+Mr. Prakhar Khemka
+Dr. Harpreet Singh
+Prof. Tanuja Sheroy 
+POLYMER MATRIX COMPOSITE 
+MANUFACTURING MACHINE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+17-Jan-2020 29-Feb-2024 517201
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+116 202021042365 Granted
+Prof. Puneet Tandon                         Mr. 
+Yogesh K. Bhanu                        Mr. 
+Nimit N. Shah
+Mr. Prasad Gadve
+Dr. Vipul Kalley
+A DEVICE TO TREAT PNEUMO-
+HYDRO THORAX
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+01-Apr-2022 09-Feb-2024 509064
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+
+--- PAGE BREAK ---
+
+117 202021041252 Granted Dr. Prabir Mukhopadhyay              Mr. 
+Nimit Nitinbhai Shah
+A BICYCLE CONVERTIBLE TO A 
+TRICYCLE CART SYSTEM AND 
+METHOD OF ITS OPERATION 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+23-Mar-2022 22-Sep-2023 453790
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+118 202021041871 Granted Prof. Puneet Tandon                        Ms. 
+Rishika Kedia
+A COLLAPSIBLE GARMENT 
+HANGER
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+17-Jun-2022 15-Mar-2024 528343
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+119 202021053251 Granted Dr. Shivdayal Patel
+Prof. Tanuja Sheorey
+TWO-POINT OXYGEN AND/OR AIR 
+SUCTION CARDIO-PULMONARY 
+RESUSCITATION (CPR) DEVICE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+10-Jun-2022 06-Aug-2024 547143
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+120 202021053250 Granted
+Prof. Puneet Tandon                         Mr. 
+Nimit Nitinbhai   
+Shah
+FLUID DISPENSING DEVICE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+10-Jun-2022 06-Mar-2024 520931
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+121 202121001943 Granted Mr. Tejkaran Narolia
+Prof. Vijay Kumar Gupta
+SYSTEM AND METHOD FOR 
+HARVESTING ENERGY
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+22-Jul-2022 31-Jul-2024 546810
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+122 202121025733 Granted Prof. Puneet Tandon                         Mr. 
+Yogesh K. Bhanu
+AN ELECTRIC PLUG AND ITS 
+METHOD OF UNPLUGGING
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+18-Nov-2022 22-May-2023 432387
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+123 202121012265 Granted
+Ms. Shivangi Pande
+Mr. Puluguju Daniel Akhil Kumar
+Dr. Biswajeet Mukherjee
+ASYMMETRIC UMBRELLA WITH A 
+STRAIN REDUCING HAND BAND
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+23-Sep-2022 24-Jul-2024 545802
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+124 202121001685 Granted Dr. Ravi Panwar
+Mr. Varun Chaudhary
+A PROCESS FOR PRODUCING A 
+CUSTOMIZED CONFORMAL 
+ELECTROMAGNETIC 
+INTERFERENCE SHIELDING 
+STRUCTURE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+15-Jul-2022 07-Mar-2024 521432
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+125 202121001563 Granted Prof. Puneet Tandon                         Mr. 
+Yogesh K. Bhanu
+A SYSTEM FOR SUPPORTING BODY 
+MOVEMENTS WHILE USING A 
+TOILET SEAT
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+15-Jul-2022 15-Jan-2024 499317
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+126 202221031928 Granted
+Dr. Vijay Pal Singh Rathor
+Dr. Munesh Singh
+Mr. Bharat Garg
+SYSTEM AND METHOD FOR 
+IMPLEMENTING INPUT 
+DEPENDENT KEY-BASED LOGIC 
+LOCKING TO SECURE 
+INTEGRATED CIRCUIT
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+17-Jun-2022 14-Mar-2024 526207
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+127 202221040831 Granted Prof. P K Padhy
+Ms Rishika Trivedi
+CONTROL SYSTEM AND METHOD 
+FOR OPTIMIZING PARAMETRIC 
+VARIATION IN AN AUTOMOBILE
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+09-Sep-2022 07-Mar-2024 521789
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+128 202221058263 Granted Mr. Neel Padia
+Dr. Sangeeta Pandit
+A FIXTURE FOR A MEASURING 
+INSTRUMENT
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+21-Oct-2022 06-Feb-2024 507776
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+129 202221059835 Granted
+Prof. Puneet Tandon                          Dr. 
+K. Ponappa                                    Mr. 
+Rahul Soni
+AN IOT ENABLED THREE-
+DIMENSIONAL FOOD PRINTING 
+SYSTEM AND A METHOD FOR 
+OPERATION THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+02-Dec-2022 09-May-2024 537498
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+130 202221071229 Granted
+Prof. Puneet Tandon 
+Dr. K. Ponappa                                   Mr. 
+Mithilesh 
+Kumar Tiwari
+A HYBRID ADDITIVE 
+MANUFACTURING INCREMENTAL 
+FORMING SYSTEM AND A 
+METHOD FOR OPERATION 
+THEREOF
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+23-Dec-2022 29-Feb-2024 517754
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+131 202221070532 Granted Dr. Harpreet Singh
+Yogendra Kumar Dwivedi
+A METHOD FOR PREPARING 
+MAGNETIC ABRASIVES
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+30-Dec-2022 22-Feb-24 513704
+PDPM-Indian Institute of 
+Information Technology Design 
+and Manufacturing, Jabalpur
+https://iprsearch.ipindia.gov.i
+n/PublicSearch/PublicationS
+earch/ApplicationStatus
+
+--- PAGE BREAK ---
+
+
+
+--- PAGE BREAK ---
+
+
+
+--- PAGE BREAK ---
+
+Granted

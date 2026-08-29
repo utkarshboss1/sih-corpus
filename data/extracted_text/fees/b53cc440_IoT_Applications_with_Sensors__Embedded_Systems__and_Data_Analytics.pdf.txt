@@ -1,0 +1,57 @@
+Title: NewIoT Applications with Sensors, Embedded Systems, and Data Analytics
+URL: http://ict.iiitdmj.ac.in/Winter FDP_2025/IoT Applications with Sensors, Embedded Systems, and Data Analytics.pdf
+Source Page: http://ict.iiitdmj.ac.in/WinterFDP_2025.html
+Pages: 1
+Category: fees/fee-structure
+Status: current
+
+Jointly Organized by 
+ 
+Registration link – Please ﬁll in the  registration form 
+using the following link:
+https://forms.gle/gJWniP6pnn4Xq9vp7
+Registration fee: INR 500/- 
+Last Date for Registration: February 13, 2025
+February 17 - 28, 2025 : Online live streaming
+Course Contents and Schedule  
+ [February 17 - 28, 2025, 4:00 PM to 8:00 PM] 
+▪ IoT Fundamentals: Introduction to IoT and its applications.
+▪ Hardware and Platforms: Arduino hardware, Tinkercad for simulations, and hands-on prototyping.
+▪ Programming and Communication: IoT programming environments, serial communication, and protocols like 
+UART, I2C, and SPI.
+▪ Networking and Cloud Integration: WiFi, LoRaWAN, cloud platforms, and IoT databases.
+▪ Data Analytics in IoT: Collecting, processing, and analyzing data from IoT devices using cloud-based tools and 
+databases.
+▪ Hands-on skills using platforms like Tinkercad, Arduino, and cloud databases for IoT experimentation.
+▪ Demonstration of effective pedagogy strategies for teaching IoT concepts and tools.
+Prof. Vijay Kumar Gupta, 
+Joint- Principal Coordinator, IIITDM Jabalpur
+Email: vkgupta@iiitdmj.ac.in, 
+Mobile: 91-9425163037
+Prof. Sanjeev Manhas and Prof. Rahul Thakur, 
+Principal Coordinator, IIT Roorkee 
+Email: eict@iitr.ac.in
+Online payment details:
+• Internet banking
+   Beneﬁciary Name: PDPM IIITDM Jabalpur
+   Bank Name: INDIAN BANK
+   A/C  No. : 50018692852
+   IFSC Code: IDIB000M694
+• UPI ID: iiitdmj@indianbk
+• Prof. Rahul Thakur, IIT Roorkee
+• Prof. Sudeepta Mishra, IIT Ropar
+• Dr. Anbumunee Ponnaih, Chief Technical Ofﬁcer, 
+IBM India
+Coordinators 
+ RESOURCE PERSONS
+Registration Details
+Contact Details
+• Email: academy@iiitdmj.ac.in, eict@iiitdmj.ac.in
+• Mr. Durgesh Kushwaha (+91 7898670354)
+Online Winter Faculty Development Programme 
+IoT Applications with Sensors, Embedded Systems, and Data Analytics
+IIITDM Jabalpur
+ IIT Guwahati 
+NIT Patna IIT Roorkee
+ MNIT Jaipur
+E&ICT Academy, PDPM IIITDM Jabalpur

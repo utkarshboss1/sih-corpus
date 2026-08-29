@@ -1,0 +1,59 @@
+Title: NewAI and Deep Learning
+URL: http://ict.iiitdmj.ac.in/Winter FDP_2025/AI and Deep Learning_flyer.pdf
+Source Page: http://ict.iiitdmj.ac.in/WinterFDP_2025.html
+Pages: 1
+Category: fees/fee-structure
+Status: current
+
+Jointly Organized by
+Registration link– Please fill in the  registration form 
+using the following link:
+https://forms.gle/vdkyacEE2SWxwPu89
+Registration fee: INR 500/-
+Last Date for Registration: January 27, 2025
+February 01 - 23, 2025 :  (Weekends only- Sat, Sun) Online live streaming
+Schedule and Course Contents  
+[February 01 - 23, 2025 Saturdays and Sundays, 10:30 AM - 01 PM, 2:30 PM – 05:00 PM] 
+▪ Brief introduction to AI and machine learning, Neural networks, Logistic regression, Forward and backward
+propagation, Vanishing and exploding gradient problems. Regularization and optimization.
+▪ Convolutional neural network (CNN), Activation maps, Standard CNN architectures and emerging networks.
+CNN for classification and regression problems, Concept of transfer learning.
+▪ Sequence modeling: Recurrent Neural Network (RNN), LSTM and GRU, Attention models and transformer
+networks. Applications of sequence models, Large language models–ChatGPT.
+▪ Different types of deep neural networks, vision transformers, Applications of Deep neural networks in
+different domains, Explainability of deep learning models.
+▪ Generative modelling using deep neural networks, autoencoders and variational autoencoders, Generative
+Adversarial Networks and their applications
+Dr. Amit Vishwakarma, 
+Principal Coordinator, IIITDM Jabalpur
+Email: amitv@iiitdmj.ac.in, 
+Mobile: 91-8486491176
+Online payment details:
+• Internet banking
+Beneficiary Name: PDPM IIITDM Jabalpur
+Bank Name: INDIAN BANK
+A/C  No. : 50018692852
+IFSC Code: IDIB000M694
+• UPI ID: iiitdmj@indianbk
+• Dr. R. Balasubramanian, IIT Roorkee
+• Prof. Santosh Kumar Vipparthi, IIT Ropar
+• Dr. Subrahmanyam Murala, Trinity College, Dublin
+• Prof. Pritee Khanna, PDPM IIITDM Jabalpur
+• Dr. Amit Vishwakarma, PDPM IIITDM Jabalpur
+• Dr. Shivram Dubey, IIIT Allahabad
+• Dr. Varun Bajaj, MANIT Bhopal
+Coordinator
+ RESOURCE PERSONS
+Registration Details
+Contact Details
+• Email: academy@iiitdmj.ac.in, eict@iiitdmj.ac.in
+• Mr. Durgesh Kushwaha (+91 7898670354)
+Online Winter Faculty Development Programme
+AI and Deep Learning 
+IIT Guwahati
+NIT Patna
+IIT Roorkee
+ NIT Warangal
+MNIT Jaipur
+IIITDM Jabalpur
+E&ICT Academy, PDPM IIITDM Jabalpur

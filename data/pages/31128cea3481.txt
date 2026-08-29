@@ -1,0 +1,97 @@
+Title: Electronics and ICT Academy - IIITDM Jabalpur
+URL: http://ict.iiitdmj.ac.in/scpser.html
+Category: calendars/academic-calendar
+Status: historical
+
+Electronics and ICT Academy - IIITDM Jabalpur
+Home
+Governance
+Programmes
+People
+States
+Contact Us
+Quick Links
+About Us
+About the Academy
+About IIITDM Jabalpur
+About Jabalpur
+Apply Online
+Important Information for all courses
+Job Openings
+Our Partners
+IIITM Gwalior
+IIT Indore
+MANIT Bhopal
+Accommodation
+All the selected participants will be provided boarding & lodging in the institute premise on nominal charges (as mentioned in the table). No Travelling allowance will be paid by the Academy.
+Soft Computing and Programming for Science and Engineering Research
+September 15-20, 2018
+Course Material
+Schedule
+Download Brochure
+Apply Online
+Course Objectives:
+The course is designed to provide comprehensive knowledge and training on soft computing starting from basics to the emerging techniques and their applications. Optimization is an important aspect of solution design for problems in science, engineering and social sciences. The present course aims at providing theoretical knowledge and hands-on training on optimization through fundamental and advanced soft computing approaches such as Fuzzy Logic, Genetic Algorithms, Particle Swarm Optimization, and Deep Neural Networks. In the lab sessions participant will be exposed to programming skills for using soft computing techniques in MATLAB\Python.
+The course outcome is envisioned as enhancement of knowledge-base on optimization techniques and confidence-building among faculty members in using soft computing approaches for optimization problems in different application domains. After successfully completing the course, the participants will be able to apply these techniques and suitably train the algorithms for optimized performance.
+Course contents:
+The course aims to provide comprehensive exposure to Soft Computing Techniques in Optimization. The topics include:
+Fuzzy Logic and Applications
+ANN and Advances in Deep Neural
+
+Networks
+Evolutionary Algorithms and their Applications
+Swarm Intelligent Systems and
+
+Applications
+Case Studies and Emerging Optimization Techniques
+Algorithm Programming for different applications in MATLAB\Python
+Who can attend:
+Programme is open to faculty from all
+colleges  and universities preferably from the states of Madhya Pradesh, Chhattisgarh,  and Maharashtra. Faculty members from other states are also eligible. Industry  personnel working in the concerned/allied discipline may also apply.
+Limited  seats are available
+for research scholars.
+How to apply:
+Online:
+The participants may log on to the  website
+ict.iiitdmj.ac.in and fill up the application form selecting the  name of the course.
+Registration fee can also be paid to account No. 50302042708 (Allahabad Bank, Mehgawan, IIITDM Branch, IFSC Code: ALLA0212433) by CASH/NET BANKING/NEFT.
+You may also send scanned copy of your completed application form to  academyiiitdmj@gmail.com. Application format may be downloaded from the website  (Also given in this brochure). Print out of the filled in application form duly  endorsed by the forwarding authority and a demand draft of applicable amount  (as given below) in favour of 'Electronics and ICT Academy, IIITDMJ' payable at  Jabalpur may be sent to the address given below. No Travelling Allowance will  be paid by the Academy.
+Important Dates:
+Last Date of Online Registration:  September 10, 2018 Spot Registration also available if seats are available.  Course Dates: September 15-20, 2018
+Registration Fee  :
+Academic: Rs.  1000/- (Gen/OBC), Rs. 500/- (SC/ST)
+Industry: Rs. 5000/-
+(Includes lunch +  tea)
+Accommodation  charges (if needed):
+Rs. 1000/- (includes breakfast + dinner)
+Resource Persons:
+Prof. Narayan Prasad Padhy
+Professor, IIT Roorkee
+Prof. R. K. Agrawal
+Professor, Jawaharlal Nehru University, New Delhi
+Prof. Aparajita Ojha
+Professor, PDPM IIITDM Jabalpur
+Prof. Vijay Kumar Gupta Professor, PDPM IIITDM Jabalpur
+Dr. Prabin Kumar Padhy
+
+Associate Professor, PDPM IIITDM Jabalpur
+Dr. Pavan Kumar Kankar
+
+Assistant Professor, PDPM IIITDM Jabalpur
+Dr. Sachin Kumar Jain
+
+Assistant Professor, PDPM IIITDM Jabalpur
+Course Coordinators:
+Prof. Vijay Kumar Gupta
+Email: vkgupta@iiitdmj.ac.in
+Mob.:-9425163037
+Prof. Aparajita Ojha
+Email: aojha@iiitdmj.ac.in
+Mob.:-9425800334
+Contact us:
+Electronics and ICT Academy
+PDPM Indian Institute of Information Technology, Design and Manufacturing, Jabalpur,
+Dumna Airport Road, Jabalpur 482005
+Email: academyiiitdmj@gmail.com
+Website: ict.iiitdmj.ac.in
+Copyright © ict.iiitdmj.ac.in

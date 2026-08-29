@@ -1,0 +1,198 @@
+Title: Computer Science department IIITDM Jabalpur
+URL: http://cse.iiitdmj.ac.in/faculty_page.php?id=pkhanna@iiitdmj.ac.in
+Category: fees/fee-structure
+Status: current
+
+Computer Science department IIITDM Jabalpur
+PhD Admission for Session 2026-27
+Why Join CSE@IIITDMJ
+An environment and the curriculum that provide you the right blend of flexibility and formality to nurture your dreams and help shaping, polishing them to turn into a reality...
+...and a catalyst for the sustainable socio-economic development of the country...
+Expert teachers
+A good teacher can ignite the imagination, and instill a love of learning. One looks back with appreciation to the brilliant teachers, but with gratitude to those who touched our human feelings.
+Study Environment
+It is an environment where children can experiment and try out new ideas without fear or failure. Learning is a kind of natural food for the dwelling mind. Self education is the key to learn.
+Research
+Conduct cutting-edge research in most of the principal areas of the field, lead a broad range of multi-disciplinary initiatives that demonstrate the transformative power of Computer Science and Computer Engineering
+Interactive Study
+Interactive learning can take many different forms. Students strengthen their critical thinking and problem-solving skills which can take place across the curriculum with or without technology.
+Image Processing and Computer Vision
+Vision:
+The group aims to discover and realize innovative ideas in computer imaging and vision for the betterment of mankind. Computer vision is a field ..
+Details
+Machine Intelligence
+Vision:
+Machine Intelligence Research Group focuses on the mathematical underpinnings of intelligent behavior. The goal is to develop formal tools for the ..
+Details
+IoT and Embedded Systems
+Vision:
+This research group is effectively focusing on developing IoT based solutions related to smart home, smart cities, energy metering, agriculture ..
+Details
+IoT and Embedded Systems
+Vision:
+This research group is effectively focusing on developing IoT based solutions related to smart home, smart cities, energy metering, agriculture ..
+Details
+PhD Admission for Session 2026-27
+Atul Gupta
+Professor
+Research Interest
+Software Engineering, Machine Learning, Data Science , NLP
+Phone:
++91-761-2632139
+Email:
+atul@iiitdmj.ac.in
+Intranet Link:
+https://sites.google.com/site/atulkg/
+Profile
+Aparajita Ojha
+Professor
+Research Interest
+Mathametics in Computer Science, Computer Aided Geometric Design, Finite Elements, Spline Theory
+Phone:
++91-761-2632 044
+Email:
+aojha@iiitdmj.ac.in
+Intranet Link:
+http://web.iiitdmj.ac.in/~aojha/
+Profile
+Pritee Khanna
+Professor
+Research Interest
+Biometrics, Image Retrieval and Indexing, Dynamic Gesture Recognition, Biomedical image processing, Computer Aided Product Design
+Phone:
++91 (761) 279 4222
+Email:
+pkhanna@iiitdmj.ac.in
+Intranet Link:
+http://web.iiitdmj.ac.in/~pkhanna/
+Profile
+Sraban Kumar Mohanty
+Assistant Professor
+Research Interest
+I/O Efficient Algorithms, Graph Clustering, Security Issues in Cloud Computing
+Phone:
++91-761-2794224
+Email:
+sraban@iiitdmj.ac.in
+Intranet Link:
+http://faculty.iiitdmj.ac.in/faculty/sraban
+Profile
+Manish Kumar Bajpai
+Assistant Professor
+Research Interest
+(On Lien)
+Phone:
++91-761-279 4227
+Email:
+mkbajpai@iiitdmj.ac.in
+Intranet Link:
+http://web.iiitdmj.ac.in/~mkbajpai/
+Profile
+Ayan Seal
+Assistant Professor
+Research Interest
+Biometric, Remote Sening, Medical Imaging, Object Recognition, Clustering and Fractal
+Phone:
+07612794229(O)
+Email:
+ayan@iiitdmj.ac.in
+Intranet Link:
+www.web.iiitdmj.ac.in/~ayan
+Profile
+Ranjeet Kumar Ranjan
+Assistant Professor
+Research Interest
+Data Warehousing, Applied Machine Learning and Deep Learning, Soft Computing.
+Phone:
+Email:
+ranjeet.kr@iiitdmj.ac.in
+Intranet Link:
+Profile
+Durgesh Singh
+Assistant Professor
+Research Interest
+Image and Video Processing,Digital Watermarking,Machine Learning
+Phone:
+9473929004
+Email:
+durgesh@iiitdmj.ac.in
+Intranet Link:
+#
+Profile
+Ashish Singh Parihar
+Assistant Professor
+Research Interest
+Theoretical Computer Science, Distributed Systems, Wireless Networks, Big DATA
+Phone:
+Email:
+ashish.parihar@iiitdmj.ac.in
+Intranet Link:
+Profile
+Nitish Andola
+Assistant Professor
+Research Interest
+Network Security, Blockchain
+Phone:
+Email:
+nitish.andola@iiitdmj.ac.in
+Intranet Link:
+Profile
+Akshay Pandey
+Assistant Professor
+Research Interest
+WebGIS, Deep Learning, Agriculture, Unmanned Aerial Systems Engineering, Remote Sensing
+Phone:
+Email:
+drakshay@iiitdmj.ac.in
+Intranet Link:
+Profile
+Shivansh Mishra
+Assistant Professor
+Research Interest
+Social Network Analysis, Link Prediction, Community Detection, Influence Maximization
+Phone:
+Email:
+shivansh@iiitdmj.ac.in
+Intranet Link:
+Profile
+Primary Contributor:
+Sawan Rai
+Profile
+Title:
+Method Level Source Code Summarization for Java Methods
+Description:
+In Collaboration with:
+Primary Contributor:
+Neha Gour
+Profile
+Title:
+OCT Disease Classification using Deep Convolutional Neural Networks
+Description:
+In Collaboration with:
+Primary Contributor:
+Neha Gour
+Profile
+Title:
+Image Denoising Techniques for Noise Reduction in Optical Coherence Tomography Images
+Description:
+In OCT images speckle noise is present. Denoising these images is the first step towards detection of diseases like diabetic macular edema and dry age-related macular degeneration.
+In Collaboration with:
+Our Courses
+B.Tech
+4 Years
+Bachelor of Technology (B.Tech) Programme
+Institute offers four year undergraduate degree (B.Tech) programme in Computer Science & Engineering. The course curriculum for the undergraduate program gives the..
+Details
+M.Tech
+2 Years
+Master of Technology (M.Tech) Programme
+Institute offers two year post graduate degree (M.Tech) programme in Computer Science & Engineering. The minimum residential requirement for the program is four..
+Details
+PhD
+As Needed
+Doctor of Philosophy (PhD) Programme
+Institute offers doctoral degree (PhD) programme in Computer Science & Engineering.
+Details
+Our Recruiters
+Computer Science Department IIITDM Jabalpur
+Back to top

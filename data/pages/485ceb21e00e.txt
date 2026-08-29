@@ -1,0 +1,137 @@
+Title: PDPM IIITDMJ E-Learning Portal
+URL: https://moodle.iiitdmj.ac.in/
+Category: phd/doctoral-regulations
+Status: current
+
+PDPM IIITDMJ E-Learning Portal
+Skip to main content
+Skip course categories
+Course categories
+Collapse all
+Undergraduate Courses
+CSE
+DS
+Sem – I
+(2)
+Sem – III
+(1)
+OE
+(1)
+Sem – V
+(5)
+OE
+(1)
+ECE
+ME
+Sem-II
+(4)
+Sem-IV
+DC
+(4)
+OE
+(3)
+IT Workshop - II
+(1)
+NS
+Sem – I
+(2)
+Sem – III
+OE
+(2)
+YLC
+SEM I & II
+(2)
+SEM III & IV
+(1)
+SEM V & VI
+(2)
+SEM VII & VIII
+(1)
+Postgraduate Courses
+ECE
+Sem - I
+(9)
+OE1
+(4)
+Sem - III
+(2)
+Sem - II
+(5)
+OE
+(2)
+CSE
+Sem - I
+Sem - III
+(2)
+Sem - II
+OE
+ME
+Sem - I
+(9)
+OE1
+(12)
+Sem - III
+(2)
+Sem - II
+OE
+(5)
+Mechatronix
+Sem - I
+(4)
+Sem - III
+(2)
+Sem - II
+DS
+Sem - I
+(1)
+Sem - III
+(16)
+Sem - II
+(10)
+PhD Courses
+CSE
+Sem – I
+Sem-II
+OE
+(5)
+ECE
+Sem – I
+(6)
+Sem-II
+OE
+(7)
+ME
+Sem – I
+(6)
+Sem-II
+(5)
+NS
+Mathematics
+Sem – I
+(3)
+Sem-II
+Physics
+Sem – I
+(5)
+Sem-II
+DS
+Sem – I
+(1)
+OE
+Sem – I
+(8)
+Sem-II
+OE
+(2)
+English
+Sem – I
+(2)
+OE
+Sem – I
+(4)
+Sem-II
+Common Courses (UG, PG & PhD)
+CSE
+(7)
+Moodle Trainings
+(1)

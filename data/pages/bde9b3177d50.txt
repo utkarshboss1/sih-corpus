@@ -1,0 +1,83 @@
+Title: Workshop on AI and Deep Learning
+URL: http://ict.iiitdmj.ac.in/Workshop-AI&DL/index.html
+Category: forms/institutional-forms
+Status: historical
+
+Workshop on AI and Deep Learning
+About Electronics & ICT Academy at IIITDM Jabalpur
+Department of Electronics and Information Technology, Government of India has instituted four Electronics
+				and ICT Academies with one academy at IIITDM Jabalpur. Primary objective of the academy is to prepare
+				manpower for two important missions - 'Digital India' and 'Make in India'. The Academy aims at the design
+				and implementation of scalable training programmes in niche areas of electronics and ICT for the
+				development of required knowledge base, skills and tools to unleash the talent of Indian population. In
+				addition to this, the academy conducts training programmes and research promotion workshops in
+				different emerging areas of technology and science for corporate sector and educational institutions. The
+				Academy is envisioned to become a central hub of activities on training, consultancy work and entrepreneurship programmes.
+About IIITDM Jabalpur
+Institute of Information Technology Design and Manufacturing Jabalpur (IIITDMJ), established by MHRD
+				Govt. of India in collaboration with Govt. of Japan in 2005 with a focus on education and research in IT
+				enabled Design and Manufacturing. The Institute offers undergraduate, post graduate and PhD
+				programmes in Design, Computer Science and Engineering, Electronics and Communication Engineering,
+				Mechanical Engineering and PhD in Natural Sciences. To build strong partnership with industry, Institute
+				offers six months long internship to the UG/PG students as part of their curriculum. Under IIIT act, the
+				Institute has been declared an Institute of National Importance in January 2015. The Institute campus is
+				being developed on 250 acres of land next to Dumna Nature Park. The lush greenery campus provides an
+				ideal setting for learning and creativity.
+Quick Links
+Registration Form
+IIITDM Jabalpur
+Venue & Date
+E&ICT Lab at IIITDMJ Campus
+September 17 - 21 , 2019
+Accomodation
+Boarding & lodging in the institute premise shall be provided on
+nominal charges
+Course Co-coordinator
+Prof. Aprajita Ojha
+Email id - aojha@iiitdmj.ac.in
+Resource Persons
+Mr. Nishant Khare
+Email id - nishantk@iiitdmj.ac.in
+Mr. Samir Jain
+Email id - samirjain@iiitdmj.ac.in
+Ms. Poornima Singh Thakur
+Email id - poornima@iiitdmj.ac.in
+Who can apply:
+Open to all with elementary
+coding experience in any language and having
+engineering/science background.
+About the course
+This course is designed to provide an exposure to the fundamentals of Artificial Intelligence and Deep Learning. Participants will learn to apply deep learning techniques to solve the real-world research and industry problems. Hands-on training and practice sessions will help participants gain confidence on deep learning concepts by creating their own neural networks, object detection models etc.  The course will be useful for faculty of engineering and sciences who are interested in the learning recent AI trends and their applications in areas like image processing, computer vision and robotics.
+Content and Schedule
+Day 1:  Introduction to AI and Recent Trends & Artificial Neural Networks
+: Overview of AI and  different forms of machine learning, Artificial Neural Networks, Feedforward  Neural networks, Gradient Descent and the back propagation algorithms, Regularization  and Optimization. Difference between typical machine learning and deep learning
+Practice  Session:
+Introduction  to Python Programming, Tensorflow and Keras. Making a Neural Network, training  and testing. Saving the best weights and model.
+Day 2:  Convolutional Neural Networks – Part I
+: Convolutional Neural Network  (CNN), Convolution/Pooling layers, Some Standard CNN architectures like AlexNet,  VGGNet,
+Practice  Session:
+Building  a CNN model, CNN for image classification. Using Googel Colab for building and  training Deep Learning Models.
+Day 3:  Convolutional Neural Networks – Part II
+: More on CNN, GoogLeNet,  ResNet and more recent networks, Transfer Learning, Autoencoders.
+Practice  Session:
+Using  pretrained models, Applying GoogleNet and ResNet for specific problems.
+Day 4:  Recurrent Neural Networks
+:  Brief Introduction to Recurrent Neural Networks,  LSTM, GRU and their applications in machine  translation, language modelling and sentiment classification.
+Practice  Session:
+Building  an AI application for sentiment classification from travel\hotel website user  feedback data.
+Day 5:  CNN Application to Classification and Detection problems
+: Object detection algorithms,  R-CNN, YOLO and SSD. Hands  on– Object detection.
+Practice Session:
+Installing Darknet framework on your laptop, how  to use YOLO for object detection.
+Accomodation Charges
+Guest Room:
+Single Occupancy Rs 800/- Day
+Double Occupancy Rs 500/- per head per day
+Hostel:
+Rs 100/- per head per day
+Food Charges separate
+PDPM Indian Institute of Information Technology,
+Design and Manufacturing, Jabalpur, Dumna Airport Road, Jabalpur 482005
+Website:
+ict.iiitdmj.ac.in
+Phone: 0761-2794221

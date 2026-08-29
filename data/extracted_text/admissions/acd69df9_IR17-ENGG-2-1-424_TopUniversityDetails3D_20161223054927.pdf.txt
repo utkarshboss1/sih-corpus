@@ -1,0 +1,40 @@
+Title: IR17-ENGG-2-1-424 TopUniversityDetails3D 20161223054927
+URL: http://nirf.iiitdmj.ac.in/downloads/format/IR17-ENGG-2-1-424_TopUniversityDetails3D_20161223054927.pdf
+Source Page: http://nirf.iiitdmj.ac.in/downloads.html
+Pages: 1
+Category: admissions/admission-guidelines
+Status: historical
+
+Parameter
+3D.GTOP,
+S.No. Name of the student of 
+your institution 
+Graduating 
+year of the 
+student
+PG/PhD program in 
+where student has 
+been admitted
+Name of the top 
+university/institutions
+Year of 
+admission
+1 Abhijeet Dubey 2016 M.Tech IIT Bombay 2016
+2 Akash Aggarwal 2016 PhD IIT Kanpur 2016
+3 Anudeep Konda 2016 M.S University of Virginia 2016
+4 Deepak Kumar 2016 M.Sc The University of British Columbia 2016
+5 Divyakala Vinjamuri 2016 M.S University of Cincinnati, Ohio, USA 2016
+6 Mandava Satya Krishna Sai 2016 M.S Wayne State University 2016
+7 Pranav Shukla 2016 PG Virginia Tech, Blacksburg, USA 2016
+8 Rakesha Chandra Dash 2016 PhD IIT Kharagpur 2016
+9 Rishabh Dabral 2016 PhD IIT Bombay 2016
+10 Yashwant Gagan 2016 M.S University of California, San Diego (UCSD) 2016
+Note: Please enter data for students who have graduated in year 2015-16 from your institute and got admitted in PG/PhD program of a top institution
+              2. Institutions ranked as top institutions in the following ranking bodies namely India Ranking 2016, QS World Ranking 2016, THE World University Ranking 2016.
+Institute Name
+India Rankings 2017 ID
+Discipline
+Details of Top Universities where your graduates have been admitted for higher studies
+IR17-ENGG-2-1-424
+ENGINEERING
+Pandit Dwarka Prasad Mishra Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Jabalpur 

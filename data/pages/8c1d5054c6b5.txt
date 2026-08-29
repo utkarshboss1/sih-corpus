@@ -1,0 +1,482 @@
+Title: Electronics and ICT Academy Phase-II- IIITDM Jabalpur
+URL: http://ict.iiitdmj.ac.in/Programmes.html
+Category: notifications/official-notices
+Status: historical
+
+Electronics and ICT Academy Phase-II- IIITDM Jabalpur
+Home
+Upcoming Courses
+Conducted Courses
+People
+Contact
+Notices
+SDP Programme is starting soon
+Job Openings
+Quick Links
+About the Academy
+About IIITDM Jabalpur
+About Jabalpur
+Our Partners
+Pt. Ravishankar Shukla University
+University College of Engineering
+IIITM Gwalior
+IIIT Nagpur
+Accommodation
+Accommodation will be provided in the institute premise on the basis of first come first serve bases. No Travelling allowance will be paid by the Academy.
+Conducted Courses
+Joint Online Faculty Development programme  on
+IoT & Applications (Smart Systems)
+(February 14 ï¿½ February 25, 2022)
+Joint Online Faculty Development programme  on
+Numerical & Engineering Computation, Optimization for Physicists,
+Scientists & Engineers - Open Source SCILAB
+(Feb 21 ï¿½ Mar 4, 2022)
+Joint Online Faculty Development programme  on
+Machine Learning for Computer Vision
+(Feb 21 ï¿½ Mar 4, 2022)
+Joint Online Faculty Development programme  on
+Android Programming & Applications
+(07 ï¿½ 12 March, 2022)
+Joint Online Faculty Development programme  on
+Designing With FPGAs (Intel)
+(Mar 12 ï¿½ 17, 2022)
+Joint Online Faculty Development programme  on
+Electric Vehicles & Mobility
+(14 ï¿½ 26 Mar, 2022)
+Joint Online Faculty Development programme  on
+Scientific Computation and GUI Development Using MATLAB
+(March 21 ï¿½ March 30, 2022)
+Joint Online Faculty Development programme  on
+Data Science for All
+(22 March 2022 to 1 April 2022)
+Joint Online Faculty Development programme  on
+RISCV Processor Design: Circuits and Architecture
+(04- 09 April, 2022)
+Joint Online Faculty Development programme  on
+Directions and Dimensions of Accreditation Criteria in the light of NEP
+for HEIs
+(February 3 ï¿½ February 12, 2022)
+Joint Online Faculty Development programme  on
+Natural Language Processing
+(Feb 7 ï¿½ Feb 18, 2022)
+Joint Online Faculty Development programme  on
+Blockchain & Applications
+(January 3 to January 8, 2022)
+Joint Online Faculty Development programme  on
+Machine Learning Application in Signal Processing & Communication Engineering
+(January 3 to January 8, 2022)
+Joint Online Faculty Development programme  on
+OpenPower RISC architecture Design (enabled by Industry IBM)
+(Oct 18th to Oct 29, 2021)
+Joint Online Faculty Development programme  on
+ANDROID APP DEVELOPMENT USING JAVA
+(October 23 ï¿½ November 01, 2021)
+Joint Online Faculty Development programme  on
+Quantum Computing
+(27 Sept ï¿½ 8 Oct, 2021)
+Joint Online Faculty Development programme  on
+FDP MATLAB Programming for Additive Manufacturing and 3D Printing (MPAM)
+(20 Sep to 1 Oct 2021)
+Joint Online Faculty Development programme on
+Advanced Optimization Techniques and Hands- on with MATLAB/SCILAB
+06 ï¿½ 17 Sep 2021
+Joint Online Faculty Development programme on
+Deep Learning (Parallel Architecture)
+Aug 23 ï¿½ Sep 3 , 2021
+Joint Online Faculty Development programme on
+Python Programming
+July 26 ï¿½ August 06 , 2021
+Joint Online Faculty Development programme  on
+Digital Tools for Writing, Authoring & Reviewing Manuscripts
+(12 July ï¿½ 23 July 2021)
+Joint Online Faculty Development programme  on
+Social Robotics
+(28 June ï¿½ 4 July 2021)
+System Design Methodologies for Embedded, IoT, AI and HPC using Intel FPGA ( Industry Supported- Intel India) Apr 19 - 30 2021
+|
+Registration date is extended to 19 April 2021 till 09:00AM
+Data Science for All (Apr 12 - 23 2021)
+|
+Schedule
+Online Training Programme on Blockchain Technology and Applications, October 17-22, 2020
+Joint Online Summer FDPs 2020/Two Weeks Certificate Programs Summer 2020
+Online Training Programme on AI & Deep Learning, July 12-17 , 2020
+List of courses conducted from Sep'15 to till date
+FDP NKN Winter 2019-20
+S.No.
+Course Name
+Principal    Coordinating Academy
+Co-Principal Coordinating    Academy
+Starting date of    Programme
+Last date    of receiving applications
+1
+Python Programming with Industry perspective
+MNIT Jaipur Dr. E.    S. Pilli
+NIT Patna
+Dr. Bharat Gupta
+2    Dec 2019
+25    Nov 2019
+2
+Deep Learning and Applications
+IIITDM Jabalpur Prof. Aparajita Ojha
+NITW
+Prof. R. B. V.
+Subramanyam
+9    Dec 2019
+2    Dec 2019
+3
+VLSI    Chip Design Hands on using open source EDA
+IIT Guwahati
+Dr. Gaurav Trivedi
+MNIT Jaipur
+Prof. Vineet Sahula
+16    Dec 2019
+9    Dec 2019
+4
+AI & Machine Learning
+IIT Roorkee
+Prof. Sanjeev Manhas
+MNIT Jaipur Dr. S. J. Nanda
+23    Dec 2019
+16    Dec 2019
+5
+Natural Language Processing
+(NITP+IIITDMJ/MNITJ)
+NIT Patna
+Dr. J. P. Singh
+IIITDM Jabalpur Prof. Atul Gupta
+6    Jan 2020
+23    Dec 2019
+6
+ICT Tools for Teaching, Learning process &    Institutes
+MNIT Jaipur, IIITDM    Jabalpur, NIT Patna, IIT Guwahati, NIT Warangal
+(All    Academies)
+13    Jan 2020
+6    Jan 2020
+Regular Classroom-Mode FDP 2019-20
+Tentative    Programme Schedule- 2019-20
+No.
+Name of the    Course
+Venue
+Tentative Dates
+Nov’ 2019
+1
+Advanced Antenna    Design and Future Applications
+RCOEM, Nagpur
+25 to 29 Nov’2019
+Dec’ 2019
+2
+Recent Developments    in Cyber Security and Blockchain Technology
+IIIT    Naya Raipur
+4 to 8 Dec’2019
+3
+Signal, Image and    video Processing and their Applications
+Sipna College,    Amravati
+9 to 13 Dec’2019
+4
+Machine Learning    and its Applications
+|
+Click here to apply..!
+LNCT Bhopal
+9 to 13 Dec’2019
+5
+Evolution of    Internet of Things for Industry 4.0
+SSGMCE Shegaon
+10 to 14 Dec’2019
+6
+Computer Vision and    Image Processing in the Era of Deep Learning
+IIITDM Jabalpur
+16 to 20 Dec’ 2019
+7
+Evolutionary Optimization    Techniques in Research and its Applications with MATLAB Software
+GGITS, Jabalpur
+17 to 21 Dec’2019
+8
+Machine Learning    and Data Engineering
+SGSITS, Indore
+20 to 24 Dec’2019
+9
+Mobile computing, networking and    Communications
+SITRC, Nashik
+23 to 27 Dec’2019
+10
+Databases and Algorithms
+SGSITS, Indore
+26 to 30 Dec’ 2019
+Jan’2020
+11
+ICT Tools for    Social Science and Research
+Dr Hari Singh Gour    Vishwavidhyalaya, Sagar
+2 to 11 Jan’2020
+12
+Scientific and    Technical Writing Tools
+SGU Kolhapur
+6 to 11 Jan’ 2020
+13
+Robotics and Automation
+SIRT, SAGE Univ.    Indore
+13 to 18 Jan’2020
+14
+Deep Learning and    Applications in Computer Vision and Natural Language Processing
+IIIT Naya Raipur
+20 to 24 Jan’2020
+Feb’ 2020
+15
+Technology    Humanization through ergonomics
+IIITDM Jabalpur
+24 to 29 Feb’2020
+Workshop on AI and Deep Learning, 17-21 September,2019. Venue: IIITDM Jabalpur.
+FDP NKN Summer 2019
+|
+Application Form
+|
+Apply Online
+Faculty Development programme on
+            Technology Humanization through Ergonomics, 15th August - 22nd August, 2019 Venue: IIITDM Jabalpur.
+|
+Apply Online
+VLSI Chip Design Hands on using open source EDA, 8
+            th ï¿½ 12th July 2019. Venue: IIITDM Jabalpur.
+Antenna Trends, 1
+            st ï¿½ 4
+            th July 2019. Venue: IIITDM Jabalpur.
+Robotics    and Intelligent Systems(RIS),
+25th ï¿½ 30th March, 2019
+29th June ï¿½ 03rd July, 2019. Venue: IIITDM Jabalpur.
+|
+Apply Online
+Short Term Training Program
+on
+
+Deployment of Internet of Things
+(IOT), 11th June 2019- 15th June 2019. Venue: VPKBIET, Baramati.
+|
+Download Brochure
+Faculty Development Programme on Recent Trends in Internet of things(IoT), June 10 - 15, 2019. Venue: St. John College of Engineering & Management.
+|
+Download Brochure
+FDP NKN Summer Course 2019 on Robotics & AI , June 24 - 28, 2019
+FDP NKN Summer Course 2019 on Introduction to Programming: A Pedagogical Approach, June 17 - 22, 2019
+FDP NKN Summer Course 2019 on Advancements in Signal
+Processing and Optimization
+Techniques, June 3- 7, 2019
+|
+Download Brochure
+FDP NKN Summer Course 2019 on Embedded Systems & Interfacing hands-on , June 10 - 14, 2019
+FDP NKN Summer Course 2019 on Network Security, May 20 - 24, 2019
+|
+Download Brochure
+FDP NKN Summer Course 2019 on Deep Learning and Applications, May 27 - 31, 2019
+|
+Download Brochure
+Nature Inspired Algorithms for Optimization: Practice Based Course, May 06-10, 2019. Venue: IIITDM Jabalpur.
+|
+Apply Online
+Faculty Development Programme on Finite Element Method and Practice using ANSYSï¿½, April 06 - 10, 2019. Venue: IIITDM Jabalpur.
+Faculty Development Programme on Soft Skills and Creativity Nature and Nurture, 15th ï¿½ 20th March, 2019. Venue: IIITDM Jabalpur.
+Programming and Algorithm Development for Research
+Applications Using MATLAB (PAD-RAM), 06th ï¿½ 10th March, 2019. Venue: IIITDM Jabalpur.
+Faculty Development Programme on SCIENTIFIC COMPUTATION WITH
+
+PYTHON, 11th ï¿½ 15th March, 2019. Venue: LNCT Bhopal.
+Faculty Development Programme on MACHINE LEARNING and IoT, 11th ï¿½ 15th March, 2019. Venue: NIT Raipur.
+NKN Winter FDP Programme on DSP and Sensors
+(10-14, December
+2018)
+NKN Winter FDP Programme on AI amd Machine
+Learning
+(17-21, December
+2018)
+Faculty Development Programme on Soft Computing Approaches and Implementation, 17-21 December 2018. Venue: MIT COLLEGE OF ENGINEERING (MITCOE), Pune.
+Faculty Development Programme on 3D technology and Embedded Electronics, 13-17 November 2018 Venue: Shri Ramdeobaba College of Engineering and Management Nagpur Maharashtra.
+Faculty Development Programme on DATA SCIENCE USING PYTHON PROGRAMMING, 17-21 November 2018 Venue: Venue: Sagar Institute of Research and Technology (SAGE University) Indore.
+Faculty Development Programme on "MACHINE LEARNING and IoT",
+08th ï¿½ 12th Oct, 2018 Venue: NIT Raipur
+POSTPONED
+Engineering Computations
+and GUI Development
+with MATLAB(EC-GuiD), October 13-17, 2018 Venue: IIITDM Jabalpur
+Faculty Development Program on Soft Computing and Programming for Science and Engineering Research, September 15-20, 2018
+Last date of registration extended to September 10, 2018
+|
+Apply Online..!
+Medical Image Processing for Biomedical
+Applications and Additive Manufacturing
+using MAGICS and MIMICS(MIP-BAAM), August 27-31, 2018
+Faculty Development Program on Artificial Intelligence Machine learning and Deep Learning Systems July 09-14, 2018
+Faculty Development Program on Data Structures and Algorithms July 10-14, 2018
+Numerical Algorithms and Programming using MATLAB, 11th-15th July, 2018
+|
+Apply Online..
+Faculty Development Program on INTERNET OF THINGS (IoT) July 04-08, 2018
+FDP on MEMS using IntelliSuiteï¿½ June 25- 30, 2018
+|
+Apply Online..
+FDP on Big Data Analytics, 21st ï¿½ 25th May, 2018
+FDP on VLSI Design Verification, 26th ï¿½ 30th May, 2018
+FDP on Electric Vehicle, 28th Mayï¿½ 01st June, 2018
+FDP on AI and Machine Learning, 04th -08th June, 2018
+FDP on ANN and Deep Learning, 11th ï¿½ 15th June, 2018
+FDP on 5G Communication, 11th ï¿½ 15th June, 2018
+FDP on Internet of Things (IoT), 18th ï¿½ 22nd  June, 2018
+FDP on  High Frequency and Low Frequency Electromagnetic Analysis using HFSS, March 19-23, 2018
+|
+Schedule
+FDP on  "Software Quality Methods and Tools" from 27th Mar to 31th Mar 2018 at Acropolis Technical Campus, Indore
+FINITE ELEMENT PRACTICE USING ANSYS from 22.01.2018 to 26.01.2018
+Short Term Training Program On SOFT COMPUTING & MACHINE LEARNING (SCML 2018), 5th Feb.2018-9th Feb. 2018
+FDP-Data Science, 5th Feb.2018-9th Feb. 2018
+FDP on Optimization Techniques Theory and Practical from 12-17 Feb 2018
+FDP on  "Research Methodology" from 22nd Feb to 26th Feb 2018
+Faculty Development Program on" Recent Trends in VLSI Technology " from 4th Dec to 8th Dec 2017
+Faculty Development Program on" Designing for IOT " from 20th Nov to 1st Dec 2017
+Mechanical Manufacturing & Monitoring using MATLAB (MMM-2017), December 11-16, 2017
+FDP- 
+
+APEDEC-2017
+Advances in Power Electronics
+Devices, Converters and Digital
+Controllers
+Dec. 18-22, 2017
+Finite Element Practice and Applications, October 31 to November 04, 2017
+FDP- Machine Learning Basics & Emerging Trends, September 01-06, 2017
+Finite Element Practice and Applications, August 20-26, 2017
+Research Trends in Natural Language Processing, 10th July to 15th July 2017
+Fundamentals of Computer Networks and Security, 24th May ï¿½ 2nd June, 2017
+Digital VLSI Circuit Design, 3rd ï¿½ 12th June, 2017
+Introduction to Web Development, 13th ï¿½ 22nd June, 2017
+Fundamentals of Databases, 23 June ï¿½ 3 July, 2017
+Advances in Power Electronics Devices, Converters and Digital Controllers-July 03-07, 2017
+Introduction to Data Structures and Programming in C, 1st ï¿½ 10th July, 2017
+Finite Element Method and Applications
+February 18-24, 2017
+Postponed - New dates: May 11-16,  2017
+Workshop On Network Simulation & Tools
+
+                        (NS3 and Omnet++)
+, February 4-9, 2017
+Advanced Data Mining Algorithms and their Scalability for Big Data
+, January 2-7, 2017
+FDP - Fundamentals of Analog and Digital Communication Systems
+, July 1-10, 2016
+FDP - Numerical Methods for Engineers, Researchers and IT Community(NuMERIC 2016)
+, July 04-09, 2016
+Fundamentals of Databases
+, 11-21 July, 2016
+Emerging  Semiconductor Technologies and their Applications (ESTA)
+Digital Signal  Processing
+, December 14-20, 2015
+MOS Devices and  Modeling
+Simulation of  Communication System
+Advances in  Probability Theory
+Software Modeling using UML
+Computational Methods and GUI Development for Scientists and Engineers
+, October 28 ï¿½ November 1, 2015
+PLC and Industrial Automation
+, December 06-13, 2015
+RDBMS: Theory and Practices
+, New dates announced soon..
+Programmes Conducted
+Basic Data Mining Algorithms and their Scalability for Big Data
+, August 16-21, 2016
+Computer Programming and GUI Development using MATLAB
+, March 18-23, 2016
+Developing Android Applications
+for Fun & Profit
+, December 14-20, 2015
+Business Communication and Soft Skills in the Corporate Culture
+, December 19-25, 2015
+Data Structure  and Algorithm using C
+, September 19-26, 2015
+Courses  under Electronics and ICT Academy –IIITDM Jabalpur
+1
+Data structures and algorithms using C
+September 19-26, 2015
+2
+Object Oriented Programming with Java
+October 15-21, 2015
+3
+A Conceptual Approach to Signals and Systems
+20 October -27 October -2015
+4
+Emerging Trends in Semiconductor Technologies
+November 2-8 2015
+5
+Physics of Semiconductor Technologies
+November 2-8 2015
+6
+Digital Signal Processing
+December 2-8 2015
+7
+RDBMS: Theory and Practices
+December 5-11, 2015
+8
+PLC and Automation
+December 5-11, 2015
+9
+Developing Android Applications
+for Fun & Profit
+December 14-20, 2015
+10
+Network Simulation using NS2
+January 2-8, 2016
+11
+Cryptography and Cyber Security
+January 23-29, 2016
+12
+Graph based Algorithms and Application
+December 5-11, 2015
+13
+MOS Device: Fundamentals and Modeling
+21 December -27, 2015
+14
+Microcontroller and Applications
+February 27-March 4, 2016
+15
+Big Data Analytics
+February 27-March 4, 2016
+16
+Software Modelling using UML
+April 2-9, 2016
+17
+Image Processing and Applications
+February 27-March 4, 2016
+18
+Parallel Programming: Theory and Practice
+May 1-7, 2016
+19
+Social Network Analysis
+April 2-9, 2016
+20
+Scientific computing
+May 14-20, 2015
+21
+Data Mining and Machine Intelligence
+May 21-27, 2016
+22
+Finite Element Methods and Engineering Applications
+June 6-11, 2016
+Courses  proposed by BRBRAITT, Jabalpur under Electronics and ICT Academy – IIITDM  Jabalpur
+1
+Advance trends in Mobile    Communication including 3G and 4G
+November 16-21, 2015
+January 18-23, 2016
+2
+Advance trends in optical    transmission including DWDM
+February 1- 6, 2016
+March 14-19, 2016
+3
+Advance trends in IP    Networking including IPv6 and MPLS
+December 14-19,2015
+February 15-21, 2016
+4
+Convergence and Next    Generation Networks
+January 11-16, 2016
+March 28 – April 2,    2016
+5
+Quality of service in    Mobile Network
+December 14-19, 2015
+February 29-March 5, 2016
+Two courses to be conducted by IIITM Gwalior  in December 2015
+Oracle Academy is also planning to  run a course in December 2015
+Copyright © ict.iiitdmj.ac.in

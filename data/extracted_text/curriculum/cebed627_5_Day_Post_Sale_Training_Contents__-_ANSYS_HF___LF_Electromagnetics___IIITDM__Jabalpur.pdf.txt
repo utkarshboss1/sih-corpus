@@ -1,0 +1,102 @@
+Title: Schedule
+URL: http://ict.iiitdmj.ac.in/downloads/5 Day Post Sale Training Contents  - ANSYS HF & LF Electromagnetics @ IIITDM, Jabalpur.pdf
+Source Page: http://ict.iiitdmj.ac.in/Programmes.html
+Pages: 1
+Category: curriculum/course-curriculum
+Status: current
+
+ 
+ 
+5 Day Post-Sale Training on  
+ANSYS Electronics Desktop – HF & LF Electromagnetics 
+Day Topics Sub Topics Lab Session  
+High Frequency Electromagnetics 
+Day 1 
+Introduction to  
+ANSYS HFSS 
+ 
+Meshing and 
+Mesh Operations 
+Introduction to HFSS and its Capabilities 
+• Design and Analysis of 
+a simple Patch 
+Antenna with all the 
+results 
+ 
+• Wired Dipole design 
+and Analysis 
+ 
+ANSYS Electronics Desktop, 3D Design 
+Set up, 3D Modeler, Adaptive Meshing 
+Introduction to Adaptive meshing, 
+number of passes, Convergence criteria, 
+Max ∆S value 
+Day 2 
+HFSS  
+ 
+Boundary 
+Conditions and 
+Excitations 
+Perfect E Boundary, Radiation Boundary 
+(ABC), Perfectly Matched Layers (PML) 
+• UWB Antenna 
+Design and Analysis  
+ 
+• Frequency selective 
+surfaces 
+ 
+HFSS Solution Types, Excitations: Wave 
+Ports, Lumped Ports 
+Day 3 
+HFSS  
+ 
+Post 
+Processing & 
+Results  
+Post Processing Quantities, Formats, 
+Creating Reports & Report Editor, Field 
+Overlays, Radiation Computation, 
+Animating Field Quantities 
+ 
+Parametric Analysis & Optimetrics 
+• Bandpass Filter 
+Design in 3D Layout 
+ 
+• MIMO Antenna 
+Design 
+Low Frequency Electromagnetics 
+Day 4 
+Introduction to 
+ANSYS 
+Maxwell 
+  
+Geometry 
+Operations 
+Maxwell Solution Method, Error Evaluation, 
+Maxwell Design Types, RMxrpt, Maxwell 2D, 
+3D, GUI, Solvers, File Structure, Directories, 
+Libraries • Transformer Design 
+ 
+• Linear Actuator Design Maxwell Geometry, Parametrization, 2D and 
+3D Geometry Transfer, Simulation Region, 
+CAD Integration 
+Day 5 
+ 
+Electrical 
+Machines -
+Analysis & 
+Circuit Design 
+RMxprt & 
+Simplorer 
+Maxwell – Mesh Operations, Static 
+Electric & Magnetic Solvers, Transient 
+Solvers,  • Rotating Machines 
+ 
+• Working with Simplorer 
+& Workbench 
+Demonstration Maxwell Post Processing, Solution Data, Field 
+Overlaps, Report Plots, Fiel ds Calculator, 
+Output Variables 
+ 
+ 
+ 

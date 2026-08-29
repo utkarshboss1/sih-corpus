@@ -1,0 +1,63 @@
+Title: NewVLSI Design using Open source tools
+URL: http://ict.iiitdmj.ac.in/Winter FDP_2025/VLSI Design using Open source tools_200125.pdf
+Source Page: http://ict.iiitdmj.ac.in/WinterFDP_2025.html
+Pages: 1
+Category: fees/fee-structure
+Status: archived
+
+Jointly Organized by
+Registration link– Please fill in the  registration form 
+using the following link: 
+https://forms.gle/uTxD6ZTr56QEMsXz8
+Registration fee: INR 500/-
+Last Date for Registration: February 03, 2025
+February 10 - 21, 2025 : Online live streaming
+Schedule and Course Contents  
+[February 10 - 21, 2025,  02:00 PM to 06:00 PM] 
+▪ Introduction to VLSI design flow.
+▪ Introduction to High Level Synthesis, Intel HLS Compiler and System Integration, HLS Implementation, Software design with the new HLS Component system
+Introduction to Intel SoC FPGAs, Basic SoC lab demo with hands on
+▪ High level synthesis- scheduling, binding
+▪ Logic synthesis- two level, multilevel logic optimization, encoding
+▪ Sequential circuit optimization, FSM synthesis, retiming, state encoding
+▪ Library binding
+▪ Physical design- partiioning, placement, floor planning, global & channel routing
+▪ Layer and Power Planning
+▪ Delay Calculations and System Implications
+▪ Setup and Hold Discussion Placement Basics and Settings
+▪ DRC LVS and Extraction
+▪ Low Power Flow Basics
+▪ Sign Off
+Dr Pushpa Raikwal, 
+Joint- Principal Coordinator, IIITDM Jabalpur
+Email: praikwal@iiitdmj.ac.in, 
+Mobile: 91-7566961114
+Prof. Gaurav Trivedi, 
+Principal Coordinator, IIT Guwahati 
+Email: trivedi@iitg.ac.in,
+Online payment details:
+• Internet banking
+Beneficiary Name: PDPM IIITDM Jabalpur
+Bank Name: INDIAN BANK
+A/C  No. : 50018692852
+IFSC Code: IDIB000M694
+• UPI ID: iiitdmj@indianbk
+• Dr. Sarfraz Hussain, SoECE, REVA University, Bangalore
+• Dr. Amol Boke, Nine Labs, IIT Guwahati
+• Dr. Bikram Paul, SCEE, IIT Mandi
+• Dr. Rahul Shrestha, IIT Mandi
+• Dr. Shaik Rafi Ahamed, IIT Guwahati
+Coordinators 
+ RESOURCE PERSONS
+Registration Details
+Contact Details
+• Email: academy@iiitdmj.ac.in, eict@iiitdmj.ac.in
+• Mr. Durgesh Kushwaha (+91 7898670354)
+Online Winter Faculty Development Programme
+VLSI Design using Open source tools
+IIITDM Jabalpur
+ NIT Patna
+IIT Roorkee
+ MNIT Jaipur
+IIT Guwahati
+E&ICT Academy, PDPM IIITDM Jabalpur

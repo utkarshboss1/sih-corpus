@@ -1,0 +1,84 @@
+Title: PLACEMENT CELL -IIITDM JABALPUR
+URL: http://placement.iiitdmj.ac.in/jaf-as-guest.php
+Category: admissions/admission-guidelines
+Status: current
+
+PLACEMENT CELL -IIITDM JABALPUR
+JAF
+FILL JAF AS A GUEST
+COMPANY DETAILS
+Company Name
+Website Link
+Telephone No.
+FAX No
+POSTAL ADDRESS
+HEAD HR NAME
+HEAD HR MOBILE NO
+HEAD HR EMAIL ID
+HEAD HR PHONE NO.
+HEAD HR FAX No
+COMPANY TYPE
+Choose...
+Private
+Govt. Owned
+PSU
+MNC
+NGO
+Public Sector
+Others
+INDUSTRY SECTOR
+Choose...
+Analytics
+Consulting
+Core(Technical)
+Finance
+Management
+IT
+Others
+JOB PROFILE
+JOB DESIGNATION
+PLACE OF POSTING
+JOB DESCRIPTION
+SALARY DETAILS
+COST TO COMPANY
+GROSS
+BONUS/PERKS/INCENTIVES
+BOND or SERVICE CONTRACT
+NO. OF OFFERS YOU INTEND TO MAKE
+SELECTION PROCESS
+SHORTLIST FROM RESUME
+Choose...
+YES
+NO
+WRITTEN TEST(TECHNICAL, APTITUDE)
+Choose...
+YES
+NO
+GROUP DISCUSSION
+Choose...
+YES
+NO
+PERSONAL INTERVIEW
+Choose...
+YES
+NO
+ONLINE TEST
+Choose...
+YES
+NO
+PPT
+Choose...
+YES
+NO
+ELIGIBLE DISCIPINES
+CSE
+ME
+ECE
+ELIGIBILITY CRITERIA(min. CPI, 0-10 scale)
+LOGISTICS REQUIREMENTS
+Preferred period of Visit for recruitment
+NO. OF MEMBERS
+NO. OF ROOMS REQUIRED FOR SELECTION PROCESS
+OTHER REQUIREMENTS
+Our office will work out all logistics and local arrangements for your visit.
+SUBMIT

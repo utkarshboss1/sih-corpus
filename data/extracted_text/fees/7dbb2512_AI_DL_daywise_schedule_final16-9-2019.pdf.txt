@@ -1,0 +1,84 @@
+Title: Schedule
+URL: http://ict.iiitdmj.ac.in/Workshop-AI&DL/docs/AI&DL_daywise schedule_final16-9-2019.pdf
+Source Page: http://ict.iiitdmj.ac.in/Workshop-AI&DL/index.html
+Pages: 2
+Category: fees/fee-structure
+Status: current
+
+Day 1 September 17, 2019: Introduction to AI and Recent Trends & Artificial Neural Networks: 
+Overview of Artificial Intelligence, machine learning and deep learning
+Artificial Neural Networks,Feedforward Neural networks, Backward Propagation 
+4.00  PM  TO 4.15 PM TEA BREAK
+1 PM to 2.30 PM 
+[LECTURE]
+2.30 PM to 4.00 PM        
+[LAB] Introduction to Python Programming, Tnsorflow and Keras  
+1.15  PM  TO 2.00 PM LUNCH BREAK
+4.15 PM to 6.15 PM        
+[LAB]
+Building  a Neural Network for classification problem, training and testing
+Day 2 September 18, 2019: Convolutional Neural Networks – Part I
+10 AM to 11.30 AM 
+[LECTURE] Convolutional Neural Network (CNN),Convolution/Pooling layers
+Saving the best weights and  the model
+11.30 TO 11.45 TEA BREAK
+11.45 AM to 1.15 PM        
+[Lecture] CNN  Architectures, Deep Residual Networks,  GoogleNet 
+Regularization and Optimization in Aritificial Neural networks
+Day 3  September 19, 2019: Convolutional Neural Networks – Part II
+9.30 AM to 11.00 AM 
+[LECTURE]
+2 PM to 3.00 PM      
+[LAB]
+3.15 PM to 5.15 PM        
+[LAB]
+Building a CNN model for image classification 
+Using Googel Colab for building and training Deep Learning Models
+TEA BREAK3.00 PM to 3.15 PM
+ Application of GAN in synthetic image creation. Using autoencoder for image 
+feature extraction. 
+Autoencoders and Generative Adversarial Network (GAN)
+Using pretrained models-Applying ResNet on some specific problems
+11.00 TO 11.15 TEA BREAK
+11.15 AM to 1.15 PM        
+[LAB]
+1.15  PM  TO 2.00 PM LUNCH BREAK
+3.00 PM to 3.15 PM TEA BREAK
+3.15 to 4.15 PM [LAB] Lab continued
+1.15  PM  TO 2.00 PM LUNCH BREAK
+2 PM to 3.00 PM [LAB] Building an AI application for sentiment classification from travel\hotel website user 
+feedback data
+3.15 PM to 5.15 PM        
+[LAB] More applications of RNN 
+TEA BREAK3.00 PM to 3.15 PM
+SCHEDULE FOR WORKSHOP ON AI AND DEEP LEARNING 
+17-21 SEPTEMBER, 2019
+E&ICT ACADEMY , IIITDM, JABALPUR
+Day 4 September 20, 2019:  Recurrent Neural Networks(RNN)
+10 AM to 11.30 AM 
+[LECTURE]
+11.30 TO 11.45 TEA BREAK
+11.45 AM to 1.15 PM        
+[LECTURE]  Attention Models, Beam Search method and applications to language modelling 
+Brief Introduction to Recurrent Neural Networks.
+LSTM, GRU and their applications in machine translation.
+2 PM to 3.00 PM [LAB] Building and training autoencoders and GAN 
+4.15 PM to 5.15 PM        
+[LECTURE]
+
+--- PAGE BREAK ---
+
+11.30 TO 11.45 TEA BREAK
+Object detection algorithms,  YOLO
+11.45 AM to 1.15 PM        
+[LAB] Installing Darknet framework on your laptop, how to use YOLO for object detection.
+1.15  PM  TO 2.00 PM LUNCH BREAK
+2 PM to 3.00 PM 
+[LECTURE] Object detection algorithms ( continued), SSD
+Day 5 September 21, 2019: CNN Application to Object Detection problems
+10 AM to 11.30 AM 
+[LECTURE]
+3.00 PM to 3.15 PM TEA BREAK
+4.15 PM to 4.30 PM Valedictory Function 
+3.15 PM to 4.15 PM        
+[LAB] Applications of YOLO on different types of image datasets

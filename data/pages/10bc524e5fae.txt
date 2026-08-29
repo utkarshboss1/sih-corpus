@@ -1,0 +1,642 @@
+Title: IIITDM Jabalpur
+URL: http://faculty.iiitdmj.ac.in/
+Category: policies/general-policies
+Status: current
+
+IIITDM Jabalpur
+Home
+Faculty
+Akshay Pandey
+Computer Science & Engineering
+Assistant Professor
+WebGIS, Deep Learning, Agriculture, Unmanned Aerial Systems Engineering, Remote Sensing
+Profile
+Avinash Ravi Raja
+Mechanical Engineering
+Assistant Professor
+Friction stir welding, Barkhausen Noise Analysis, Materials characterization, Metal matrix Composite, Welding Technology
+Profile
+Amaresh Chandra Mishra
+Physics
+Assistant Professor
+Magnetic thin films, Magnetoimpedance
+Profile
+Amarnath M.
+Mechanical Engineering
+Assistant Professor
+Condition Monitoring and Fault Detection in Rotat
+Profile
+Amit Vishwakarma
+Electronics & Communications Engineering
+Assistant Professor
+Signal Processing & Image Processing, ML
+Profile
+Amrita Bhattacharjee
+Design Discipline
+Assistant Professor
+Lighting Design, Visual Perception, Design Thinking
+Profile
+Anil Kumar
+Electronics & Communications Engineering
+Associate Professor
+Multirate Signal Processing
+Profile
+Aparajita Ojha
+Computer Science & Engineering
+Professor
+Machine /Deep Learning, Computer Vision
+Profile
+Ashish Singh Parihar
+Computer Science & Engineering
+Assistant Professor
+Theoretical Computer Science, Distributed Systems, Wireless Networks, Big DATA
+Profile
+Asish K. Kundu
+Physics
+Associate Professor
+Magnetic & Multiferroic Materials
+Profile
+Atul Gupta
+Computer Science & Engineering
+Professor
+Software Engineering, Machine learning,
+Profile
+Ayan Seal
+Computer Science & Engineering
+Assistant Professor
+Profile
+Bhartendu K. Singh
+Natural Sciences Discipline
+Professor & Director
+Physics of Particles and Nuclei
+Profile
+Bhupendra Gupta
+Mathematics
+Assistant Professor
+Random Network, Computer Vision
+Profile
+Deepmala
+Mathematics
+Assistant Professor
+Optimization Theory and Applications
+Profile
+Dinesh Kumar V
+Electronics & Communications Engineering
+Professor
+Electromagnetics, Antennas, Optical Comm
+Profile
+Dip Prakash Samajdar
+Electronics & Communications Engineering
+Assistant Professor
+VLSI and Optoelectronics
+Profile
+Durgesh Singh
+Computer Science & Engineering
+Assistant Professor
+Image Processing, Digital Watermarking, and Machine Learning
+Profile
+Gowthaman S
+Mechanical Engineering
+Assistant Professor
+Machining, Surface Engineering, Tribology, Corrosion
+Profile
+H. Chelladurai
+Mechanical Engineering
+Assistant Professor
+Condition Monitoring, Virtual Instrumentation and Artificial Neural Networks
+Profile
+Himansu Sekhar Nanda
+Mechanical Engineering
+Assistant Professor Grade 1
+Biomaterials and Biomanufacturing
+Profile
+J. Al Muzzamil Fareen
+Liberal Arts - English
+Assistant Professor
+Applied Linguistics, ESP, Needs Analysis, Language, Literature & Communication
+Profile
+Jitendar Kumar Tiwari
+Mechanical Engineering
+DST Inspire Faculty
+Structure property correlation of additively manufactured alloys and composites
+Profile
+Koushik Dutta
+Electronics & Communications Engineering
+Assistant Professor
+Metal Oxide Based Gas Sensors
+Profile
+Lokendra Kumar Balyan
+Mathematics
+Assistant Professor
+Computational Methods for PDEs, Numerical Analysis, Spectral Methods
+Profile
+M. Zahid Ansari
+Mechanical Engineering
+Associate Professor
+MEMS, Smart Materials, Composites
+Profile
+Mamta Anand
+English Language and Literature
+Assistant Professor
+Profile
+Manish Kumar Bajpai
+Computer Science & Engineering
+Assistant Professor
+(On Lien)
+Profile
+Manish Kumar Thakur
+Mechanical Engineering
+Assistant Professor
+Rheology, Tribology, Sensors and Actuators, Intelligent materials, Thermofluids, Computational fluid dynamics
+Profile
+Manoj Kumar Panda
+Mathematics (NS)
+Assistant Professor
+APPLIED PDEs
+Profile
+Manu Srivastava
+Mechanical Engineering
+Assistant Professor
+Additive &Hybrid manufacturing, Robotics
+Profile
+Matadeen Bansal
+Electronics & Communications Engineering
+Assistant Professor
+Wireless Communication
+Profile
+Mukesh Kumar Roy
+Physics
+Assistant Professor
+Formation and characterization of magnetic nano particles
+Profile
+Neeraj K. Jaiswal
+Physics
+Assistant Professor
+(On Lien)
+Profile
+Nihar Kumar Mahato
+Mathematics
+Assistant Professor
+Applied Functional Analys & Optimization
+Profile
+Nihar Ranjan Jena
+Physics
+Assistant Professor
+Computational Biophysics
+Profile
+Nitish Andola
+Computer Science & Engineering
+Assistant Professor
+Cryptography, Cyber Security, Blockchain
+Profile
+Ponappa.K
+Mechanical Engineering
+Assistant Professor
+Composite Materials, Biomaterials, Machining, Additive Manufacturing
+Profile
+Prabin Kumar Padhy
+Electronics & Communications Engineering
+Professor
+Automatic Controller Tuning, Identification and Control of Processes
+Profile
+Prabir Mukhopadhyay
+Design Discipline
+Associate Professor
+Injury Prediction, Industrial Ergonomics, Occupational Ergonomics, Ergonomics in Improving Productivity
+Profile
+Prashant K. Jain
+Mechanical Engineering
+Professor
+(on Deputation)
+Profile
+Pritee Khanna
+Computer Science & Engineering
+Professor
+Biometrics, Image and Semantic Retrieval,  Gesture Recognition etc.
+Profile
+Puneet Tandon
+Mechanical Engineering & Design
+Professor
+Digital Design & Manufacturing
+Profile
+Pushpa Raikwal
+Electronics & Communications Engineering
+Assistant Professor
+Memory Design, VLSI System Design
+Profile
+Rabindra Prasad
+Mechanical Engineering
+Assistant Professor
+Friction Stir Welding/Processing, Discontinuously Reinforced Aluminum Composites, Nanophase Aluminum Alloys/Composites, Casting, Tribology
+Profile
+Ranjeet Kumar Ranjan
+Computer Science & Engineering
+Assistant Professor
+Data Warehousing, Applied Machine Learning and Deep Learning, Soft Computing.
+Profile
+Sachin Kumar
+Mechanical Engineering
+Assistant Professor
+Composites, Friction stir welding/Processing, Metal additive manufacturing, Microstructure modification, Forming, Smart manufacturing
+Profile
+Sachin Kumar Jain
+Electronics & Communications Engineering
+Assistant Professor
+Power & Control
+Profile
+Sangeeta Pandit
+Design Programme
+Assistant Professor
+Profile
+Sanjeev Narayan Sharma
+Electronics & Communication Engineering
+Professor
+Signal Processing,  Computational Genomics & Proteomics
+Profile
+Satish Kumar Tiwari
+Electronics & Communication Engineering
+Assistant Professor
+6G, Nano Communication, Statistical SP
+Profile
+Shivansh Mishra
+Computer Science & Engineering
+Assistant Professor
+Social Network Analysis, Link Prediction, Community Detection, Influence Maximization
+Profile
+Shivdayal Patel
+Mechanical Engineering
+Assistant Professor
+Impacts, Probabilistic Design, Composite
+Profile
+Sraban Kumar Mohanty
+Computer Science & Engineering
+Assistant Professor
+Data Clustering, Proximity measures
+Profile
+Subir Lamba
+Mathematics
+Assistant Professor
+Parallel Computing, Computational Fluid Dynamics, Hyperbolic IBVP, Spectral Method
+Profile
+Sujoy Mukherjee
+Mechanical Engineering
+Assistant Professor
+Smart Materials and Structures
+Profile
+Sunil Agrawal
+Mechanical Engineering
+Associate Professor
+Industrial Engineering
+Profile
+Syam Kumar Chokka
+Mechanical Engineering
+Assistant Professor
+Design of Adhesive Bonded Joints, Non Destructive Evaluation, Polymer Composites and Self-healing Composites
+Profile
+Tanuja Sheorey
+Mechanical Engineering
+Professor
+Computational Fluid Dynamics,Micro-Fluidic devices
+Profile
+Tripti Singh
+Design Programme
+Assistant Professor
+Visual Communication, New Media
+Profile
+Trivesh Kumar
+Electronics & Communications Engineering
+Assistant Professor
+RF and Microwave Antennas
+Profile
+Tushar Choudhary
+Mechanical Engineering
+Assistant Professor
+CFD, FEA, Automobile, Thermodynamics, I.C. Engine, Manufacturing
+Profile
+Vijay Kumar Gupta
+Mechanical Engineering
+Professor
+Energy Harvesting, Smart Structures, MEMS, Finite Element Analysis, Robotics and Mechatronics, Mechanical Vibrations
+Profile
+Yashpal Singh Katharria
+Physics
+Assistant Professor
+Semiconductor Thin Films and Devices
+Profile
+Akshay Pandey
+Computer Science & Engineering
+Assistant Professor
+WebGIS, Deep Learning, Agriculture, Unmanned Aerial Systems Engineering, Remote Sensing
+Profile
+Aparajita Ojha
+Computer Science & Engineering
+Professor
+Machine /Deep Learning, Computer Vision
+Profile
+Ashish Singh Parihar
+Computer Science & Engineering
+Assistant Professor
+Theoretical Computer Science, Distributed Systems, Wireless Networks, Big DATA
+Profile
+Atul Gupta
+Computer Science & Engineering
+Professor
+Software Engineering, Machine learning,
+Profile
+Ayan Seal
+Computer Science & Engineering
+Assistant Professor
+Profile
+Durgesh Singh
+Computer Science & Engineering
+Assistant Professor
+Image Processing, Digital Watermarking, and Machine Learning
+Profile
+Manish Kumar Bajpai
+Computer Science & Engineering
+Assistant Professor
+(On Lien)
+Profile
+Nitish Andola
+Computer Science & Engineering
+Assistant Professor
+Cryptography, Cyber Security, Blockchain
+Profile
+Pritee Khanna
+Computer Science & Engineering
+Professor
+Biometrics, Image and Semantic Retrieval,  Gesture Recognition etc.
+Profile
+Ranjeet Kumar Ranjan
+Computer Science & Engineering
+Assistant Professor
+Data Warehousing, Applied Machine Learning and Deep Learning, Soft Computing.
+Profile
+Shivansh Mishra
+Computer Science & Engineering
+Assistant Professor
+Social Network Analysis, Link Prediction, Community Detection, Influence Maximization
+Profile
+Sraban Kumar Mohanty
+Computer Science & Engineering
+Assistant Professor
+Data Clustering, Proximity measures
+Profile
+Amrita Bhattacharjee
+Design Discipline
+Assistant Professor
+Lighting Design, Visual Perception, Design Thinking
+Profile
+Prabir Mukhopadhyay
+Design Discipline
+Associate Professor
+Injury Prediction, Industrial Ergonomics, Occupational Ergonomics, Ergonomics in Improving Productivity
+Profile
+Puneet Tandon
+Mechanical Engineering & Design
+Professor
+Digital Design & Manufacturing
+Profile
+Sangeeta Pandit
+Design Programme
+Assistant Professor
+Profile
+Tripti Singh
+Design Programme
+Assistant Professor
+Visual Communication, New Media
+Profile
+Amit Vishwakarma
+Electronics & Communications Engineering
+Assistant Professor
+Signal Processing & Image Processing, ML
+Profile
+Anil Kumar
+Electronics & Communications Engineering
+Associate Professor
+Multirate Signal Processing
+Profile
+Dinesh Kumar V
+Electronics & Communications Engineering
+Professor
+Electromagnetics, Antennas, Optical Comm
+Profile
+Dip Prakash Samajdar
+Electronics & Communications Engineering
+Assistant Professor
+VLSI and Optoelectronics
+Profile
+Koushik Dutta
+Electronics & Communications Engineering
+Assistant Professor
+Metal Oxide Based Gas Sensors
+Profile
+Matadeen Bansal
+Electronics & Communications Engineering
+Assistant Professor
+Wireless Communication
+Profile
+Prabin Kumar Padhy
+Electronics & Communications Engineering
+Professor
+Automatic Controller Tuning, Identification and Control of Processes
+Profile
+Pushpa Raikwal
+Electronics & Communications Engineering
+Assistant Professor
+Memory Design, VLSI System Design
+Profile
+Sachin Kumar Jain
+Electronics & Communications Engineering
+Assistant Professor
+Power & Control
+Profile
+Sanjeev Narayan Sharma
+Electronics & Communication Engineering
+Professor
+Signal Processing,  Computational Genomics & Proteomics
+Profile
+Satish Kumar Tiwari
+Electronics & Communication Engineering
+Assistant Professor
+6G, Nano Communication, Statistical SP
+Profile
+Trivesh Kumar
+Electronics & Communications Engineering
+Assistant Professor
+RF and Microwave Antennas
+Profile
+Avinash Ravi Raja
+Mechanical Engineering
+Assistant Professor
+Friction stir welding, Barkhausen Noise Analysis, Materials characterization, Metal matrix Composite, Welding Technology
+Profile
+Amarnath M.
+Mechanical Engineering
+Assistant Professor
+Condition Monitoring and Fault Detection in Rotat
+Profile
+Gowthaman S
+Mechanical Engineering
+Assistant Professor
+Machining, Surface Engineering, Tribology, Corrosion
+Profile
+H. Chelladurai
+Mechanical Engineering
+Assistant Professor
+Condition Monitoring, Virtual Instrumentation and Artificial Neural Networks
+Profile
+Himansu Sekhar Nanda
+Mechanical Engineering
+Assistant Professor Grade 1
+Biomaterials and Biomanufacturing
+Profile
+Jitendar Kumar Tiwari
+Mechanical Engineering
+DST Inspire Faculty
+Structure property correlation of additively manufactured alloys and composites
+Profile
+M. Zahid Ansari
+Mechanical Engineering
+Associate Professor
+MEMS, Smart Materials, Composites
+Profile
+Manish Kumar Thakur
+Mechanical Engineering
+Assistant Professor
+Rheology, Tribology, Sensors and Actuators, Intelligent materials, Thermofluids, Computational fluid dynamics
+Profile
+Manu Srivastava
+Mechanical Engineering
+Assistant Professor
+Additive &Hybrid manufacturing, Robotics
+Profile
+Ponappa.K
+Mechanical Engineering
+Assistant Professor
+Composite Materials, Biomaterials, Machining, Additive Manufacturing
+Profile
+Prashant K. Jain
+Mechanical Engineering
+Professor
+(on Deputation)
+Profile
+Puneet Tandon
+Mechanical Engineering & Design
+Professor
+Digital Design & Manufacturing
+Profile
+Rabindra Prasad
+Mechanical Engineering
+Assistant Professor
+Friction Stir Welding/Processing, Discontinuously Reinforced Aluminum Composites, Nanophase Aluminum Alloys/Composites, Casting, Tribology
+Profile
+Sachin Kumar
+Mechanical Engineering
+Assistant Professor
+Composites, Friction stir welding/Processing, Metal additive manufacturing, Microstructure modification, Forming, Smart manufacturing
+Profile
+Shivdayal Patel
+Mechanical Engineering
+Assistant Professor
+Impacts, Probabilistic Design, Composite
+Profile
+Sujoy Mukherjee
+Mechanical Engineering
+Assistant Professor
+Smart Materials and Structures
+Profile
+Sunil Agrawal
+Mechanical Engineering
+Associate Professor
+Industrial Engineering
+Profile
+Syam Kumar Chokka
+Mechanical Engineering
+Assistant Professor
+Design of Adhesive Bonded Joints, Non Destructive Evaluation, Polymer Composites and Self-healing Composites
+Profile
+Tanuja Sheorey
+Mechanical Engineering
+Professor
+Computational Fluid Dynamics,Micro-Fluidic devices
+Profile
+Tushar Choudhary
+Mechanical Engineering
+Assistant Professor
+CFD, FEA, Automobile, Thermodynamics, I.C. Engine, Manufacturing
+Profile
+Vijay Kumar Gupta
+Mechanical Engineering
+Professor
+Energy Harvesting, Smart Structures, MEMS, Finite Element Analysis, Robotics and Mechatronics, Mechanical Vibrations
+Profile
+Amaresh Chandra Mishra
+Physics
+Assistant Professor
+Magnetic thin films, Magnetoimpedance
+Profile
+Asish K. Kundu
+Physics
+Associate Professor
+Magnetic & Multiferroic Materials
+Profile
+Bhupendra Gupta
+Mathematics
+Assistant Professor
+Random Network, Computer Vision
+Profile
+Deepmala
+Mathematics
+Assistant Professor
+Optimization Theory and Applications
+Profile
+Lokendra Kumar Balyan
+Mathematics
+Assistant Professor
+Computational Methods for PDEs, Numerical Analysis, Spectral Methods
+Profile
+Manoj Kumar Panda
+Mathematics (NS)
+Assistant Professor
+APPLIED PDEs
+Profile
+Mukesh Kumar Roy
+Physics
+Assistant Professor
+Formation and characterization of magnetic nano particles
+Profile
+Neeraj K. Jaiswal
+Physics
+Assistant Professor
+(On Lien)
+Profile
+Nihar Kumar Mahato
+Mathematics
+Assistant Professor
+Applied Functional Analys & Optimization
+Profile
+Nihar Ranjan Jena
+Physics
+Assistant Professor
+Computational Biophysics
+Profile
+Subir Lamba
+Mathematics
+Assistant Professor
+Parallel Computing, Computational Fluid Dynamics, Hyperbolic IBVP, Spectral Method
+Profile
+Yashpal Singh Katharria
+Physics
+Assistant Professor
+Semiconductor Thin Films and Devices
+Profile
+J. Al Muzzamil Fareen
+Liberal Arts - English
+Assistant Professor
+Applied Linguistics, ESP, Needs Analysis, Language, Literature & Communication
+Profile
+Mamta Anand
+English Language and Literature
+Assistant Professor
+Profile

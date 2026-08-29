@@ -1,0 +1,95 @@
+Title: Download Poster
+URL: http://ict.iiitdmj.ac.in/course/Net_Sim_poster.pdf
+Source Page: http://ict.iiitdmj.ac.in/net_sim.html
+Pages: 1
+Category: fees/fee-structure
+Status: historical
+
+Workshop on Network Simulation and Tools
+(NS3 and Omnet++ )
+February 4-9, 2017Seamless Learning Opportunities
+Supported by:
+Department of Electronics and Information Technology (DeitY)
+Ministry of Communication and Information Technology,
+Government of India
+Last Date of Online Registration : January 25th,  2017 Spot Registration also available if seats are available.
+Registration Fee :
+A network simulator is a software that predicts the behavior of a computer network. Since, communication networks have
+become too complex for traditional analytical methods, so to provide an accurate understanding of system behavior, network
+simulators are used. In simulators, the computer network is typically modeled with devices, links, applications etc. and the
+performance is analyzed. A network simulator must enable a user to model the network topology specifying the nodes in the
+network, the links and traffic between those nodes providing network performance metrics as output.
+The goal of this course is to provide knowledge on fundamental concepts of network simulators NS3 and Omnet++,
+generation of different network scenarios in these network simulators, understanding and implementation of existing as well
+as new modules and protocols of different networks like Wireless Sensor Network, Vehicular Ad-hoc Network, Internet of
+Things using frameworks like Veins, Castalia etc. in NS3 and Omnet++. Also, the course will cover the simulation environment
+of these simulators and performance analysis of the protocols.
+ABOUT THE COURSE
+The programme is open to faculty and research scholars. Industry personnel working in the concerned/allied discipline may
+also apply.
+The participants may log on to the website ict.iiitdmj.ac.in and fill up the application form by providing all the
+necessary details.
+Scanned copy of the filled in application form duly endorsed by the forwarding authority may be mailed at :
+Please also send/post your duly-filled application form endorsed by the forwarding authority along with the required DD of
+the registration fee (add accommodation charges, if needed) in favour of 'Electronics and ICT Academy, IIITDMJ' payable at
+Jabalpur to the contact address. Please ensure that your complete application should reach to us before due dates as
+mentioned below.
+How to apply :
+Online –
+By Email –
+vkjain@iiitdmj.ac.in, academyiiitdmj@gmail.com.
+WHO CAN ATTEND
+RESOURCE PERSONS
+Dr. Vinod Kumar Jain
+Dr. Matadeen Bansal
+Mr. Rajendra D. Bhosle
+Assistant Professor, PDPM IIITDM Jabalpur
+Assistant Professor, PDPM IIITDM Jabalpur
+High Check Mech Industries Kohlapur,
+Gita Deep Enterprises Kohlapur
+Introduction of NS3
+Simulation environment
+Analysis
+Introduction of Omnet++
+Simulation environment
+Analysis
+: Installation and overview of the network simulator, GUI of NS3 ,
+commonly used APIs in NS3 and demonstration of existing examples in NS3.
+: Basic models in NS3, communication technologies like WiFi,
+LTE etc. , implementation of different protocols eg. routing protocols, data
+dissemination protocol etc. in different types of network (MANET, Sensor, VANET etc),
+setting of parameters like channels, transmission range, delay model etc. in simulator ,
+integration with other frameworks, tools and libraries and handling of various
+attributes in NS3.
+: Performance evaluation of the protocol on the different parameters like
+collision, delay, packet loss, no of packets generated etc.
+: Installation, understanding of the simulator and demons-
+tration of existing examples.
+: Understanding and integration with other frameworks like
+Veins, Castalia, INET etc. , implementation of different protocols in different networks
+using different frameworks, setting of simulation parameters and integration of
+hardware specific code.
+: Result interpretation and analysis of the protocols on different parameters.
+COURSE CONTENTS
+Faculty Development Programme Under  Electronics and ICT Academy
+PDPM Indian Institute of Information Technology, Design and  Manufacturing Jabalpur
+Dumna Airport Road, Jabalpur  Email : academyiiitdmj@gmail.com, Website: ict.iiitdmj.ac.in E&ICT Academy
+IIITDMJ
+Building
+Human
+Resources
+For
+Digital India
+COURSE COORDINATORS
+Dr. Vinod Kumar Jain
+Dr. Matadeen Bansal
+Email: vkjain@iiitdmj.ac.in
+Mob: 09425156298
+Email: mbansal@iiitdmj.ac.in
+Website: ict.iiitdmj.ac.in
+Mob: 09425156287
+Note: No Travelling Allowance will be paid by the Academy.
+Rs. 2000/- for participants from academia
+Rs. 2000/- (including breakfast and dinner)
+(course material + lunch inclusive)
+Accommodation charges (if needed) :

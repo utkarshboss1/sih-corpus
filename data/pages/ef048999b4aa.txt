@@ -1,0 +1,109 @@
+Title: RSPC
+URL: http://rspc.iiitdmj.ac.in/pub2018.php?pid=3
+Category: scholarships/financial-aid
+Status: historical
+
+RSPC
+About
+People
+Call for Proposals
+Project & Patents
+Publications
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+2010
+2009
+2008
+2007
+Conference/Seminar
+Research Facilities
+Students Corner
+Travel Grants
+Fellowships
+Home
+Back
+Quick Links
+Industry Collaboration
+Research Projects
+Patents
+Short Term Courses
+General Information
+Gallery
+Publication 2018
+Journal Publication
+Anuj Kumar Sahoo, Ravi Dutt Gupta and Manoj Singh Parihar, Slot Antenna Array with Integrated Filter for WLAN Application at 5.2GHz, Springer Wireless Personal Communications, 10.1007/s11277-018-5734-1, 2018.
+Vinay Killamsetty, B. Mukherjee,  Compact Selective Bandpass Filter with Wide Stopband for TETRA Band Applications, IEEE Transactions on Components, Packaging and Manufacturing Technology, Vol. 8, No. 4, pp. 653-659, 10.1109/TCPMT.2018.2803218, 2018.
+Prateeksha Sharma; V. Dinesh Kumar, All Optical Logic Gates using Hybrid Metal Insulator Metal Plasmonic Waveguide, IEEE Photonics Technology Letters, Vol. 1-1, 10.1109/LPT.2018.2826051,2018.
+Lalit Lumar and Manoj Singh Parihar, A wide stopband lowpass filter with high roll-off using stepped impedance resonators	IEEE Microwave and Wireless Component Letters, Vol. 28-05, 10.1109/LMWC.2018.2816520, 2018.
+Kumar, Narendra, Jain, P.K., Tandon, Puneet, and Pandey, P.M., Experimental investigations on suitability of Polypropylene (PP) and Ethylene Vinyl Acetate (EVA) in Additive Manufacturing, Materials Today: Proceedings, Vol.  5-2, pp. 4118-4127, 10.1016/j.matpr.2017.11.672, 2018.
+S. Sahu, D.P. Mondal, M. Goel and M.Z. Ansari, Finite element analysis of AA1100 elasto-plastic behaviour using Johnson-Cook model, Materials Today: Proceedings, Elsevier, Vol. 5, pp.  5349-5353, 2018.
+P. Meshram, S. Sahu, M.Z. Ansari and S Mukherjee,  Study on mechanical properties of epoxy and nylon/epoxy composite, Materials Today: Proceedings, Elsevier, Vol. 5, pp. 5925-5932, 2018.
+Durwesh Jhodkar, M Amarnath, H Chelladurai, J Ramkumar, Experimental investigations to enhance the machining performance of tungsten carbide tool insert using microwave treatment process,  Journal of the Brazilian Society of Mechanical Sciences and Engineering, Vol.  40/4, pp. 200, 0.1007/s40430-018-1096-6, 2018.
+Raghvendra Upadhyay, Santosh Kumar Rai and Goutam Dutta, Numerical analysis of density wave instability and heat transfer deterioration in a supercritical water reactor, Journal of Mechanical Science and Technology	, Vol. 32 (3),  pp.  1063-1070, 10.1007/s12206-018-0208-7, 2018.
+Sonika Sahu, Mohd. Zahid Ansari and Chongdu Cho, Numerical Studies on Low-Velocity Impact Failure Response of Al 1100 under Blunt and Hemispherical Impactors, Materials Science Forum, Vol. 917, pp. 218-222, 2018.
+Aditya Sharma, M Amarnath, Pavan Kumar Kankar, Life assessment and health monitoring of rolling element bearings: an experimental study	, Life Cycle Reliability and Safety Engineering, 	Vol. 01-08, 2018.
+Aditya Sharma, Nitin Upadhyay, Pavan Kumar Kankar, Muniyappa Amarnath, Nonlinear dynamic investigations on rolling element bearings: A review, Advances in Mechanical Engineering, Vol. 10-03, pp. 01-15, 10.1177/1687814018764148, 2018.
+Anuj Kumar Sahoo, Ravi Dutt Gupta and Manoj Singh Parihar, A Circularly Polarized Filtering Dielectric Resonator Antenna for X-band Applications, IET Microwaves, Antennas and Propagation, 10.1049/iet-map.2017.1159, 2018.
+Bhupendra Gupta, Mayank Tiwari, Improving source camera identification performance using DCT based image frequency components dependent sensor pattern noise extraction method, Digital Investigation, https://doi.org/10.1016/j.diin.2018.02.003, 2018.
+Bhupendra Gupta, Anuj Kumar Singh, A new cartoon-texture image decomposition approach with smoothing spline interpolation, Optik, Vol. 159, pp. 39-49, https://doi.org/10.1016/j.ijleo.2018.01.030, 2018.
+Kumar, Narendra, Jain, P.K., Tandon, Puneet and Pandey, P.M.,	Extrusion based Additive Manufacturing Process for Producing Flexible Parts, Journal of the Brazilian Society of Mechanical Sciences and Engineering,  pp. 1-12, 10.1007/s40430-018-1068-x, 2018.
+N. Upadhyay, P.K. Kankar, Diagnosis of Bearing Defects using Tunable Q-Wavelet Transform	Journal of Mechanical Science and Technology, Vol. 32 (2), pp. 549-558, 10.1007/s12206-018-0102-8, 2018.
+Mayank Tiwari, Bhupendra Gupta, Image features dependant correlation-weighting function for efficient PRNU based source camera identification, Forensic Science International, Vol. 285, pp. 111-120, https://doi.org/10.1016/j.forsciint.2018.02.005, 2018.
+Raghvendra Upadhyay, Goutam Dutta, Identification of safe and stable zone of operation in supercritical water reactor, Nuclear Engineering and Design, Vol. 328, pp. 209-227, 10.1016/j.nucengdes.2017.12.013, 2018.
+Nanda, H. SÂ±., A. H. ShahÂ±, G. Wicaksono, O. Pokholenko, F. Gao, I. Djordjevic, and T. W. J. Steele, Non-thrombogenic hydrogel coatings with carbene crosslinking Bioadhesives, Biomacromolecules,  Vol. 402, http://dx.doi.org 10.1021/acs.biomac.8b00074, 2018.
+MZ Ansari, M Bisen and C Cho, Modelling and analysis of diaphragm integrated SU8/CB nanocomposite piezoresistive polymer microcantilever biosensor, Microsystem Technologies, pp. 01-08, https://doi.org/10.1007/s00542-018-3777-6, 2018.
+Sachin Agrawal, Manoj Singh Parihaar and Pravin Neminath Kondekar, A Quad-band Antenna For Multi-band Radio Frequency Energy Harvesting Circuit, AEU - International Journal of Electronics and Communications, Vol. 85, pp. 99-107, 10.1016/j.aeue.2017.12.035, 2018.
+Sachin Taran, Varun Bajaja, Dheeraj Sharma, Siuly Siuly, A. Sengur, Features based on analytic IMF for classifying motor imagery EEG signals in BCI applications	Measurement, Vol. 116 (2018), pp. 68-76, https://doi.org/10.1016/j.measurement.2017.10.067, 2018.
+Abhishek Pahuja, Manoj Singh Parihar and Dinesh Kumar V, Performance Enhancement of Thin Film Solar Cell Based on Extraordinary Transmission, Elsevier Superlattices and Microstructures, pp. 01-07, 10.1016/j.spmi.2018.02.017, 2018.
+S. Agrawal, M.S. Parihar, and P. N. Kondekar, Performance Analysis of a Low Profile Hybrid Antenna for Broadband Applications, Wireless Personal Communications, pp. 01-13, https://doi.org/10.1007/s11277-018-5362-9, 2018.
+Sumit Kale, Pravin Neminath Kondekar, Charge Plasma Based Source/Drain Engineered Schottky Barrier MOSFET: Ambipolar Suppression and Improvement of the RF Performance, Superlattices and Microstructures	, Vol. 113, pp. 799-809, https://doi.org/10.1016/j.spmi.2017.12.022, 2018.
+Conference Publication
+Rupesh Nishad, Ramawatar Kulhary, Sunil Agrawal, A Mathematical Model to Solve the TALBP with Tools Sharing by Parallel Workstations, International Conference on Information Systems and Management Science (ISMS2018), University of Malta, Valletta, pp. 21, February 22 - 23, 2018.
+M Ravi Kumar, Volliboina Abhilash, P Daniel Akhil, Vinay Kumar Killamsetty, B. Mukherjee	A Plasmonic MIM Bandstop Filter, 3rd International Conference on Microwave and Photonics (ICMAP), IIT ISM Dhanbad, February 09 - 11, 2018.
+I. Sharma, N. Agrawal, A. Kumar, L. Balyan, Adder Efficient Multiplierless Non-uniform Filterbank Design using Hybrid Algorithm, 7th IEEE Int. Conf. on Communication and Signal Processing (ICCSP-2018), Adhiparasakthi Engineering College, Melmaruvathur, April 03 - 05, 2018.
+Ajay Kumar Pandey, Monika Chauhan, M.Ravi Kumar, Volliboina Abhilash, B. Mukherjee	Band Stop Filter Using Microstrip Line Loaded With Octagonal SRR, 3rd International Conference on Microwave and Photonics (ICMAP), IIT ISM Dhanbad, February 09 - 11, 2018.
+Sanasam Inunganbi,Ayan Seal and Pritee Khanna, Classification of Food Images through Interactive Image Segmentation, 10th Asian Conference on Intelligent Information and Database Systems, Dong Hoi City, Vietnam, March 19 - 21, 2018.
+Shrivastava, Parnika and Tandon, Puneet, Deformation induced Surface Roughness and Global Spring Back resulted with different plastic strain levels in Incremental Forming of original and preheated sheet samples, 1st International and 4th National Conference on Reliability and Safety Engineering (INCRS-2018), IIITDM Jabalpur, February 26 - 28, 2018.
+S Ansari, G Kishor, P. K. Verma, N. Agrawal, I Sharma, A. Kumar, Design of Multiplierless Digital IIR Filter using Modified Cuckoo Search Algorithm, th IEEE Int. Conf. on Communication and Signal Processing (ICCSP-2018)	Adhiparasakthi Engineering College, Melmaruvathur, T.N., April 03 - 05, 2018.
+Ravi Panwar, Dharmendra Singh	Design, Fabrication and Performance Evaluation of Magneto-Dielectric Based Electromagnetic Wave Absorbers Optimized Using Biologically Inspired Optimization Strategies, IEEE International Magnetics Conference (Intermag 2018), Nanyang Technological University, Singapore, April 23 - 26, 2018.
+Anuj Kumar Sahoo, Ravi Dutt Gupta and Manoj Singh Parihar, Dual Band Circularly Polarized Dielectric Resonator Antenna for X-Band Applications, International Conference on Microwave and Photonics (ICMAP), IIT (ISM) Dhanbad, February 09 - 11, 2018.
+Arun Pant, Lalit Kumar and Manoj Singh Parihar, Electronically Pattern Reconfigurable Hexagon shaped Loop Antenna, IEEE Sponsored 3rd International Conference for Convergence in Technology (I2CT) 2018, April 07 - 08, 2018.
+A Santosh Kumar, A Kumar, V Bajaj, G. K. Singh, Fractional-Order Darwinian Swarm Intelligence Inspired Multilevel Thresholding for Mammogram Segmentation, 7th IEEE Int. Conf. on Communication and Signal Processing (ICCSP-2018), Adhiparasakthi Engineering College, Melmaruvathur, T.N., April 03 - 05, 2018.
+Arun Pant, Lalit Kumar and Manoj Singh Parihar, Investigation of Non-linear Effects in Electronically Pattern Reconfigurable Hexagon shaped Loop Antenna, International Conference on Optical & Wireless Technologies 2018 (OWT2018), MNIT Jaipur, February 10 - 11, 2018.
+A K Mittal, L K Balyan, Numerical solution of Benjamin-Bona-Mahony-Burger (BBMB) and regularized long-wave (RLW) equations Using Time-Space Pseudo-Spectral Method, ICAPM-2018, Thailand, January 27 - 29, 2018.
+Irshad Ahmad Ansari, Chang Wook Ahn, Millie Pant, On the Security of"Block-based SVD image watermarking in spatial and transform domains", 3rd International Conference on Digital Arts, Media and Technology	University of Phayao Chiangrai Campus, Thailand, February 25 - 28, 2018.
+Vispute, M., Kumar, N., Jain, P.K., Tandon, Puneet, Pandey, P.M.	, On the Surface Finish Improvement Through Hybrid Additive Subtractive Manufacturing Process, 3rd International Conference on Innovative Design, Analysis & Development Practices in Aerospace and Automotive Engineering (IDAD 2018), Vel Tech Rangarajan Dr Sagunthala R&D Institute of Science and Technology, Avadi, Chennai, India, February 22 - 24, 2018.
+Mayank Tiwari, Bhupendra Gupta and Subir Singh Lamba, Performance Improvement of Image Enhancement Methods Using Statistical Moving Average Histogram Modification Filter, ICCGV 2018, Tokyo, Japan, February 25 - 27, 2018.
+Himanshu Singh, Anil Kumar, L. K. Balyan, and H. N. Lee, Piecewise Gamma Corrected Optimally Framed Grumwald-Letnikov Fractional Differential Masking for Satellite Image Enhancement, 7th IEEE Int. Conf. on Communication and Signal Processing (ICCSP-2018)	Adhiparasakthi Engineering College, Melmaruvathur, T.N., April 03 - 05, 2018.
+Jolly Hanna Kindo, Lalit Kumar and Manoj Singh Parihar, Planar Ultra Wideband (UWB) Filtenna Using Hexagonal Shape Structure, International Conference on Microwave and Photonics (ICMAP), IIT (ISM) Dhanbad, February 09 - 11, 2018.
+Shivdayal Patel, Probabilistic Dynamic Analysis of Composite Plates for Damage Initiation Due to Low Velocity Impact, INCRS2018, IIITDM Jabalpur, pp. 01-08, February 26 - 28, 2018.
+P. Sujith Reddy, Himanshu Singh, Anil Kumar, L. K. Balyan, and Heung-No Lee, Retinal Fundus Image Enhancement using Piecewise Gamma Corrected Dominant Orientation based Histogram  Equalization, 7th IEEE Int. Conf. on Communication and Signal Processing (ICCSP-2018), Adhiparasakthi Engineering College, Melmaruvathur, April 03 - 05, 2018.
+Shivdayal Patel and Venkata Ravi Vusa, Safety and Crash worthiness Analysis of Vehicle Armors under Impact Loading, INCRS2018, IIITDM Jabalpur, pp. 01-08, February 26 - 28, 2018.
+Shivdayal Patel, Manander Singh, Suhail Ahmad,	 Safety and Reliability of Composite Production Riser in Design Phase, INCRS2018, IIITDM Jabalpur, February 26 - 28, 2018.
+Shivdayal Patel, Mradul Awasthi, Suhail Ahmad,	Safety Assessment of Femur, INCRS2018, IIITDM Jabalpur, February 26 - March 28, 2018.
+Vispute, Mayur, Kumar, Narendra, Jain, P.K., Tandon, Puneet, and Pandey, P.M., 	Shrinkage Compensation Study for Performing Machining on Additive Manufactured Parts, 8th International Conference of Materials Processing and Characterization (ICMPC 2018), Hyderabad, March 16 - 18, 2018.
+A.K. Maharia, S. Sahu and M.Z. Ansari, Temperature and thermal stress distribution in underwater friction stir welding of aluminium plates, ICCRME-2018, Integral University, April 06 - 07, 2018.
+Address
+Office of Dean (RSPC)
+,
+PDPM IIITDM Jabalpur,
+Dumna Airport Road,
+Jabalpur (MP) - 482005,
+India.
+Contact Details
++91-761-2794152
+office.dean.research@iiitdmj.ac.in
+www.iiitdmj.ac.in
+Other Links
+National Institutional Ranking Framework (NIRF)
+deLOGIC Lab
+Social Innovation (Soln) Lab
+Innovations in Design and Manufacturing (IDM)
+© 2017, PDPM IIITDM Jabalpur
+Developed By: Office of Dean (RSPC)

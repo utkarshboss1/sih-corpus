@@ -1,0 +1,105 @@
+Title: Download Schedule
+URL: http://ict.iiitdmj.ac.in/course/October schedule FEM course v 1-1.pdf
+Source Page: http://ict.iiitdmj.ac.in/fepa.html
+Pages: 1
+Category: calendars/academic-calendar
+Status: historical
+
+0900-
+0930
+0930-
+1000
+1000-
+1030
+1030-
+1100 1100-1115
+1115-
+1145
+1145-
+1200
+1200-
+1215
+1215-
+1230
+1230-
+1315
+1315-
+1330
+1330-
+1415
+1415-
+1445
+1445-
+1515
+1515-
+1545
+1545-
+1600
+1600-
+1630
+1630-
+1700
+1700-
+1730
+1730-
+1800
+31-10-2017
+Inaugura
+tion & 
+Tea
+Tea 
+Break
+Tea 
+Break
+01-11-2017 Tea break
+Tea 
+Break
+02-11-2017 Tea break
+Tea 
+Break
+03-11-2017 Tea break
+Tea 
+Break
+04-11-2017 Tea break
+Tea 
+Break
+Valedic
+tory
+AO: Prof. Aparajita Ojha, PDPM IIITDM Jabalpur
+VKG:Prof. V.K. Gupta, PDPM IIITDM Jabalpur
+GD: Dr. Gautam Dutta, PDPM IIITDM Jabalpur
+KT: Kumar Kartikeya, Ansys India
+AF: Amrita Francis, IIT Madras
+SDP:Dr. Shivdayal Patel, PDPM IIITDM Jabalpur
+PM:Prof. Puneet Mahajan
+Resource Persons: 
+Practice Session (AF+SDP )Lunch Break
+FEM Practice and 
+Demo (AF)
+Practice session on Ansys (KT) Lunch Break
+Practice session on 
+Ansys (KT) 
+Practice session + Evalation 
+(VKG)Lunch Break
+Practice session on 
+Ansys (SDP +VKG) 
+Demo Session  (VKG)Lunch Break Case Studies   (PM)
+Faculty Development Programme on Finite Element Practice and Applications
+October 31- November 04, 2017
+Tentative Schedule
+Introduction to FEM  and  Direct Formulation 
+(VKG)
+Boudary 
+conditions (AO) Lunch Break Tutorial Session  (AO) 
+Practice Session using MATLAB  
+(VKG)
+WR method (VKG) 
+Minimum potential energy 
+principle (GD)
+Lagrange and Serendipity Family 
+(AO)
+3D Solid Elements (PM)
+Variational Principle (AO)
+CST and 2D Elements  (AO)
+Isoparametric Element (VKG)
+Thermal Analysis(PM)

@@ -1,0 +1,588 @@
+Title: Detailed CV
+URL: http://ict.iiitdmj.ac.in/course/CV_dmining.pdf
+Source Page: http://ict.iiitdmj.ac.in/adatamining.html
+Pages: 13
+Category: curriculum/course-curriculum
+Status: current
+
+Curriculum Vitae
+1 Contact Address, Education and Employment
+Name: Raj K. Bhatnagar
+Address: Department of EECS
+University of Cincinnati, Cincinnati, OH 45221
+(Oﬃce)513-556-4932;
+email: Raj.Bhatnagar@uc.edu
+Education:
+Doctor of Philosophy in Computer Science. Dec. 1989,
+University of Maryland, College Park, Md-20740.
+Master of Science in Computer Science. Dec. 1985,
+University of Maryland, College Park, Md. 20740.
+Bachelor of Technology in Electrical Engineering. July 1979,
+Indian Institute of Technology, New Delhi, India.
+Employment:
+Jul. ’11 - Current: Professor, Department of EECS,
+University of Cincinnati.
+Nov. ’15 - Current: Founding Graduate Faculty Member, Bioinformatics Graduate Program
+College of Medicine, University of Cincinnati.
+Jun ’13-Dec ’13 Visiting Research Professor, Cincinnati Children’s Hospital and Medical Center
+On sabbatical leave from UC.
+Sept. ’10 - Jun. ’11: Professor, School of Computing Sciences and Informatics
+University of Cincinnati.
+June ’01 - Dec ’01 Visiting Professor, Indian Institute of Technology, Delhi, India
+On sabbatical leave from UC.
+Sept. ’95 - August 2010: Associate Professor, Computer Science (and ECECS) Department,
+University of Cincinnati, Cincinnati, OH-45221.
+Administrative Responsibilities
+- July 2013 - Current: Director of UG Computer Science Program
+- July 2013 - Current: Co-Director, Graduate Certiﬁcate Program in BioInformatics
+- Sept. 2009 - June 2011: Assoc. School Director and Graduate Program Director
+School of Computing Sciences and Informatics
+- Jan. 2008 - Aug. 2009: Interim Department Head, Computer Science Department
+- Sept. 2006 - Dec 2007: Graduate Program Director, CS Department
+- Sept.2002 - Aug. 2005: Graduate Program Director, ECECS Department
+(Sept. ’89 - Aug. ’95 ) Assistant Professor, Computer Science Department,
+University of Cincinnati, Cincinnati, OH-45221.
+(Sept. 84 - Aug. 88) Part-Time Lecturer, University College, University of
+Maryland, College Park, MD, 20740.
+(Jan. ’83 - Aug. ’89) Graduate Assistant, Computer Science department,
+University of Maryland, College Park, MD, 20740.
+(Oct. ’80 - Nov. ’82) Software Consultant at The World Bank in Washington DC.
+(Sept. ’79 - Sept. ’80) Software Engineer, Burroughs Corp., Miami FL
+
+--- PAGE BREAK ---
+
+2 Research Support
+2.1 Ongoing Awards
+1. Title: Advanced Signal Processing and Pattern Recognition for Spindle Health Prognostics, Awarded
+by Techsolve, $40,501; July 5th 2015 - April 4th, 2016.
+2. Title: Predictive Analytics Algorithms Using Transactions and Logs Data, Awarded by Schwab Corp.,
+Jan. 2016 - Jan. 2017. (Amount to be ﬁnalized soon).
+3. Consultant on a Phase-II SBIR award to a small business, EDAptive Computing, Inc. in Dayton OH, on
+the topic of design of game-theoretic algorithms for distributed optimization, Sept. 2013 - Mar. 2016;
+My time commitment is for $50,000.
+4. Consultant on a Phase-II SBIR award to a small business, EDAptive Computing, Inc. in Dayton OH, on
+the topic of design of algorithms for distributed data mining, Oct. 2015-Oct. 2017; My time commitment
+is for $50,000.
+2.2 Past Awards
+1. Awarded $6,600 by Techsolve Inc. for continuation of Spindle breakdown prediction project, May-
+August 2014.
+2. Awarded $27,000 by Techsolve Inc. for project titled ”Sensor-data based Prediction System for Spindle
+Breakdown,” Jan. 2013 - June 2013.
+3. Awarded $26,500 by Techsolve Inc. for project titled ”Sensor-data based Prediction System for Spindle
+Breakdown - PhaseII,” Oct. 2013 - Mar. 2014.
+4. Awarded $117,786 by a joint program of Ohio Board of Regents and Air Force Research Laboratory for
+project titled “Smart Sensor Technology,” June 2006-May 2008.
+5. Awarded $286,150 by National Science Foundation for project titled: “Acquisition of Instrumentation
+for Sensor, Cluster, and Network-Based Distributed Computing.” Sept. 2005 - August 2009. (I am one
+of the CO-PIs, funds credited to me: 17.5%)
+6. Awarded $195,000 by Department of the Air Force for project titled: “Secure Knowledge Management,”
+Sept 2005 - August 2006. (Along with two other CO-PIs, funds credited to me: 33%)
+7. Awarded $489,621 by National Science Foundation for project titled: “Advanced Algorithms for Spatial-
+Temporal Interactions in Distributed GIS.” September 2000 - August 2004. (I am one of two co-PIs,
+funds credited to me: 50%)
+8. Awarded $30,000 by Ohio Board for Regents for project Titled: “Design of Eﬃcient Image Quality
+Metrics.” July 2000 - June 2002.
+9. Awarded $175,000 by DARPA/USAF (sub-contract through New York University) for the project:
+“Smart Parallel Search Extension for MSTAR.” June 1999 - May 2001.
+10. Awarded $201,666 by NSF (Co-PI with others at UC) for the project: “Acquisition of a Research
+Network for Distributed Computing.” September 1998 - August 2002, funds credited to me: 20%.
+11. Awarded $152,000 by DARPA/USAF (sub-contract through Mission Research Corporation) for the
+project “Uniﬁed Design of 1-D Automatic Target Recognition Systems for Surveillance and Attack.”
+July 1998 - June 2001.
+12. Awarded $88,472 by NSF for studying knowledge-based methods of hypothesizing situational and do-
+main models, July 1993 - June 1996.
+13. Consultant on six Phase-I SBIR awards to EDAptive Computing Inc., Dayton, OH. My time commit-
+ment on each project was for $15,000.
+
+--- PAGE BREAK ---
+
+3 Research Directions
+3.1 Areas of Research
+I have worked on a number of research problems over the years and have guided fourteen Ph.D. (eleven gradu-
+ated and three current) and more than sixty ﬁve M.S. thesis students. The primary focus areas of my research
+have been: (i) Data mining and analysis algorithm design for various types of data (ii) Pattern and knowl-
+edge discovery in distributed databases, (iii) High performance data analysis algorithms for cloud computing
+environments, and (iv) Data mining and analysis algorithms for various domains including, Bioinformatics,
+Geographic Information Systems, Manufacturing, and Business. The research projects have been conducted
+in various collaborations over the years and have touched numerous areas in which intelligent data analysis
+serves as an enabler.
+3.2 Recent Collaborations
+1. Drs. Radu Pavel and Jon Iverson, Techsolve Inc. Cincinnati. I am working on designing data analysis
+enabled prognostics and control systems for manufacturing environments. The goal is to identify patterns
+in the very high velocity monitored data for the machines on a manufacturing ﬂoor and from this
+streaming data predict the health of the machines.
+2. Drs. Bruce Aronow and Anil Jegga, Cincinnati Children’s Hospital and Medical Center. I am helping
+design data mining algorithms for discovering patterns in large genomic data sets and in biomedical
+texts. Four Ph.D. students and two MS theses have been jointly advised in multidisciplinary research
+focusing on computer science and bioinformatics.
+3. Dr. Tomasz Stepinski, Geography Department, UC. I am helping design algorithms for eﬃcient retrieval
+and analysis of large scale GIS data. Three MS theses on these topics have already been conpleted.
+4. Dr. Brandon Foreman, Neurology Department, College of Medicine, UC. I am helping design algorithms
+and methodologies for analysing ICU patients’ monitored data to help predict impending critical events.
+5. Dr. Praveen Chawla, EDAptive Computing Inc., Dayton, OH. I am helping design optimization algo-
+rithms for data intensive situations in various Defense related projects undertaken by the company.
+6. Dr. Jarek Meller, College of Medicine, UC, College of Engineering and Applied Science, UC. We are the
+co-directors of the Graduate Certiﬁcate in BioInformatics at UC. We are currently designing graduate
+coursework that will train students in the multi-disciplinary focus area of Bioinformatics, Statistics, and
+Computer Science. Approximately twenty students are currently pursuing the graduate certiﬁcate in
+BioInformatics.
+4 Publications:
+The names of co-authors that are underlined in the following list were my graduate students and the research
+reported in the papers was conducted under my guidance and in close cooperation.
+4.1 Refereed Journals and Proceedings:
+1. Lalit Kumar , and Raj Bhatnagar. An Eﬃcient Map-Reduce Algorithm for Computing Formal Concepts
+from Binary Data, Proceedings of the IEEE International Conference on Big Data, pp. 1519-1528, 2015.
+2. Jagadeesh Patchala and Raj Bhatnagar. Learning Relaxed 3-clusters from Pairs of Related Datasets,
+Proceedings of the IEEE International Conference on Big Data, pp.1529-1538, 2015.
+3. Divya Sardana , Raj Bhatnagar, Radu pavel, and Jon Iverson. Data Driven Perdictive Analytics for a
+Spindle’s Health, Proceedings of the IEEE International Conference on Big Data, pp.1378-1387, 2015.
+4. Jagadeesh Patchala , Raj Bhatnagar, Sridharan Gopalakrishnan. Author Attribution of Email Messages
+Using Parse-Tree Features, Proceedings of the Conference on Machine Learning and Data Mining, 2015.
+
+--- PAGE BREAK ---
+
+5. Ahmed Khedr , and Raj Bhatnagar. Algorithms for K-Means Clustering for Distributed Databases.
+Journal for Computing and Informatics, Vol. 33, No. 4, pp. 943-964, 2014.
+6. Divya Sardana , Raj Bhatnagar. Graph Clustering Using Mutual K-Nearest Neighbors. Proceedings of
+the Web Intelligencec Conference - Active Media Technology, 2014, pp. 35-48.
+7. Divya Paliwal , and Raj Bhatnagar.A Negotiation Protocol for Optimal Decision Making by Collaborat-
+ing Agents, Proceedings of the WI-Intelligent Agent Technology Conference 2014.
+8. Vineet Joshi , Raj Bhatnagar. Outlier Analysis Using Lattice of Contiguous Subspaces. Proceedings of
+the WI-Active Media Technology 2014, pp. 238-250.
+9. Vineet Joshi , Raj Bhatnagar. eSelect: Eﬀective Subspace Selection for Detection of Anomalies. Pro-
+ceedings of the WI-Active Media Technology 2014, pp. 251-262.
+10. Vinit Joshi , Raj Bhatnagar. CBOF: Cohesiveness-Based Outlier Factor A Novel Deﬁnition of Outlier-
+ness, Proceedings of the International Conference on Machine Learning and Data Mining (MLDM), pp.
+175-189, July 2014.
+11. Divya Sardana Raj Bhatnagar, Radu Pavel, and Jonathan Iverson. Investigations on spindle bearing
+health prognostics using data mining appraoch, proceedings of the MFPT 2014 Conference, May 2014.
+12. Chao Wu , Arjun Bakshi, Bruce Aronow, Anil Jegga, and Raj Bhatnagar. A Biclustering Algorithm to
+Discover Functional Modules from ENCODE ChIP-Seq Data, Proceedings of the IEEE ICDM BioDM
+workshop, pp. 96-103, 2013.
+13. Arjun Bakshi and Raj Bhatnagar. Learning Cost-Sensitive Rules for Non-Forced Classiﬁcation, in the
+proceedings of the IEEE International Conference on Data Mining (Workshops), December 2012.
+14. Minlu Zhang , S Su, Raj Bhatnagar, DJ Hassett, Long J Lu. Prediction and Analysis of the Protein
+Interactome in Pseudomonas aeruginosa to Enable Network-Based Drug Target Selection. PLoS ONE
+7(7): e41202. doi:10.1371/journal.pone.0041202, 2012.
+15. Zhen Hu and Raj Bhatnagar. Mining Low-Variance Biclusters to Discover Coregulation Modules in
+Sequencing Datasets, in the journal Scientiﬁc Programming, vol. 20, issue 1, pp.15-27, 2012.
+16. Zhen Hu and Raj Bhatnagar. A Clustering algorithm based on Mutual K-Nearest Neighbor Relation-
+ships, in Statstical Analysis and Data Mining , vol. 5, issue 2, pp. 100-113, 2012.
+17. Faris Alqadah and Raj Bhatnagar. A Game Theoretic Framework for Heterogeneous Information Net-
+work Clustering, Proceedings of the ACM Knowledge Discovery in Data Mining (KDD 2011) conference,
+pp. 795-804, 2011.
+18. Zhen Hu and Raj Bhatnagar. Discovery of Versatile Temporal Subspace Patterns in 3-D Datasets,
+Proceedings of the IEEE International Conference on Data Mining, (ICDM 2011), pp. 1092-1097, 2011.
+19. Faris Alqadah , Raj Bhatnagar, and Anil Jegga. A Novel Framework for Detecting Maximally Banded
+Matrices in Binary Data, in the journal Statistical Analysis and Data Mining , vol. 3, no. 6, 431-445,
+2011.
+20. Faris Alqadah , Raj Bhatnagar. Similarity Measures in Formal Concept Analysis. in Annals of Mathe-
+matics and Artiﬁcial Intelligence, vol. 61, no. 3, pp. 245-256, 2011.
+21. Zhen Hu , Raj Bhatnagar. Algorithm for Discovering Low-Variance 3-Clusters From Real-Valued Datasets,
+Proceedings of the IEEE International Conference on Data Mining (ICDM 2010) held in Sydeny, Aus-
+tralia, pp. 236-245, December 2010.
+22. Faris Alqadah , Raj Bhatnagar, and Anil Jegga. Mining Maximally Banded Matrics in Binary Data,
+Proceedings of the SIAM International Conferenceson Data Mining (SDM 2010), pp. 942-953, 2010.
+23. Minlu Zhang , Chunsheng Fang, Yan Xu, Raj Bhatnagar, Long J. Lu: An Integrative Scoring Approach
+to Identify Transcriptional Regulations Controlling Lung Surfactant Homeostasis. ICDM Workshops
+2010: 787-792, 2010.
+
+--- PAGE BREAK ---
+
+24. Aditya Sinha Raj Bhatnagar. Algorithm for Concept Traversal in Multiple databases, Proceedings of
+ICTAI 2009 conference, pp. 370-374, 2009.
+25. Eric T. Matson , Scott A. DeLoach, Raj Bhatnagar. Evaluation of properties in the transition of capa-
+bility based agent organization. Web Intelligence and Agent Systems 7(1): 1-21 (2009)
+26. Haiyun Bian , Raj Bhatnagar. Mining Subspace Clusters from Distributed Data. Chapter in Computer
+and Information Science of Studies in Computational Intelligence Series, Springer/ Berlin/Heidelberg,
+pp. 73-82, 2009.
+27. Faris Alqadah and Raj Bhatnagar. Discovering Substantial Distinctions among Incremental Bi-Clusters,
+Proceedings of the SIAM International Conference on Data Mining (SDM 09), April 2009, pp. 199-210.
+28. Shriram Narayanswamy , Raj Bhatnagar. A Lattice-Based Model for Recommender Systems. Proceed-
+ings of the International Conference on Tools with Artiﬁcial intelligence (ICTAI 2008) pp. 349-356.
+29. Faris Alqadah , Raj Bhatnagar. Detecting signiﬁcant distinguishing sets among bi-clusters. Proceedings
+of the CIKM 2008, pp. 1455-1456.
+30. Faris Alqadah , Raj Bhatnagar. An eﬀective algorithm for mining 3-clusters in vertically partitioned
+data. Proceedings of the CIKM 2008, 1103-1112.
+31. Haiyun Bian , Raj Bhatnagar. An Algorithm for Mining Weighted Dense Maximal 1-Complete Regions.
+Data Mining: Foundations and Practice, 31-48, Springer Verlag, 2008.
+32. Eric Matson and Raj Bhatnagar, ”From sensor networks to sensor organizations”, Proc. SPIE 6961,
+69610B (2008); doi:10.1117/12.782237.
+33. Andra Kalyan and Raj Bhatnagar. Localized construction of aggregation trees in sensor networks.
+Proceedings of the SPIE conference on Intelligent Computing: Theory and Practice VI. SPIE volume
+6961, pp. 696103-12, (2008), DOI: 10.1117/12.782156.
+34. Ahmed Khedr and Raj Bhatnagar. Agents for Integrating Distributed Data for Complex Computations.
+Computing and Informatics Journal, Vol. 26, 2007, 149-170.
+35. Eric T. Matson , Raj Bhatnagar. Knowledge Sharing Between Agents in a Transitioning Organization.
+Proceedings of the COIN 2007 published as book Coordination, Organizations, Institutions, and Norms
+in Agent Systems - III , Springer Verlag, 2007, pp. 187-202.
+36. Amit Sinha and Raj Bhatnagar. Eﬃcient and Scalable Motif Discovery using Graph-based Search,
+Proceedings of the IEEE Symposium on Computation Biology, CIBCB07, April 2007.
+37. Haiyun Bian , Raj Bhatnagar, and Barrington Young. An Eﬃcient Constraint-Based Closed Set Mining
+Algorithm. Proceedings of the International Conference on Machine Learning and Applications (ICMLA
+2007), pp. 67-72.
+38. Barrington Young , Raj Bhatnagar, Giridhar Tatavarty , and Haiyun Bian . Covariance matrix Compu-
+tations with Federated databases. Proceedings of the International Conference on Machine Learning
+and Applications (ICMLA 2007), pp. 172-177.
+39. Sasthakumar Ramamurthy and Raj Bhatnagar. Tracking Recurrent Concept Drift in Streaming Data
+Using Ensemble Classiﬁers. Proceedings of the International Conference on Machine Learning and
+Applications (ICMLA 2007), pp. 404-409.
+40. Amit Sinha, Mukta Phatak , Raj Bhatnagar, and Anil Jegga. Identifying Functional Building Motifs of
+Tumor Protein p53 Using Support Vector Machines. Proceedings of the International Conference on
+Machine Learning and Applications (ICMLA 2007), pp. 506-511.
+41. Giridhar Tatavarty and raj Bhatnagar. Discovery of Temporal Dependencies between Frequent Patterns
+in Multivariate Time Series, Proceedings of the Computational Intelligence and Data Mining Symposium
+(CIDM 2007) held in Hawai in April 2007.
+42. Laxmi Santhanam, Dharma Agrawal, and Raj Bhatnagar. A Perceptron based Classiﬁer for Detecting
+Malicious Route Floods in Multihop Wireless Mesh Networks. Proceedings of the International Con-
+ference on Wireless and Mobile Communications, Guadaloupe, French Caribbean (March 4th to March
+8th 2007).
+
+--- PAGE BREAK ---
+
+43. Eric Matson and Raj Bhatnagar. Properties of Capability Based Agent Organization Transition, Pro-
+ceedings of the Intelligent Agent Technologies (IAT 2006) conference held in Hong Kong in December
+2006.
+44. Eric Matson , Raj Bhatnagar. Organization Capable Intelligent Sensors. Proceedings of the Intelligent
+Computing: Theory and Applications V Conference, SPIE Symposium on Defense & Security 2007
+Orlando, FL: SPIE.
+45. Barrington Young and Raj Bhatnagar. Secure K-NN Algorithm for Distributed Databases, Proceedings
+of the Privacy Security and Trust Conference, 2006, pp. 485-490.
+46. Haiyun Bian, Raj Bhatnagar: Eﬃciently Mining Maximal 1-complete Regions from Dense Datasets.
+ICDM Workshop on Foundations of data Mining 2006, Proceedings of ICDM Workshops, pp 423-427
+47. Haiyun Bian and Raj Bhatnagar. Towards More Supervised Subspace Clustering, Proceedings of the
+MAICS 2006 conference, held in Valparaiso, OH April 2006.
+48. Arvind Muthukrishnan and Raj Bhatnagar. Concept-based Organization and Retrieval of Technical
+Documents. Proceedings of the MAICS 2006 conference, held in Valparaiso, OH April 2006.
+49. Abhishek Sharma and Raj Bhatnagar. Clustering Spatio-Temporal patterns Using Levelwise Search.
+Proceedings of the MAICS 2006 conference, held in Valparaiso, OH April 2006.
+50. Barrington Young and Raj Bhatnagar. Algorithms for Finding Nearest Neighbors in Distributed Databases.
+Proceedings of the 11th IPMU (Information processing and Management of Uncertainty in Knowledge-
+Based Systems) Conference held in Paris, France, in July 2006.
+51. Haiyun Bian and Raj Bhatnagar. A Levelwise Algorithm for Interesting Subspace Clusters. Proceedings
+of the 2005 IEEE International Conference on Data Mining, held in November 2005.
+52. Raj Bhatnagar and C Rao. Energy resource management based on data mining and artiﬁcial intelligence,
+Proceedings ACEEE Summer Study on Energy Eﬃciency in Industry, pages. 6-14 to 6-23, 2005.
+53. Lynne Vettel and Raj Bhatnagar. Learning Deterministic Finite Automata to Capture Temporal Pat-
+terns. Proceedings of the 2nd Indian International Conference on Artiﬁcial Intelligence, December 2005.
+54. Haiyun Bian and Raj Bhatnagar. An Algorithm for Lattice-Structured subspace clustering, Proceedings
+of the SIAM International Conference on Data Mining, April 2005.
+55. Ahmed Khedr and Raj Bhatnagar, Decomposable Algorithms for Minimum Spanning Tree, Presented
+at the International Workshop on Distributed Computing, December 2003, Springer Verlag notes on
+Computer Science, vol. 2918.
+56. Wen Niu and Raj Bhatnagar. Mining Temporal Databases for Subsequence Patterns, Proceedings of
+the SIAM International Conference on Data Mining held in May 2003.
+57. Raj Bhatnagar, Brent Seibert, Lynne Vettel , Eric Freudenthal and David Morgenthaler. Chunk-Based
+Matching of Images for ATR. SPIE’s 2003 Conference on Algorithms for Synthetic Aperture Radar
+Imagery - X, Orlando, FL, pp. 303-314.
+58. Raj Bhatnagar, Goutham Kurra and Wen Niu . Mining High Dimensional Data for Classiﬁer Knowl-
+edge. Proceedings of the International Conference on Knowledge Discovery and Data Mining (KDD
+2003), held in Washington DC, 2003, pp. 481-486.
+59. Lynne Vettel , Raj Bhatnagar. Learning Automata to capture Temporal Patterns. Proceedings of the
+International Conference on Machine Learning and Applications, 2002.
+60. Goutham Kurra and Raj Bhatnagar. Mining Microarray Expression Data for Classiﬁer Gene Cores.
+Proceedings of BIOKDD-2001, available at: http://www.cs.rpi.edu/ zaki/BIOKDD01/.
+61. Raj Bhatnagar, Rob Williams, Ankur Sehgal . Algorithms for multi-look target recognition with HRR
+Signatures, SPIE’s 2001 Conference on Algorithms for Synthetic Aperture Radar Imagery - VIII, held
+in April 2001.
+
+--- PAGE BREAK ---
+
+62. Raj Bhatnagar, Rob WIlliams, Prashant Paliwal . Algorithms for target recognition with partial sig-
+natures, SPIE’s 2001 Conference on Algorithms for Synthetic Aperture Radar Imagery - VIII, held in
+April 2001.
+63. Goutham Kurra , Wen Niu, Raj Bhatnagar. A Heuristic Search for Discovering Classiﬁer Gene Sets.
+Presented at the Critical Assessment of Microarray Data Mining ’00 (CAMDA00) Conference held at
+Duke University, December 2000.
+64. Raj Bhatnagar. Probabilistic Reasoning by Cooperative Distributed Databases, Proceedings of the
+IPMU Conference held in Madrid in July 2000.
+65. Raj Bhatnagar, Steven Meyers . Building Class Models for ATR, proceedings of SPIE’s 2000 Conference
+on Algorithms for Synthetic Aperture Radar Imagery - VII , held in April 2000, pp. 322-331.
+66. Raj Bhatnagar, Vijay Tennety , Rob Williams. Grammatical Inference based Classiﬁer for HRR Signa-
+tures, proceedings of SPIE’s 2000 Conference on Algorithms for Synthetic Aperture Radar Imagery -
+VII, held in April 2000, (vol. 4053) pp. 452-466.
+67. Raj Bhatnagar, Barrington Young . Computations in Distributed Knowledge Environments, Proceedings
+of ADCOM-99 conference, held in December 1999 at Roorkee, India.
+68. Raj Bhatnagar, Rob Williams, Tushar Kant . A Belief Function Based Approach for Classiﬁcation of
+HRR Signatures” Proceedings of SPIE’s 1999 conference on Algorithms for Synthetic Aperture Radar
+Imagery - VI , (vol. 3721) pp. 395-403.
+69. Raj Bhatnagar, Ron Dilsavor, Mark Minardi, Dax Pitts. A Study of Intra-Class Variability in ATR
+Systems. Proceedings of SPIE’s 1998 conference on Algorithms for Synthetic Aperture Radar Imagery -
+V, pp. 383-395.
+70. Raj Bhatnagar, Sriram Srinivasan . Pattern Discovery in Distributed Databases. Proceedings of the
+AAAI-97 Conference held at Providence, RI, in July 1997, pp. 503-508.
+71. Raj Bhatnagar. Decomposable Algorithms for Data Mining. In Data Mining for Scientiﬁc and Engi-
+neering Applications edited by Robert Grossman, Chandrika Kamath and Philip Kegelmeyer. Published
+by Kluwer Academic Publishers, October, 2001, pp. 307-317.
+72. Raj Bhatnagar, Richard Horvitz , Rob WIlliams. A Hybrid System for Target Classiﬁcation, in Pattern
+Recognition Letters, 18(1997) pp 1399-1403.
+73. Raj Bhatnagar. Context Hypothesization Using Probabilistic Knowledge, in Fundamenta Informaticae,
+vol. 23, No. 4, August, 1995, pp. 225-246.
+74. Raj Bhatnagar, Laveen N. Kanal. Models from Data for Various Types of Reasoning, in the book
+Selecting Models from Data edited by Peter Cheeseman and R W Oldford and published by Springer-
+Verlag in the Lecture Notes in Statistics series, #89, pp. 173-180, 1994.
+75. Raj Bhatnagar, Laveen N. Kanal. Structural and Probabilistic Knowledge for Abductive Reasoning, in
+IEEE Transactions on Pattern Analysis and Machine Intelligence , vol. 15, number 3, March 1993.
+76. Raj Bhatnagar, Laveen N. Kanal. Models of Inquiry and Formalisms for Approximate Reasoning,
+published in the book Fuzzy Logic for the Management of Uncertainty edited by Lotﬁ A Zadeh and
+Janusz Kacprzyk. Published by John Wiley and Sons, Inc. New York, 1992, pp. 29-54.
+77. Raj Bhatnagar, Laveen N. Kanal. Using Probabilities as Control Knowledge to Search for Suitable
+Problem Models in Automated Reasoning. Appeared in Operations Research and Artiﬁcial Intelligence
+: The Integration of Problem Solving Strategies , ed. Donald E. Brown. Kluwer Academic Publishers,
+1991.
+78. Raj Bhatnagar. Decision Tree Induction by Cooperating Agents. Proceedings of the Workshop on
+Multi-Agent Learning held at Providence, RI, in July 1997.
+79. Raj Bhatnagar, Rob Williams. Templates with Lower Mean-Square Error for ATR. Conference on Algo-
+rithms for Synthetic Aperture Radar Imagery - IV , held as part of SPIE’s 11th international symposium
+held in April 1997, pp. 285-293.
+
+--- PAGE BREAK ---
+
+80. Raj Bhatnagar. Exploratory Model Building. Proceedings of the 10th International Conference on
+Uncertainty in AI - held in July 1994 at Seattle, pp. 77-85.
+81. Raj Bhatnagar. Learning Characteristic Rules in a Target Language, Proceedings of the Pattern Recog-
+nition in Practice - IV Conference , held in June 1994 in Netherlands, pp. 267-278, Published by North
+Holland, 1994.
+82. Raj Bhatnagar. Abduction of Precise Situation Models. Presented at the Second International Sympo-
+sium on Uncertainty Modeling and Analysis held in April 1993. Proceedings published by IEEE.
+83. Raj Bhatnagar. Construction of Domain Models from Data. Presented at the Fourth Workshop on
+Artiﬁcial Intelligence and Statistics held in January 1993 at Ft Lauderdale, Fla. (jointly with L. N.
+Kanal)
+84. Raj Bhatnagar, Laveen N. Kanal. Reasoning by Hypothesizing Causal Models. Presented at the IEEE
+symposium on uncertainty modeling in December 1990 .
+85. Raj Bhatnagar. A Formalism for Automated Generation of Preferred Arguments, Proceedings of AAAI
+Symposium on Argumentation and Belief , held in Mar. 1991 at Stanford University, pp. 39-61 of
+Proceedings.
+86. Raj Bhatnagar, S. K. Guha, Sneh Anand, Arun Agarwal, Narendra Bansal. Realization of Micropro-
+cessor based reading Aid for the Blind, Proceedings of the 1981 annual conference of Computer Society
+of India, pp.268-275.
+4.2 Survey Papers:
+1. Raj Bhatnagar, Laveen N. Kanal. Reasoning in Uncertain Domains : A Survey and Commentary,
+Appeared in the book Encyclopedia of Computer Science and Technology , edited by Allen Kent, James
+G. Williams, and Carolyn M. Hall, published in 1993 by Marcel Dekker Inc., vol. 27, pp 297-316.
+The editors received good feedback for this survey paper and have included the same in their later
+volume Encyclopedia of Microcomputers, published in 1994 by the same publishers, vol. 14, pp 309-328.
+4.3 Invited and Other Book Chapters:
+1. Raj Bhatnagar, Laveen N. Kanal. Hypothesizing Causal Models for Reasoning, published in the book
+Analysis and Management of Uncertainty : Theory and Applications , edited by B. M. Ayyub, M. M.
+Gupta, and L. N. Kanal, published by Elsevier North Holland, 1992, pp. 93-106.
+2. Raj Bhatnagar, Laveen N. Kanal. Constructing Alternate Preferred Lines of Reasoning in Inconsistent
+Knowledge Environments, in Pattern Recognition and artiﬁcial Intelligence - towards an Integration ,
+eds. E. Gelsema and L. N. Kanal, North Holland, 1988. pp.353-367.
+3. Raj Bhatnagar, Laveen N. Kanal. Handling Uncertain Information : A Review of Numeric and Non-
+Numeric Methods, in Uncertainty in Artiﬁcial Intelligence , eds. L. N. Kanal and J. F. Lemmer, North
+Holland, 1986.
+5 Synergistic Professional Activities:
+1. Gave an invited tutorial for 3.5 hours on Design of Algorithms for Cloud Computing at the Big Data
+Analytics Conference 2015, held in Hyderabad, India, in December 2015.
+2. Program co-chair for the 2012 Conference on Parallel Distributed and Grid Computing, held in December
+2012 in Solan, India.
+3. Program Committee member of MIWAI 2011, 2012, 2013, 2014, and 2015 conferences, and for Web
+Intelligence 2010, 2012, and 2014 conferences.
+4. Program Committee members for the SIAM Conference on Data Mining (SDM 2011) held in Phoenix,
+AZ, in April 2011.
+
+--- PAGE BREAK ---
+
+5. Area Chair for the International Conference on Tools with Artiﬁcial Intelligence (ICTAI 2009), held in
+New Jersey, November 2009. Program committee member for this conference in 2013, 2014, and 2015.
+6. Member of the Program Committee for the 14th Paciﬁc-Asia Conference on Knowledge Discovery and
+Data Mining (PAKDD 2010), held in Hyderabad in June 2010, India.
+7. Program Co-Chair for the Tenth International Symposium on Artiﬁcial Intelligence and Mathematics,
+held at Fort lauderdale, FL, in January 2010.
+8. Member of the Program Committee for the 13th Paciﬁc-Asia Conference on Knowledge Discovery and
+Data Mining (PAKDD 2009), held in Bangkok in April 2009, Thailand.
+9. Area Chair for the International Conference on Tools with Artiﬁcial Intelligence (ICTAI 2008), held in
+Dayton, OH, 2008.
+10. Invited colloquium speaker at Purdue University (2000), University of Louisville (2008), JPUIT, India
+(2008), LNM-IIT, India (2008), Wayne State University (2009), University of Hyderabad, India (2009).
+11. Data Mining Session Chair for the CIKM 2008 conference held in NAPA, CA, Oct. 2008.
+12. Member of the Program Committee for the 8th SIAM International Conference on Data Mining, 2008.
+13. Program Committee member for the IEEE Symposium on Signal Processing and Information technology
+2008 (ISSPIT 08), held in December 2008, in Sarajevo, Bosnia.
+14. Member of the Program Committee for the 3rd Indian International Conference on AI, held in Pune,
+India, in December 2007.
+15. Member of the Program Committee for the 6th SIAM International Conference on Data Mining, 2006.
+16. Member of the Program Committee for the Midwest AI and Cognitive Science Conferences (MAICS)
+in 2007, 2004, and 2003.
+17. Program Committee member for the International Conference on Information Technology (CIT 2007)
+held in Rourkela, India in 2006.
+18. Databases and Data Mining Track Chair for the International Conference on Information Technology
+(CIT 2006) held in Bhubaneshwar, India in 2006.
+19. Program Committee member for IEEE Computational Intelligence and Data Mining Conference held
+in Hawaii, April 2007,
+20. Program Committee member for Ohio Collaborative Conference on Bioinformatics, 2007,
+21. Local Arrangements Chair for the International Conference on Machine Learning and Applications
+(ICMLA) 2007 Conference held in Cincinnati in December 2007
+22. Program Committee member for the Third International Conference on Information Systems Security,
+held in December 2007 in New Delhi, India.
+23. Oﬀered a 3-hour tutorial on Sequence Mining Algorithms at the 2nd Indian International Conference
+on Artiﬁcial Intelligence, December 2005.
+24. Served as the Associate Head and the Graduate Program Director in the ECECS Department from
+September 2002 through August 2005, and then again in Computer Science Department from September
+2006 through December 2007.
+25. Initiator and organizer of an annual, 2-week long, computer sience summer camp for high school students
+in Cincinnati area in order to attract students to the area of computer science (2006-2009)
+26. Organizer and point of contact for the industrial advisory board for the computer science department
+from the local Cincinnati industry.
+27. Invited to serve on NSF review panels in 1997, 2000, 2003, 2006, 2008, and 2011.
+28. Visiting Professor at IIT Delhi June, 2001 through December 2001..
+29. Refereed papers for more than ﬁfteen diﬀerent journals in the Computer Science area.
+
+--- PAGE BREAK ---
+
+30. Awarded Faculty Fellowship by US Air Force for Summer 1996, Summer 1997, and Summer 1998.
+31. External Ph.D. dissertation evaluator for more than ten Ph.D. dissertations from Wright State Univer-
+sity, Dayton, OH (USA), IIT Delhi (India), Indraprastha University, Delhi, (India), IIITDM, Jabalpur
+(India), and JPUIT, Solan, (India).
+6 Graduate Students:
+6.1 Graduated Ph.D. Students:
+1. Vineet Joshi 2015. Current Posititon: Data Analytics Specialist, Kohl’s Data Analytics Center, Milpi-
+tas, CA.
+Dissertation Title: Unsupervised Anomaly Detection in Numerical Datasets.
+2. Chao Wu , 2014. Current Position: Bioinformatics Scientist at Children’s Hospital of Philadelphia. (I
+am his primary advisor with Profs. Bruce Aronow and Anil Jegga of CCHMC as Co-advisors).
+Dissertation Title: Intelligent Data Mining on Large-Scale Heterogeneous Datasets and its Application
+in Computational Biology.
+3. Richard Horvitz , 2012. Current Position: Entrepreneur and Independent Consultant.
+Dissertation Title: Symbol Grounding Using Neural Networks.
+4. Minlu Zhang , 2012. Current Position: Bioinformatics Scientist at NextBio, San Francisco. (I am his
+co-advisor along with his primary advisor Prof. Long Lu of Cincinnati Children’s Hospital and Medical
+Center).
+Dissertation Title: Discovery and Analysis of Patterns in Molecular Networks: Link Prediction, Network
+Analysis, and Applications to Novel Drug Target Discovery.
+5. Zhen Hu , 2011. Current Position: Bioinformtics Scientist, Genome Health Inc., Redwood City, CA.
+Dissertation Title: Multidomain Clustering for Real-valued Datasets.
+6. Faris Alqadah , 2010. Current Position: Owner of a Data Analytics Start-Up company in San Jose, CA.
+Dissertation Title: Clustering of Multi-Domain Information Networks
+7. Eric Matson , 2008. Current Position: Faculty, Purdue University
+Dissertation Title: Transition in MultiAgent Organizations.
+8. Amit Sinha , 2008. Current Position: Computational Biology Researcher at Dana-Farber Cancer Insti-
+tute, a teaching aﬃliate of Harvard Medical School.
+Dissertation Title: Discovery and Analysis of Genomic Patterns: Applications to Transcription Factor
+Binding and Genome Rearrangement. (I was his primary advisor; co-advised by Profs. Jarek Meller
+and Anil Jegga of Cincinnati Childrens’ Hospital).
+9. Barrington R. St. A. Young , 2007. Current Position: Lead Architect for Expert Systems, USAA, San
+Antonio, TX.
+Dissertation Title: Eﬃcient Algorithms for Data Mining with Federated Databases.
+10. Haiyun Bian , 2006. Current Position: Faculty, Metropolitan State College of Denver.
+Dissertation Title: Finding Interesting Subspace Clusters From High Dimensional Datasets
+11. Ahmed M. Khedr , 2003. Current Position: Faculty, Zagazig University, Egypt.
+Dissertation Title: Design of Decomposable Algorithms for Distributed Databases
+6.2 Current Ph.D. Students
+Three students are currently actively working on their dissertations under my supervision and their research
+focus areas are as follows:
+1. Graph custering algorithms. Student: Divya Sardana , expected completion by December 2016.
+2. Mining algorithms for text data and documents . Student: Jagdeesh Patchala , expected completion by
+March 2016.
+3. Cloud based algorithms for clustering of large datasets. Student: Lalit Kumar .
+
+--- PAGE BREAK ---
+
+6.3 MS Theses Advised
+The following MS theses have been advised by me and the theses reports for year 2000 and beyond are available
+from the ohiolink ETD website (http://www.ohiolink.edu/etd/).
+1. Density-Based Clustering Using Mutual K-Nearest Neighbors, Siddharth Dixit (2015).
+2. Rule Generation for Datasets with Ordinal Class Attributes, Deepthi Gopal (2015).
+3. Compact Image Signatures for Eﬃcient Retrieval from large GIS Raster Collections, Tejaswi Goparaju
+(2015).
+4. Identiﬁcation of Uniform Class Regions using Perceptron Training, Nikhil Samuel (2015)
+5. A Study of Eﬀect of Coverage and Purity on Quality of Learned Rules, Kumar Gandharva (2015).
+6. A Structure-based Methodology for Retrieving Similar Rasters and Images, Sambhavi Jayaraman (2015).
+7. Information Theoretic Methodology for Retrieving Similar GIS Rasters, Subashini Venkatakrishnan
+(2014).
+8. Distributed Decision Tree Induction Using Multi-agent Based Negotiation Protocol, Dipayan Chat-
+topadhyay (2014).
+9. Methodology for Generating High-Conﬁdence Const-Sensitive Rules for Classiﬁcation, Arjun Bakshi
+(2013).
+10. Pursuit Evasion Using Speed Fluctuation, Deepika Prasad (2013).
+11. A Negotiation Protocol for Optimal Decision making by Collaborating Agents, Divya Paliwal, (2013).
+12. A Recommendation System based oin Multiple Databases, Vivek Goyal, (2013).
+13. Authorship Attribution based on Grammar Signatuers, Sridharan Gopalakrishnan, (2013).
+14. Discovery of Overlapping 1-closed Bilcusters, Abhik Banerjee, (2012).
+15. Multi-Robot Path Planning with Communication, Harmandeep Kaur Buttar, (2012).
+16. Path Traversal Around Obstacles by a Robot using Terrain Marks for Guidance, Rabindra Pannu (2011).
+17. Summarization Of Real Valued Biclusters, Hema Subramanian (2011).
+18. Gaussian Deconvolution and MapReduce Approach for Chipseq Analysis, Ravi Sugandharaju (2011).
+19. Collective Path Planning by Robots on a Grid, Sharon Joseph (2010)
+20. Discovery of Trajectory Clusters in Spatio-Temporal Data, Abhishek Sharma (2010)
+21. Mutual K-Nearest Neighbor based Classiﬁer, Nidhi Gupta (2010)
+22. Formal Concept Analysis for Search and Traversal in Multiple Databases with Eﬀective Revision, Aditya
+Sinha (2009)
+23. A Concept Based Genomic Data Exploration System, Mrunal Deshmukh (2008) (Co-Advisor: Anil
+Jegga, Cincinnati Childrens’ Hospital)
+24. Algorithms for Finding Clusters in Spatial Data, Kalyan Shenkottah (2007).
+25. A Concept-Based Framework and Algorithms for Recommender Systems Shriram Narayanswamy (2007).
+26. Tracking Recurrent Concept Drift in Streaming Data Using Ensemble Classiﬁers, Sasthakumar Rama-
+murthy (2007).
+27. Information Retrieval Using Concept Lattices, Arvindkumar Muthukrishnan (2006).
+28. Finding Temporal Association Rules Between Frequent Patterns in Multivariate Time Series, Giridhar
+Tatavarthy (2006).
+29. Concept Based Information Organization and Retrieval, Aparna Yardi (2006).
+
+--- PAGE BREAK ---
+
+30. Function Computing in Vertically Partitioned Distributed Databases, Kaustubh Shinde (2006).
+31. Tracking Phenomena with Sensor Networks, Sheshu Kalyan Andra (2005).
+32. Sequence Classiﬁcation Using Hidden Markov Models, Pranay Desai (2005).
+33. Privacy Preserving Induction of Decision Trees From Geographically Distributed Databases, Michael
+Kinsey (2005).
+34. A Database System to Store and Retrieve a Concept Lattice Structure, Ramya Ashok (2005).
+35. Mining Structured Sets of Subspaces From High Dimensional Data, Anshuman Rajshiva (2004).
+36. Methodology for Clustering Spatio-Temporal Databases, Shagun Kakkar (2004).
+37. Approximate N-Nearest Neighbor Clustering on Distributed Databases Using Iterative Reﬁnement,
+Christopher Calendar (2004).
+38. Discovery of Linear Trajectories in Geographically Distributed Datasets, Rishi Jhaver (2003).
+39. Discovery of Clusters in Spatial Databases, Shalini Batra (2003).
+40. Pattern Recognition in Large Dimensional and Structured Datasets, Goutham Kurra (2002).
+41. Nearest Neighbor Search in Distributed Databases, Susmit Kumar (2002).
+42. Learning Deterministic Finite Automata to Capture Temporal Patterns, Lynne Vettel (2002).
+43. Eﬀects of Sub-Part Scoring in Automatic target Recognition, Brent Seibert (2001).
+44. Quantization of Real-Valued Attributes for Data Mining, Elizae Qaiser (2001).
+45. Grammatical Inference-Based Classiﬁer for HRR Signatures, Vijay Tennety (2000).
+46. A Study of Multi-Look ATR for HRR Signatures, Ankur Sehgal (2000).
+47. Cooperative Computations by Stationary Agents, Rahul Dasgupta (2000).
+48. Matching of Particular HRR Signatures for Target Recognition, Prashant Paliwal (2000).
+49. Mobile Agents for Data Mining Algorithms, Harpreet Singh (2000).
+50. Clustering Techniques for GIS Data, Chen Wu (2000).
+51. Evidence Theoretic Classiﬁers for HRR Signatures, Tushar Kant (1999).
+52. Construction of Class-Models for Handling Intra-Class Variability in Classiﬁcation Systems, Steve Myers
+(1999).
+53. Sensitivity Analysis of Waveforms from Classiﬁcation Perspective, Prashant Saxena (1999).
+54. Template-based Semantic Text Retrieval, Viral Vora (1999).
+55. Nearest Neighbor Clustering for Distributed Databases, Sanjeev Beemidi (1998).
+56. Selecting Complementary Sets of Documents, Arati Kuppu (1998).
+57. CyberSearch: A Client Side Search Engine, Suresh Tipirneni (1998).
+58. Algorithm Decomposition for Computing Second Order Quantities in Distributed Environments, Bar-
+rington Young (1998).
+59. Optimization of Template Size for ATR with HRR Data, Santosh Kotian (1997).
+60. Induction of Decision Trees form Distributed Databases with Continuous-valued Attributes, Hari Chan-
+dana Nidumolu (1997).
+61. A Study of Client-Server Architectures, Jaydeep patel (1996).
+62. Database Querying Using Fuzzy Descriptors, Jayashree Rajagopalan (1996).
+63. Knowledge Discovery in Distributed Databases, Sriram Srinivasan (1996).
+
+--- PAGE BREAK ---
+
+64. Constructing Hypothetical Probabilistic Models, Juan Gilbert (1995).
+65. Learning Dependency Relationships from Relational Multi-Databases, Pradip Pandey (1995).
+The following were completed as “MS Project” in A&S College, UC
+66. Design of a Distributed Database System, Shakila Rajaiah (1995).
+67. A Study of Relationship between Conditional Entropy of an Attribute Seuqence and Rules Learned
+from the Database, Asha Sundaram (1994).
+68. An object oriented design for operational analysis of the performance of a computer system, K. K.
+Prasad (1994).
+69. Information Theoretic Methods for Guessing Missing Values in a Database, Kailash Pathak (1994).
+70. An implementation of a rule based system for doing abductive reasoning with uncertain knowledge, K.
+G. Mahalakshmi (1993).
+71. A design and implementation of an algorithm for intelligent load balancing on a number of systems on
+a network, jatin Mahadeshwar (1993).
+72. An implementation within the X-windows domain for visually entering and retrieving graph and hyper-
+graph structures, Krishnaprasad Dupuguntla (1993).
+73. Learning rules involving conjunctions, disjunctions, and negation from databases using entropy-minimization
+based techniques, Jolanta Blazejewski (1992).
+74. An implementation of the Bayesian networks method of designing probabilistic reasoning systems, Lalit
+Agrawal (1991).
+6.4 MS Thesis Students Currently Being Advised
+Sneha Satish, Pallavi Muthyala, Anusha Kantamneni, Abhinav Gurram, Prasad Mendu, Balaji Iyer, Awodokun
+Olugbenga, Priya Chawla, Abhro Mondal, and Soumik Mandal.

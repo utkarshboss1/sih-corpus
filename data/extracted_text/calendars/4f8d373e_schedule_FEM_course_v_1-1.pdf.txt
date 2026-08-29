@@ -1,0 +1,135 @@
+Title: Schedule
+URL: http://ict.iiitdmj.ac.in/course/schedule FEM course v 1-1.pdf
+Source Page: http://ict.iiitdmj.ac.in/finite_element.html
+Pages: 1
+Category: calendars/academic-calendar
+Status: historical
+
+0930-1000
+1000-1030
+1030-
+1100
+1100-
+1130
+1130-
+1145
+1145-
+1200
+1200-
+1230
+1230-
+1315
+1315-
+1330
+1330-
+1415
+1415-
+1430
+1430-
+1500
+1500-
+1545
+1545-
+1600
+1600-
+1630
+1630-
+1700
+1700-
+1730
+1730-
+1800
+11/05/2017
+Registration
+Inaugu-ration 
+& Tea
+Tea 
+break
+Tea 
+Break
+12/05/2017
+Tea 
+break
+Tea 
+Break
+13/05/2017
+Tea 
+break
+Tea 
+Break
+14/05/2017
+Tea 
+break
+Tea 
+Break
+15/05/2017
+Tea 
+break
+Tea 
+Break
+16/05/2017
+Tea 
+break
+GRS: Prof. G.R. Shevare, IIT Bombay
+VKG:Prof. V.K. Gupta, PDPM IIITDM Jabalpur
+AO: Prof. Aparajita Ojha, PDPM IIITDM Jabalpur
+GD: Dr. Gautam Dutta, PDPM IIITDM Jabalpur
+CST and 2D Elements  
+(AO) 
+Direct 
+Formulation 
+(USD)
+Lunch 
+Break
+Steps involved in 
+FEM and Boundary 
+Conditions (USD)
+Practice Session (VKG)
+Lunch 
+Break
+Tutorial Session 
+(USD)
+Introduction to Ansys(VKG )
+Practice session on Ansys(VKG) 
+Tutorial (USD) 
+Lunch 
+Break
+minimum potential energy principle (USD)
+Isoparametric Element 
+(GD)
+Lagrange and Serendipity Family (AO)
+SKM:Prof. S.K. Maiti, IIT Bombay 
+USD:Prof. U.S. Dixit, IIT Guwahati 
+Padagogy in 
+FEM  
+Practical 
+Evaluation 
+Resource Persons: 
+Applications of FEM (SKM)
+FEM in Fracture 
+Mechanics (SKM)
+Lunch 
+Break
+Practice session on 2D element 
++ Evalation (VKG)
+Validictory and 
+Feedback
+Faculty Development Programme on Finite Element Method and Applications
+May 11-16, 2017
+Tentative Schedule
+Introduction to FEM 
+(USD)
+WR method (USD) 
+Variational Principle (USD)
+Transient Analysis (SKM)
+Lunch 
+Break
+Tutorial Session 
+(SKM)
+Practice Session on 
+transient Analysis  
+Lunch 
+Break
+Plate bedning and 
+Shell Element (VKG)
+Introduction to Dynamic Analysis (SKM)

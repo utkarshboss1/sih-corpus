@@ -1,0 +1,16 @@
+Title: Sign in - Google Accounts
+URL: https://jagrati.iiitdmj.ac.in/oauth/login/google-oauth2/
+Category: cells/student-bodies
+Status: current
+
+Sign in - Google Accounts
+Loading
+Sign in with Google
+Sign in
+to continue to
+Jagrati
+Email or phone
+Forgot email?
+Type the text you hear or see
+Next
+Create account

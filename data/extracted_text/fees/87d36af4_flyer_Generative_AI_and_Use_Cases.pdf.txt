@@ -1,0 +1,58 @@
+Title: OngoingGenerative AI and Use Cases
+URL: http://ict.iiitdmj.ac.in/Winter FDP_2025/flyer_Generative AI and Use Cases.pdf
+Source Page: http://ict.iiitdmj.ac.in/WinterFDP_2025.html
+Pages: 1
+Category: fees/fee-structure
+Status: current
+
+Jointly Organized by
+Registration link– Please fill in the  registration form 
+using the following link: 
+https://forms.gle/VSmAo58dg33KcKP18
+Registration fee: INR 500/-
+Last Date for Registration: January 7, 2025
+Jan 11 - Feb 02, 2025 :  (Weekends only- Sat, Sun) Online live streaming
+Schedule and Course Contents  
+[January 11 to February 02, 2025 Saturdays and Sundays, 9-11, 12:15 to 15:15 hours ] 
+▪ Introduction to Gen AI, Discriminative vs Generative Models
+▪ Intro to large language models(LLMs) and LLMs with transformers, Using LMs and LLMs for
+classification
+▪ Generative model GANs : Introduction to GANs for time-series modelling
+▪ Gen AI for Topic Modelling : VAEs and LLMs for topic modelling
+▪ Gen AI for Information Extraction : Language Models and LLMs for Information Extraction
+▪ Gen AI for User Profiling : LLMs for User Profiling and Evaluation, Using LLMs for Content Evaluation
+▪ Gen AI and Safety : Gen AI Risks and Safety Guardrails
+▪ Research Directions, Open Session and Discussion
+Dr. Rakesh Sanodiya, 
+Joint- Principal Coordinator, IIITDM Jabalpur
+Email: rakesh.s@iiitdmj.ac.in, 
+Mobile: 91-8770120278
+Dr. Namita Mittal, 
+Principal Coordinator, MNIT Jaipur 
+Email: nmittal.cse@mnit.ac.in,
+Online payment details:
+• Internet banking
+Beneficiary Name: PDPM IIITDM Jabalpur
+Bank Name: INDIAN BANK
+A/C  No. : 50018692852
+IFSC Code: IDIB000M694
+• UPI ID: iiitdmj@indianbk
+Prof. Richi Nayak,
+School of Computer Science, Faculty of Science,
+Queensland University of Technology, Australia.
+Dr. Namita Mittal,
+Department of Computer Science & Engineering,
+MNIT Jaipur.
+Coordinators 
+ RESOURCE PERSONS
+Registration Details
+Contact Details
+• Email: academy@iiitdmj.ac.in, eict@iiitdmj.ac.in
+• Mr. Durgesh Kushwaha (+91 7898670354)
+Online Winter Faculty Development Programme
+Generative AI and Use Cases
+IIITDM Jabalpur
+ IIT Guwahati
+MNIT Jaipur
+ NIT Patna
+IIT Roorkee

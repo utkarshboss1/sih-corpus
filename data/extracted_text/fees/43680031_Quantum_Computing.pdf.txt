@@ -1,0 +1,55 @@
+Title: NewQuantum Computing
+URL: http://ict.iiitdmj.ac.in/Winter FDP_2025/Quantum Computing.pdf
+Source Page: http://ict.iiitdmj.ac.in/WinterFDP_2025.html
+Pages: 1
+Category: fees/fee-structure
+Status: current
+
+Jointly Organized by
+Registration link– Please fill in the  registration form 
+using the following link:
+https://forms.gle/i1gQZ9X9szKq4HcR9
+Registration fee: INR 500/-
+Last Date for Registration: February 13, 2025
+February 17 - 28, 2025 : Online live streaming
+Course Contents and Schedule  
+[February 17 - 28, 2025, 08:00 AM – 10:00 AM, 5:00 PM to 7:00 PM] 
+▪ Quantum Measurements Density Matrices: Positive-Operator Valued Measure; Fragility of quantum information:
+Decoherence
+▪ Quantum Superposition and Entanglement; Quantum Gates and Circuits; No cloning theorem & Quantum
+Teleportation;Bell’s inequality and its implications
+▪ Quantum Algorithms & Circuits; Deutsch and Deutsch–Jozsa algorithms; Grover’s Search Algorithm; Quantum
+Fourier Transform
+▪ Shore’s Factorization Algorithm; Quantum Error Correction: Fault tolerance; Quantum Cryptography; Implementing
+Quantum Computing: issues of fidelity
+▪ Scalability in quantum computing; NMR Quantum Computing; Spintronics and QED approaches
+▪ Linear Optical Approaches; Nonlinear Optical Approaches; Limits of the approaches; Future scope
+Dr. Dip Prakash Samajdar, 
+Joint- Principal Coordinator, IIITDM Jabalpur
+Email: dip.samajdar@iiitdmj.ac.in, 
+Mobile: 91-9477137992
+Dr. Emmanuel Shubhakar Pilli, 
+Principal Coordinator, MNIT Jaipur
+Email: espilli.cse@mnit.a.in
+Online payment details:
+• Internet banking
+Beneficiary Name: PDPM IIITDM Jabalpur
+Bank Name: INDIAN BANK
+A/C  No. : 50018692852
+IFSC Code: IDIB000M694
+• UPI ID: iiitdmj@indianbk
+• Dr. Mani Madhukar, IBM India & his team
+Coordinators 
+ RESOURCE PERSONS
+Registration Details
+Contact Details
+• Email: academy@iiitdmj.ac.in, eict@iiitdmj.ac.in
+• Mr. Durgesh Kushwaha (+91 7898670354)
+Online Winter Faculty Development Programme
+Quantum Computing
+IIITDM Jabalpur
+ IIT Guwahati
+NIT Patna
+ IIT Roorkee
+MNIT Jaipur
+E&ICT Academy, PDPM IIITDM Jabalpur

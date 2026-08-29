@@ -1,0 +1,259 @@
+Title: Programme Schedule
+URL: http://ict.iiitdmj.ac.in/downloads/NKN-Winter-2018/DSPS_Detail_Schedule.pdf
+Source Page: http://ict.iiitdmj.ac.in/winter-2018/dsp-s.html
+Pages: 3
+Category: calendars/academic-calendar
+Status: historical
+
+Winter FDP on DSP & Sensors (10 – 14 December, 2018) 
+Jointly organized by: Electronics & ICT Academies at- NIT Warangal, MNIT Jaipur, IIITDM Jabalpur, IIT Guwahati & NIT Patna. 
+Sr. 
+No. Module Topics Speakers 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+ 
+ 
+ 
+ 
+ 
+Module 01 
+1. Review of Signals and Systems (10-12-2018) 
+a. Z-Transform and Properties,   
+b. Discrete Fourier Representation of periodic sequences (DTFT)  
+c. Properties  
+d. Frequency Response 
+2. Discrete Fourier Transform 
+a. The DFT & Its Properties  
+b. Inverse DFT  
+c. Linear Filtering Methods based on DFT  
+d. Efficient Computation of DFT algorithms – Radix 2 (D|T & D|F),  
+e. Radix 4, Split radix algorithms. 
+3. Linear Filtering approach to computation of DFT 
+4. Quantization effects in the computation of DFT – Direct & FFT Method. 
+ 
+Evaluation: 
+1) Quiz 1. 
+2) Lab Exam. 
+ 
+ 
+Prof. Shaik Rafi 
+Ahamed 
+IIT Guwahati 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+ 
+ 
+ 
+ 
+ 
+Module 02 
+5. Digital Filter Design (11-12-2018) 
+a. Linear Phase FIR filter 
+b. Design of FIR filter – Windowing, Frequency sampling 
+c. Design of IIR filters from Analog filters – Impulse Invariance, Bilinear Transformation  
+6. Digital Filter Structures 
+a. FIR filters – Direct Form, Cascade Form, Frequency Sampling, Lattice 
+b. IIR filter – Direct Form I, Direct Form II, Cascade Form, Parallel Lattice & Lattice loader, Quantization of 
+coefficients in FIR filters, Round off effects in digital filters 
+Evaluation: 
+1) Quiz 2. 
+2) Lab Exam. 
+ 
+Sri. K. V. Sridhar 
+NIT Warangal 
+And 
+Prof. N.S.Murthy  
+Former Professor 
+NIT Warangal 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+ 
+ 
+ 
+Module 03 
+7. Multirate Digital Signal Processing (13-12-2018) 
+a. Decimation by a factor D 
+b. Interpolation by a factor I 
+c. Sampling rate conversion by a rational factor I/D 
+8. Adaptive Digital Signal Processing and Applications 
+Evaluation: 
+1) Quiz 3. 
+2) Lab Exam. 
+Sri. M.V.Raghunath 
+NIT Warangal 
+And 
+Prof. T. Kishore Kumar  
+NIT Warangal 
+ 
+
+--- PAGE BREAK ---
+
+ 
+ 
+ 
+4 
+ 
+ 
+Module 04 
+9. Introduction and Measurement of Physical Parameters I (12-12-2018) 
+a. Introduction to Sensors, Basic Requirements, Classification 
+b. Static and Dynamic characteristics 
+c. Loading Effects 
+ 
+Evaluation: 
+1) Quiz 4. 
+2) Lab Exam. 
+ 
+ 
+Prof. M. Umapathy  
+NIT Trichy 
+& Team 
+ 
+ 
+ 
+ 
+ 
+5 
+ 
+ 
+Module 05 
+10. Measurement of Physical Parameters II (14-12-2018) 
+a. Various Velocity, Flow, Level, Temperature, Motion and Light Sensors  
+ 
+Evaluation: 
+1)  Quiz 5. 
+2) Lab Exam. 
+Prof. Parthasarathi 
+Chakrabarti 
+Director IIEST 
+And 
+ Prof. Kamaljit Rangra, 
+Chief Scientist AcSIR & 
+Head Transducers and 
+Actuators Group  
+CSIR CEERI-Pilani 
+
+--- PAGE BREAK ---
+
+Winter FDP on DSP & Sensors (10 – 14 December, 2018) 
+Jointly organized by: Electronics & ICT Academies at- NIT Warangal, MNIT Jaipur, IIITDM Jabalpur, IIT Guwahati & NIT Patna. 
+Detailed Schedule of the Programme 
+ 
+*Note: Inauguration on 10th  December, 2018 at 9.00 am to 09:15am. *Note: 1)Theory Lectures = 20 hrs 
+Closing Ceremony on 14th  December, 2018 from 06:15 pm onwards 2) Hands – on/Design-oriented/activity linked/Problem 
+*Break Timing:- Morning Tea Break : 11:00 am to 11:15 am Solving/Case Studies sessions/Quiz Test = 20 hrs 
+Lunch Break: 01:15 pm to 02:00 pm 
+Evening Tea Break : 04:00 pm to 04:15 pm 
+Date/Time 09:00 am to 11:00 am 11.15 am to 1:15 pm 02:00 pm to 04:00 pm 04:15 pm to 06:15 pm 
+ 
+10-12-2018 
+Monday 
+ 
+Inauguration 
+ 
+(09:00 am to 09:15 am) 
+Prof. Shaik Rafi Ahamed  
+(IIT Guwahati)  
+Module 01 (1) 
+Introduction to DSP 
+ 
+Prof. Shaik Rafi Ahamed 
+(IIT Guwahati) Module 01 (2 to 4) 
+          Discrete Fourier Transform  
+ 
+ 
+ 
+ 
+ 
+Hands on Session 
+Signals & System  
+ 
+ 
+Hands on Session 
+DFT & FFT  
+ 
+ 
+ 
+ 
+11-12-2018 
+Tuesday 
+Sri. K. V. Sridhar (NIT Warangal)  
+Module 02 (5) 
+Digital Filter Design 
+Prof. N.S.Murthy, Former Professor 
+(NIT Warangal) Module 02 (6) 
+Filter Realization 
+ 
+Hands on Session  
+FIR Filter Design 
+ 
+Hands on Session  
+IIR Filter Design 
+12-12-2018 
+Wednesday 
+Prof. M. Umapathy (NIT Trichy) 
+ Module 04 (9) 
+Introduction & Measurement of Physical 
+Parameters -I 
+Prof. M. Umapathy (NIT Trichy) 
+ Module 04 (9) 
+Introduction & Measurement of Physical 
+Parameters -I 
+Hands on Session  
+Measurement of Physical 
+Parameters –I  
+(Part-1) 
+Hands on Session  
+Measurement of Physical 
+Parameters –I  
+(part-1) 
+13-12-2018 
+Thursday 
+Sri. M. V. Raghunadh 
+Module 03 (7) 
+Multirate Digital Signal Processing 
+Prof. T. Kishore Kumar  
+Module 03 (8) 
+Adaptive Digital Signal Processing 
+Hands on Session 
+Multirate Digital Signal 
+Processing 
+Hands on Session  
+Adaptive Digital Signal Processing 
+ 
+ 
+14-12-2018 
+Friday 
+Prof. Parthasarathi Chakrabarti (Director IIEST) 
+ Module 05 (10) 
+Measurement of Physical Parameters -II 
+Prof. Kamaljit Rangra, (Chief Scientist AcSIR & 
+Head Transducers and Actuators Group at 
+CSIR-CEERI, Pilani)  Module 05 (10) 
+Measurement of Physical Parameters -II 
+Hands on Session  
+Measurement of Physical 
+Parameters –II  
+(Part-1) 
+Hands on Session 
+Measurement of Physical 
+Parameters –II  
+(Part-2) 
+ 
+ 
+Note: All the Lab sessions will be held in accordance with the Theory Sessions and has to be taken care by the corresponding Local Coordinator. 

@@ -1,0 +1,19 @@
+Title: Jagrati | Login
+URL: https://jagrati.iiitdmj.ac.in/accounts/login/
+Category: cells/student-bodies
+Status: current
+
+Jagrati | Login
+Create Account
+Sign Up
+Sign in
+Login with Google
+---OR---
+Forgot your password?
+Sign In
+Welcome Back!
+To keep connected with us please login with your personal info
+Sign In
+Hello, Friend!
+Enter your personal details and start journey with us
+Sign Up

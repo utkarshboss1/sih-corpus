@@ -1,0 +1,28 @@
+Title: PLACEMENT CELL -IIITDM JABALPUR
+URL: http://placement.iiitdmj.ac.in/registers.php
+Category: phd/doctoral-regulations
+Status: current
+
+PLACEMENT CELL -IIITDM JABALPUR
+Student Registration
+STUDENT DETAILS
+College Email Id
+Password
+Full Name
+Roll No
+Profile Pic
+Mobile No
+Active Backlogs
+CPI
+About Yourself (Your Bio - Max 100 words)
+Programme
+Choose...
+B.Tech
+B.Des
+M.Tech
+M.Des
+PHD
+Discipline
+REGISTER
+Already registered?
+Click Here..

@@ -1,0 +1,161 @@
+Title: FDP on Electric Vehicle, 28th Mayï¿½ 01st June, 2018
+URL: http://ict.iiitdmj.ac.in/downloads/NKN-Summer/EV brochure - .pdf
+Source Page: http://ict.iiitdmj.ac.in/Programmes.html
+Pages: 2
+Category: forms/institutional-forms
+Status: historical
+
+Ministry of Electronics and Information Technology (MeitY) 
+ Govt. of India supports its 
+Electronics and ICT Academies to organize Faculty Development Programme on 
+Electric Vehicle during 28th May– 01st June, 2018 at 
+IIT Guwahati, IIT Roorkee, IIITDM Jabalpur, MNIT Jaipur, NIT Patna and NIT Warangal 
+ 
+About Summer Courses    
+Faculty Development Programmes in core areas of Electronics and Information & Communication 
+Technology (ICT) streams have been planned by academies for delivery during Summer (i.e.,  May - June 
+2018). All these summer courses will be offered through National Knowledge Network (NKN) by inviting 
+experts from IITs, NITs, IIITs and other premier institutes/industries. In addition, local course 
+coordinators at respective academies /identif ied remote centers will take care of sessions on design 
+oriented/activity linked problems/ assignments/ case studies and quiz test(s).   
+These courses will be delivered at E & ICT Academies/identified centers through NKN infrastructure. 
+Candidates could apply for training at academy locations or identified centers as per the convenience.   
+ 
+Course 3: Electric Vehicle 
+        
+ 
+  Principal Support  Participating Academies and Local Coordinator 
+Details 
+ 
+ 
+ Coordinator Academy Coordinator Academy   
+ 
+   
+ 
+       
+ 
+ Prof. Praveen Kumar  Dr. Arun K. Verma IIT Guwahati & IIT Madras - Dr. Praveen Kumar &  
+ 
+ praveen_kumar arun.ee@mnit.ac.in praveen_kumar@iitg.ernet.in  
+ 
+ @iitg.ernet.in MNIT Jaipur  IIT Madras - Dr. Prabhjot Kaur  
+ 
+ IIT Guwahati    MNIT Jaipur - Dr. Nitin Gupta  
+ 
+       nitingupta.ee@mnit.ac.in  
+ 
+         
+ 
+       IIT Roorkee - Dr. Sanjeev Manhas  
+ 
+       samanfec@iitr.ac.in  
+ 
+         
+ 
+       NIT Patna - Dr. Mala De & Dr. Vimlesh Verma  
+ 
+       mala@nitp.ac.in & vimlesh.verma@nip.ac.in  
+ 
+         
+ 
+       IIITDM Jabalpur - Prof. V.K. Gupta  
+ 
+       vkgupta@iiitdmj.ac.in  
+ 
+         
+ 
+       NIT, Warangal - Dr. D. Sreenivasa Rao  
+ 
+       srinudee@nitw.ac.in  
+ 
+        
+ 
+ Module details of Electric Vehicle:     
+ 
+        
+ 
+ S.No. Module Name    Topics  
+ 
+      
+ 
+ 1. Introduction to Electric  
+EV history, Well to Wheel Analysis,  EV architectures and 
+drivetrains,  
+ 
+  Vehicle  (EV)   
+Vehicle drive cycle analysis on sizing of EV drivetrains, and 
+Motors  
+ 
+      and their suitability for EVs  
+ 
+      
+Hands-on: a) Well to wheel analysis for various electricity 
+generation  
+ 
+      
+scenarios and b) Drive cycle analysis and extraction of 
+information.  
+ 
+      
+ 
+ 2. EV Control and Storage  
+EV control systems,  Storage Systems and new battery 
+technologies,  
+ 
+  Systems   potential and forecasting, Impact of EVs on the grid  
+ 
+      
+Hands-on: a) Sizing EV subsystems for an application and b) 
+Simulation  
+ 
+      of speed control of PM Motor.  
+ 
+          
+ 
+
+
+--- PAGE BREAK ---
+
+S.No. Module Name Topics 
+   
+3. Antennas in 5G 
+Modulation techniques and waveform design for 5G 
+communication 
+  
+Hands-on:  Modulation  techniques  and  waveform  design  for  
+5G 
+  communication. 
+   
+4. V2G and G2V Technologies Discussion on V2G and G2V technologies 
+   
+   5. Current Trends in EV 
+Policies, R&D and deployment roadmap for India, and End of life 
+and 
+  recycling of EVs. 
+   
+     
+ 
+Registration Fee: No Registration fee is charged for attending this programme planned at any 
+designated academies/Remote centers. However, candidate should submit a refundable Demand 
+Draft of Rs.1000/- along with application and the same will be handed over to participant on the 
+last day of the training. Satisfactory Certificate will be given subject to fulfillment of attending all 
+sessions, submission of assignments and clearing the test(s). 
+ 
+Last Date of Registration: 25th May’2018. 
+ 
+Lodging and Boarding will be provided free of cost at the Academy. 
+ 
+Participants can also attend the course at the following Remote Nodal Center 
+ 
+1.Maulana Azad National Institute of Technology (MANIT), Bhopal, Madhya Pradesh. 
+ 
+Remote Center Coordinator: Dr. Lalita Gupta 
+ 
+Email: gupta.lalita@gmail.com 
+ 
+2. DSPM - International Institute of Information Technology (DSPM-IIIT), Naya 
+Raipur, Chhattisgarh 
+ 
+Remote Center Coordinator: Dr. Rajrishi Mahapatra & Dr. Debanjan Das 
+ 
+Email: rajarshi@iiitnr.edu.in, debanjan@iiitnr.edu.in 

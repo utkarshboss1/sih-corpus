@@ -1,0 +1,77 @@
+Title: Electronics and ICT Academy - IIITDM Jabalpur
+URL: http://ict.iiitdmj.ac.in/digital_vlsi.html
+Category: forms/institutional-forms
+Status: historical
+
+Electronics and ICT Academy - IIITDM Jabalpur
+Home
+Governance
+Programmes
+People
+States
+Contact Us
+Quick Links
+About Us
+About the Academy
+About IIITDM Jabalpur
+About Jabalpur
+Apply Online
+Important Information for all courses
+Job Openings
+Our Partners
+IIITM Gwalior
+IIT Indore
+MANIT Bhopal
+Accommodation
+All the selected participants will be provided boarding & lodging in the institute premise on nominal charges (as mentioned in the table). No Travelling allowance will be paid by the Academy.
+Digital VLSI Circuit Design
+June 3 – 12, 2017
+Organized through NKN
+By
+Electronics & ICT Academies
+IIT Roorkee,	IIT Guwahati,   IIITDM Jabalpur,   MNIT Jaipur,	NIT Patna,	NIT Warangal
+Download Brochure
+Apply Online
+Preamble:
+“Electronics & ICT Academy” is an  initiative of Ministry of Electronics and Information Technology, Govt of  India, set up at selected institutes in India. The academies at IIT Guwahati,  IIT Roorkee, IIITDM Jabalpur, MNIT Jaipur, NIT Patna and NIT Warangal are  jointly organizing a Faculty Development Programme (FDP) on
+Digital VLSI  Circuit
+Design during June 3 – 12, 2017
+. Experts from IITs, NITs,  IIITs and other premier institutes will deliver lectures
+through  National Knowledge Network (NKN) and participants registered at any of the above  stated institutes will interactively learn from these lectures. In addition,  local course coordinators at respective institutes will take care of practical  and practice sessions. Each E&ICT Academy is given with jurisdiction  states/UTs in India.
+About the  Faculty Development Programme (FDP) on Digital VLSI Circuit Design:
+The aim of this course is to give a firm  foundation in design of custom integrated circuits and standard cells.  Transistor sizing and layout are critical to circuit design, which would be  taught in this course. Circuit topologies and their timing & power related  aspects would also be taught. Impact of layout and transistor sizing on power  consumption would be discussed. Rich experience of the speakers at premier  institutes will make the participants feel the difference. Exposure and  hands-on training with VLSI Design tools will be part of the course.
+Participants  are encouraged to list their expectations in their e-mail to the Global  Coordinator. Course Outcomes:
+To understand the functioning, timing  and power models of basic CMOS building blocks
+To understand various circuit topologies  for implementing combinational, sequential logic and memories
+To understand transistor sizing and layout  of different circuit topologies
+Learning EDA tools for schematic entry,  layout, extraction and SPICE simulations
+Increase potential of candidates to find  job and research opportunities in areas of VLSI, EDA design
+Who can apply:
+The programme is open to  faculty of engineering colleges, technical institutions. Limited number of
+seats may be offered to research scholars  depending on availability at E&ICT academies.
+Registration Fee  Particulars:
+Faculty members (General/ OBC)
+Rs. 3,000/- (Three Thousand rupees only)
+Faculty members (SC/ST)
+Rs. 750/- (Seven Hundred Fifty rupees  only)
+Persons from Industry
+Rs. 9,000/- (Nine Thousand rupees only)
+Boarding and Lodging will be provided as a part of  registration fees by the Academy. No Travel Allowance will be paid to the  participants.
+Global Coordinators:
+Dr. Sanjeev Manhas,
+Electronics &  Communication Engineering Department
+E&ICT Academy
+IIT Roorkee
+Email:
+eictiitr@gmail.com,
+samanfec@iitr.ac.in
+Tel: 91-1332-28 6457 (O)
+Mode of Payment: Candidate can register either online or offline.  For registration, please visit respective E&ICT acdemy website, provided  below.
+Note:  Participants belonging to states not mentioned below can apply to any of the  nearest academies as per their choice.
+Selection:
+Fifty  (50) seats are available at each academy. Participants will be selected based  on first-cum-first-serve
+basis by  each academy. Ten (10) more seats are also available for participants from  industry. Selected participants will be communicated through e-mail / notified  in E&ICT Academy websites.
+Important  dates:
+Last date for submission of  application:   May 20, 2017
+Selection-list  intimation/display before:   May 27, 2017
+Copyright © ict.iiitdmj.ac.in

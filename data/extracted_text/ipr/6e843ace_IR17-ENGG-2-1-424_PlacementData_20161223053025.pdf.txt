@@ -1,0 +1,156 @@
+Title: IR17-ENGG-2-1-424 PlacementData 20161223053025
+URL: http://nirf.iiitdmj.ac.in/downloads/format/IR17-ENGG-2-1-424_PlacementData_20161223053025.pdf
+Source Page: http://nirf.iiitdmj.ac.in/downloads.html
+Pages: 4
+Category: ipr/intellectual-property
+Status: historical
+
+India Rankings 2017 ID
+Parameter
+3A.GPHE S.No. Academic Year Name of the Company No of students 
+recruited Minimum salary OfferedMaximum salary 
+offered
+Average salary 
+offered
+Median salary 
+offered
+Oracle-OFSS 12
+Trident 4
+Infosys 58
+Wisecells Learning Solution 2
+Capillary 1
+Vassar Labs 7
+IBM-GBS 45
+Wipro 29
+Inkriti Solutions 6
+TCS 4
+Mu-Sigma 2
+Tata Technologies 5
+NUNC Solutions 5
+Works Application Japan 1
+S&P Capital IQ 2
+Persistent Systems Ltd 1
+Yodlee 2
+Brahmos Aerospace 2
+Lava International 7
+Overcart 2
+MHFC INDIA 2
+Canon India 2
+Cubical Laboratories 1
+Health Enabler 1
+Mobisir Technologies 1
+ORACLE RGBU 2
+Alfa TKG Intigrated Solutions 2
+Arnium Technologies 1
+Truebill 1
+Honda Siel Power Products Ind. Ltd. 1
+ORACLE 7
+MU-SIGMA 5
+INFOSYS 65
+6
+Institute Name
+IR17-ENGG-2-1-424
+Discipline ENGINEERING
+Placement
+1 2015-16 3.25 36.6 7.81
+Pandit Dwarka Prasad Mishra Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Jabalpur 
+2 2014-15 3.25 34.6 8.03 5.5
+
+--- PAGE BREAK ---
+
+WORKS APPLICATION JAPAN 2
+GEOMETRIC Ltd. 2
+MYDEALS247 2
+HELLA INDIA AUTOMOTIVE 2
+BRAHMOS AEROSPACE 3
+PERSISTENT 2
+YODLEE 4
+SUTRA ANALYTICS 3
+WIPRO 14
+SNAP DEAL 3
+S&P CAPITAL IQ 3
+VASSAR LABS 3
+People Tech Group Bangalore 1
+Mindstix 1
+Coupon Dunia 1
+TCS 9
+Teach for India 1
+AMDOCS 2
+COGNITREE 1
+ARNIUM TECHNOLOGIES 1
+Kubota India 1
+BPCL 1
+Anglo Eastern Group 3
+Cummins 0
+MHI - IPT 2
+Innovaccer Management P.Ltd. 1
+INFOSYS 55
+S&P (CIQ) 2
+ORACLE 9
+PERSISTENT 4
+IBM-ISL 3
+WISECELL 1
+IBM-GBS 15
+OLACABS 1
+SUTRA ANALYTICS 3
+YODLEE (BOMBAY) 1
+YODLEE (INDORE) 1
+KUBOTA INDIA 2
+Hitachi 1
+Tech Mahindra 5
+CSC (Noida) 0
+4.1
+2 2014-15 3.25 34.6 8.03 5.5
+3 2013-14 3.25 9 4.90
+
+--- PAGE BREAK ---
+
+TCS 3
+MHI 1
+AMDOCS 8
+Bharat Petroleum 1
+ARRIS (Motorala) 0
+4.13 2013-14 3.25 9 4.90
+
+--- PAGE BREAK ---
+
+India Rankings 2017 ID
+Parameter
+3A.GPHE S.No. Academic Year Name of the 
+Company
+No of students 
+recruited Minimum salary OfferedMaximum salary 
+offered
+Average salary 
+offered
+Median salary 
+offered
+ORACLE-OFSS 1
+INFOSYS 5
+IBM-GBS 5
+LAVA International 1
+SMARTIVITY LABS 2
+NEWGEN SOFTWARE 2
+IBM-ISL 2
+CO CUBES 1
+Infosys 1
+Geometric 3
+IBM-ISL 3
+INFOSYS 1
+IBM-ISL 1
+IBM-GBS 1
+ Sprinklr 1
+ARRIS (Motorola) 1
+3.76
+53 2013-14
+3.5
+3.5 12 5.92
+2 2014-15 4.40
+Institute Name
+Discipline
+Placement
+1 2015-16 3.5 15 7.89
+IR17-ENGG-2-1-424
+7.6
+ENGINEERING
+Pandit Dwarka Prasad Mishra Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Jabalpur 

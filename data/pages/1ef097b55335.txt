@@ -1,0 +1,20 @@
+Title: deLogic Lab
+URL: http://delogic.iiitdmj.ac.in/resources.html
+Category: other/general
+Status: current
+
+deLogic Lab
+STRATASYS Rapid Prototyping Machine
+MS Kinect V2
+OMAX Waterjet Machine
+Muffle Furnace
+Electric Discharge Machine
+3D Scanner
+Thermal Imager
+ISF Machine
+ISF Machine
+Screw-Based 3D Printer
+Ender 3D Printer
+Previous
+Next
+© 2023 deLOGIC Lab. All Rights Reserved.

@@ -1,0 +1,102 @@
+Title: Electronics and ICT Academy - IIITDM Jabalpur
+URL: http://ict.iiitdmj.ac.in/vlsi.html
+Category: calendars/academic-calendar
+Status: historical
+
+Electronics and ICT Academy - IIITDM Jabalpur
+Home
+Governance
+Programmes
+People
+States
+Contact Us
+Quick Links
+About Us
+About the Academy
+About IIITDM Jabalpur
+About Jabalpur
+Apply Online
+Important Information for all courses
+Job Openings
+Our Partners
+IIITM Gwalior
+IIT Indore
+MANIT Bhopal
+Accommodation
+All the selected participants will be provided boarding & lodging in the institute premise on nominal charges (as mentioned in the table). No Travelling allowance will be paid by the Academy.
+VLSI Chip Design Hands on using open source EDA
+Prospective Experts:
+Dr. Imon Mondal, IITK
+Prof. Sachin Patkar, IITB
+Dr. Anand Bulusu, IITR
+Dr. H. S.
+Jatana, SCL
+Dr. Subhakumar Reddy A., VEDA-IIT
+Industry support- VLSI System Design Corp
+8
+th – 12th July 2019
+Download Brochure
+Program Schedule
+Apply Online
+Local Coordinator:
+Prof. P.N. Kondekar
+Email:pnkondekar@iiitdmj.ac.in
+Phone: 9425805445
+0761-2794461
+Course contents:
+VLSI design, SoC Design :
+Generic digital design flow, hierarchical design representation,
+Platform based SoC design
+Floorplanning & timing analysis:
+Floorplanning and pre layout timing analysis [OpenSTA]
+Placement, Clock tree synthesis:
+Partitioning, iterative placement, analytical placement, Wire-length
+estimation; Clock tree synthesis [MAGIC tool]
+Global routing, Detailed routing:
+Maze routing, line probe algorithms; Left edge, dog-leg, algorithms;
+Signal integrity, DRC, LVS, ECO; post layout STA
+[Orouter, MAGIC tool]
+Analog and Mixed Signal Circuit
+Specifications to Design:
+Important aspects, particular to Analog IC design Flow; Introduction
+and distinctions between discrete time and continuous time designs;
+Example design with basics of sampling, effect of noise in sample
+and hold circuits; Brief introduction and design of OPAMP, and multistage OPAMPs
+Analog and Mixed Signal
+Circuits Layout to GDS:
+Dealing with frequency compensations, noise and non-linearity in a
+multi-stage OPAMP; OPAMP offset cancellation techniques;
+Switched capacitor Circuits Specification to Design
+Registration Fee and Accommodation:
+Faculty and  Research Scholars (PhD)
+: Nil and free accommodation on sharing basis.
+Others:
+Rs 3000 and extra nominal charges for accommodation and food.
+Core Team Members, E&ICT Academy:
+Prof Aparajita Ojha
+Email:
+aojha@iiitdmj.ac.in
+Prof. Vijay Kumar Gupta
+Email:
+vkgupta@iiitdmj.ac.in
+Prof. P.N. Kondekar
+Email:
+pnkondekar@iiitdmj.ac.in
+Dr. Atul Gupta
+Email:
+atul@iiitdmj.ac.in
+Dr. Prashant Kumar Jain
+Email:
+pkjain@iiitdmj.ac.in
+Website: ict.iiitdmj.ac.in
+Contact us :
+Prof. P.N. Kondekar : +9425805445, 0761-2794461
+Electronics and ICT Academy
+PDPM Indian Institute of Information Technology,
+Design and Manufacturing, Jabalpur,
+Dumna Airport Road, Jabalpur 482005
+Email:
+pnkondekar@iiitdmj.ac.in
+Website:
+ict.iiitdmj.ac.in
+Copyright © ict.iiitdmj.ac.in

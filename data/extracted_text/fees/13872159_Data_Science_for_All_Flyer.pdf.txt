@@ -1,0 +1,59 @@
+Title: PostponedData Science for All
+URL: http://ict.iiitdmj.ac.in/Winter FDP_2025/Data Science for All_Flyer.pdf
+Source Page: http://ict.iiitdmj.ac.in/WinterFDP_2025.html
+Pages: 1
+Category: fees/fee-structure
+Status: current
+
+Jointly Organized by
+Registration link– Please fill in the  registration form 
+using the following link:
+https://forms.gle/Z9wrobVLmg9W2n4VA
+Registration fee: INR 500/-
+Last Date for Registration: January 18, 2025
+January 20 - 31, 2025 : Online live streaming
+Schedule and Course Contents  
+[January 20 - 31, 2025, 12-2 PM, 6-8 PM] 
+▪ Mathematical Foundations of Data Sciences: Matrices, Vectors, Vector Spaces, Matrix Decomposition, Singular
+Value Decomposition, Statistical Measures, Probability basics, density function, variance, conditional
+probability, Markov Chains
+▪ Data Processing: Dimensionality Reduction, Principal Component Analysis.
+▪ Machine Learning basics: Regression, Classification – Decision Trees, Naïve Bayesian Classifier, Clustering,
+Handling Large Datasets: MapReduce
+▪ R for Data Science: Data Wrangling, Data Visualization, Programming
+▪ Python for Data Science: Normal Python, NumPy, Pandas, Matplotlib
+▪ Deep Learning
+▪ Scikit, Keras and TensorFlow: Practice on ML topics
+Dr. Shivansh Mishra, 
+Joint- Principal Coordinator, IIITDM Jabalpur
+Email: shivansh@iiitdmj.ac.in, 
+Mobile: 91-8447809643
+Prof Subramanyam RBV, 
+Principal Coordinator, NIT Warangal 
+Email: rbvs66@gmail.com
+Online payment details:
+• Internet banking
+Beneficiary Name: PDPM IIITDM Jabalpur
+Bank Name: INDIAN BANK
+A/C  No. : 50018692852
+IFSC Code: IDIB000M694
+• UPI ID: iiitdmj@indianbk
+• Prof. DVLN Somayajulu (NIT Warangal)
+• Prof. RBV Subramanyam (NIT Warangal)
+• Prof. P Radhakrishna (NIT Warangal)
+• Prof. T Ramakrishnudu (NIT Warangal)
+• Prof. Anand Kumar (NITK Surathkal)
+• Prof. V Raveendranath (JNTU Kakinada)
+Coordinators 
+ RESOURCE PERSONS
+Registration Details
+Contact Details
+• Email: academy@iiitdmj.ac.in, eict@iiitdmj.ac.in
+• Mr. Durgesh Kushwaha (+91 7898670354)
+Online Winter Faculty Development Programme
+Data Science for All 
+IIITDM Jabalpur
+ MNIT Jaipur
+NIT Patna
+IIT Roorkee
+NIT Warangal

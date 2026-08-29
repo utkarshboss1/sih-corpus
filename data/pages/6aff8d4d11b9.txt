@@ -1,0 +1,110 @@
+Title: Electronics and ICT Academy - IIITDM Jabalpur
+URL: http://ict.iiitdmj.ac.in/SCA-I.html
+Category: forms/institutional-forms
+Status: historical
+
+Electronics and ICT Academy - IIITDM Jabalpur
+Home
+Governance
+Programmes
+People
+States
+Contact Us
+Quick Links
+About Us
+About the Academy
+About IIITDM Jabalpur
+About Jabalpur
+Apply Online
+Important Information for all courses
+Job Openings
+Our Partners
+IIITM Gwalior
+IIT Indore
+MANIT Bhopal
+Accommodation
+All the selected participants will be provided boarding & lodging in the institute premise on nominal charges (as mentioned in the table). No Travelling allowance will be paid by the Academy.
+Soft Computing Approaches and Implementation
+17-21 December 2018
+Download Brochure
+Apply Online
+ABOUT THE PROGRAMME:
+Soft computing is the use of inexact solutions to computationally hard tasks such as the solution of NP-complete problems, for which there is no known algorithm that can compute an exact solution in polynomial time. The principal constituents of Soft Computing (SC) are Fuzzy Logic (FL), Evolutionary  Computation (EC),  Machine Learning (ML) and Probabilistic Reasoning (PR).
+Course objectives:
+To provide platform to curriculum developers, research scholars and faculties to gain hands on emerging multidisciplinary techniques using Open Source Software (OSS) and interact with experts to solve optimization problems and increase technological social awareness.
+The course outcome is envisioned as enhancement of knowledge-base on optimization techniques and confidence-building among faculty members in using soft computing approaches for optimization problems in different application domains. After successfully completing the course, the participants will be able to apply these techniques and suitably train the algorithms for optimized performance.
+COURSE CONTENTS:
+The  course aims to provide comprehensive exposure to Soft Computing Techniques in  Optimization. The topics include:
+Fundamentals  of Neural Network
+Fuzzy  Logic and Application
+Advance  in Deep Learning and applications
+Evolutionary  Algorithm and their Application
+Swarm  Intelligent System and Application
+Case  Studies and Emerging Optimization Techniques
+Programming  for different applications in Python
+RESOURCE PERSON:
+Dr. Nikita Gandhi, MIR Labs,  USA
+Prof. Aparajita Ojha
+, IIITDM, Jabalpur
+Dr. Ashok Deshpande, COEP,Pune
+Dr. R.V.Pujeri, MITWPU, Pune
+Dr. A.A.Chandavale, MITCOE,Pune
+Dr. Sanjiv Tambe, NCL Pune
+WHO CAN ATTEND:
+Programme  is open to faculty from all colleges and universities all over India. Industry  personnel working in the concerned/allied discipline may also apply. Limited  seats are available for research scholars.
+How to apply:
+Online:  The participants may log on to  the website  and fill up the application form. Send scanned  copy of your completed application form to
+mitcoesoftcomp@gmail.com
+.  Application format may be downloaded from the website (Also given in this brochure). Print out  of the filled in application form duly endorsed by the forwarding authority and  a demand draft of applicable amount (as given below) in favor of 'MIT College  of Engineering payable at Pune' should reach to the address given below. No TA/DA  will be paid by the organizers.
+Registration Fees:
+Rs. 1250/-  for Research Scholars & Academicians
+Rs.  4000/- for Industry Professionals
+Chief Patrons:
+Prof. Dr. Vishwanath D. Karad
+Founder, Executive President & Managing Trustee,
+MAEER’s MIT, Pune, India
+Prof. Mangesh T. Karad
+, 
+Executive President, MIT-ADT University, Pune, India
+Prof. Rahul V. Karad
+Executive President, MIT- World Peace University,  
+Pune(MIT-WPU), India
+Prof. S.G.Deshmukh
+, Officiating Director, IIITDM Jabalpur and Director, ABV-IIITM, Gwalior
+Patrons:
+Dr. Inder K. Bhat,
+Vice-Chancellor, MIT-World Peace University, Pune,    
+         India
+Dr. Shrihari Honwad,
+Provost, MIT-World Peace University, Pune, India
+Advisory  Board:
+(Gp Capt)Dr.  D. P. Apte
+Registrar, MIT-WPU, Pune, India
+Dr. L. K. Kshirsagar
+Dean (Engineering), MIT-WPU, Pune, India
+Dr. Ramachandra V. Pujeri
+Dean Student  Affairs, MIT-WPU, Pune, India
+Dr. Prasad D Khandekar
+Dean, Faculty Affairs, MIT-WPU, Pune, India
+Dr. Anil S. Hiwale
+Principal, MIT College of Engineering, Pune, India
+Course Coordinator:
+Prof. Aparajita Ojha
+, IIITDM, Jabalpur
+Email : aojha@iiitdmj.ac.in
+Dr. Anjali A Chandavale
+, MITCOE, Pune
+Email: anjali.chandvale@mitcoe.edu .in
+CONTACT US:
+Department of  Information Technology, MIT College Of Engineering, Survey No. 124, MIT College  Campus, Paud Road, Rambaug  Colony,  Kothrud, Pune,  Maharashtra 411038.
+Phone: 020 3027 3400 Ext: 3795 / 3796
+Email:
+mitcoesoftcomp@gmail.com
+.
+About Maharashtra Academy of Engineering & Educational Research (MAEER’s):
+MAEER’s Maharashtra Institute of Technology (MIT), established in 1983, is today amongst the top education institutes in India. The strong ethical foundation upon which MIT Group has embarked, makes it special. Since inception, MIT Group has grown leaps and bounds and has made a strong impact in the realm of education throughout the country.  MIT Group provides Education in the fields of Engineering, Medicine, Pharmacy, Marine Engineering, Insurance, Telecom Management, Lighting, Design, Food & Technology, Business Administration, School of Government, Distance Education and School Education.
+MIT World Peace University (MIT-WPU:
+The focus of MIT World Peace University is to be the change that is needed in the world today by sensitizing and understanding the human dimensions of conflict and developing a toolbox of transferable skills such as negotiations, peace building, technology and management. These skills will enable graduates to succeed in peace building. This university is an aspirational university for students searching for a world class education.
+MIT College of Engineering (MITCOE):
+MITCOE has come to be known as the destination of choice for most aspiring engineers, not only from Maharashtra, but also from the rest of India. MITCOE has evolved into a technology savvy mentor of engineers.  We encourage students to be team players, rather than mute receivers in the knowledge building process.
+Copyright © ict.iiitdmj.ac.in

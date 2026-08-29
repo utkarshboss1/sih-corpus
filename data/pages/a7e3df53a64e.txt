@@ -1,0 +1,116 @@
+Title: Electronics and ICT Academy - IIITDM Jabalpur
+URL: http://ict.iiitdmj.ac.in/sci-comp-python.html
+Category: calendars/academic-calendar
+Status: historical
+
+Electronics and ICT Academy - IIITDM Jabalpur
+Home
+Governance
+Programmes
+People
+States
+Contact Us
+Quick Links
+About Us
+About the Academy
+About IIITDM Jabalpur
+About Jabalpur
+Apply Online
+Important Information for all courses
+Job Openings
+Our Partners
+IIITM Gwalior
+IIT Indore
+MANIT Bhopal
+Accommodation
+All the selected participants will be provided boarding & lodging in the institute premise on nominal charges (as mentioned in the table). No Travelling allowance will be paid by the Academy.
+SCIENTIFIC COMPUTATION WITH 
+PYTHON
+11th March – 15th March 2019
+Download Brochure
+Program Schedule
+Apply Online
+About the Faculty Development Program:
+Exploring various aspects of Scientific Computation using Python in today's society, scholars of computer science and information technology specializing in computer security provide insights into the negative uses of technology and review associated vulnerabilities and mitigation. Among their topics is The SciPy ecosystem, a collection of open source software for scientific computing in Python.
+The main aims of this FDP is to enhance the Knowledge according to Company Perspective, In the institutions by providing the opportunities for faculties of various engineering institute for upgrading their knowledge in the area of Scientific Computation with Python. Faculty development program me (FDP) demonstrates
+Python in tight connection with mathematical applications.  Further, this FDP is devoted to explain the use various  concepts in Python for computing purposes like linear  algebra, arrays, plotting, iterating, functions, polynomials,  and much more.
+Major Course Contents:
+Introduction to Python, Jupyter Notebook, Types &   Variables, Control Flow, String.
+Indepth Detail of Numpy and Pandas, File Handling.
+Ploting with Python, Line Plot, Bar Plot, Scatter Plot, Pie Chart, Data Visualization
+Scipy, Linear Algebra,
+Numerical Data Analysis.
+Resource Persons:
+DR. ATUL GUPTA, IIITDM JABALPUR
+MR. MR.RAJESH RAI, DIRECTOR(Kalchuri Software Sol.)
+MR. ABHISHEK GOUR(Bean Gate It Solution Pvt Ltd)
+Important Dates
+Last date of receipt of application:
+08.03.2019
+Notification of selection on or before (by  Email): on or before:
+09.03.2019
+Registration Details (in  INR):
+Registration  is as under:
+Rs.1000/-
+for all people from Academics.
+Rs.500/- for SC/ST  candidates.
+Rs.3000/-
+for persons from Industry.
+.
+Scanned or Hard copy of  Application form in the prescribed format must reach the Coordinator (
+Prof. Ratnesh Dubey
+) on or before
+08th March, 2019
+. Registration includes registration kit,
+course  material, lunch and tea & snacks.
+Chief Patron
+:
+Prof. S.G. Deshmukh
+Officiating  Director PDPM IIITDM Jabalpur, and
+Director,  ABV-IIITM, Gwalior
+Shri J.N Chouksey
+Chairman,  LNCT Group
+Patron(s)
+:
+Mrs. Poonam Chouksey, LNCT Group
+Dr. Anupam Chouksey, Secretary, LNCT Group
+Advisory
+Committee
+:
+Dr. Sanjeev Jain, SMVDU, Katra
+Dr. R.S Thakur, MANIT, Bhopal
+Dr. Piyush Shukla, RGPV, Bhopal
+Dr. Akhilesh Tiwari, MITS,Gwalior
+Dr. Uday Pratap Singh, SMVDU,Katra
+Convenor
+:
+Dr. Ashok Kumar Rai, LNCT, Bhopal
+Coordinator:
+Prof.  Ratnesh Kumar Dubey, LNCT,Bhopal
+Dr. Atul  Gupta, IIITDM, Jabalpur
+Dr.  Sadhna Mishra, LNCT, Bhopal
+Dr.  Rachana Dubey, LNCTE Bhopal
+Co-coordinator
+:
+Prof. Vikram Rajpoot, LNCT,Bhopal
+Prof. Hitesh Gupta, LNCT,Bhopal
+Prof. Vijay Trivedi, LNCT, Bhopal
+Organizing Committee
+:
+Dr. Vineet Richhariya, LNCT, Bhopal
+Dr. Megha Kamble, LNCT, Bhopal
+Dr. Sunil Phulre, LNCT,Bhopal
+Dr. Bhupesh Gour, LNCTS Bhopal
+Prof. Shubha Mishra, LNCT, Bhopal
+Prof. Nidhi Singh, LNCT, Bhopal
+Prof. Deepak Rathore, LNCT, Bhopal
+Prof. Aditya Patel, LNCT, Bhopal
+About the LNCT Bhopal:
+LNCT Group of Colleges is ones of the oldest and largest education group in central India. Founded in 1994 Lakshmi Narain College of Technology ,Bhopal has the privilege of being the First Private (self financed ) institute of M.P. , LNCT Group offers program from Diploma, Bachelor, Master's and Doctorate-level programs. With campuses in five locations in Madhya Pradesh & Chhattisgarh including the cities of Bhopal, Indore, Gwalior, Jabalpur and Bilaspur LNCT Group of College to meet the ever increasing demands for higher education in India, LNCT Group is one of the Group institutes of its size in the India to offer program in 5 varied field of study: Engineering, Management, Pharmacy, Medical, Homeopathy, Dental and recurring and professional studies, Education is not the only area we work in. We also take responsibility for the improvement of community around us. This instills in the students a feeling of responsibility and concern and makes them comprehend the world a bit better. Each one is better endowed to face the world and the satisfaction of having fulfilled their social responsibility is an added bonus. LNCT Bhopal campus is the historic campus in Bhopal, which dates from 1994. The L.N Medical College & Research Centre located at Bhopal, MP. It is a part of LNCT Group of College, which are runs a hospital with 750 Beds and Medical courses affiliated with Barkatullah University, All group institutions have the finest relations among the industry and academics. Today, prospective students will find 58 undergraduate, graduate as well as post graduate programs. 
+People who wish to pursue a career in Engineering, Management, Pharmacy, Medicine, Dentistry and Nursing.
+Venue:
+Department  of Computer Science & Engineering,
+Lakshmi Narain College of  Technology (LNCT), Bhopal
+Kalchuri Nagar, Raisen Road, Bhopal  462 021, (MP)
+Mobile no. 9826948116, 8871519258  Phone: +91-755-3985312
+Copyright © ict.iiitdmj.ac.in

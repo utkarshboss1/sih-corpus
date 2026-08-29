@@ -1,0 +1,77 @@
+Title: Electronics and ICT Academy Phase-II- IIITDM Jabalpur
+URL: http://ict.iiitdmj.ac.in/WinterFDP_2025.html
+Category: calendars/academic-calendar
+Status: current
+
+Electronics and ICT Academy Phase-II- IIITDM Jabalpur
+Home
+Upcoming Courses
+Conducted Courses
+People
+Contact
+Online Winter Faculty Development Programme 2025
+S.No
+FDP Name
+Date
+Jointly Organized By
+1
+Ongoing
+Generative AI and Use Cases
+11 Jan- 2 Feb, 2025
+MNIT Jaipur, IIITDM  Jabalpur, IIT Roorkee, NIT Patna, IIT Guwahati
+2
+Postponed
+Data Science for All
+January 20 - 31, 2025
+Rescheduled from 24th February, 2025 for two weeks
+NIT Warangal, IIT Roorkee, IIITDM Jabalpur, MNIT Jaipur, NIT Patna
+3
+Ongoing
+Semiconductor Fabrication & Packaging Technology
+January 20 - 31, 2025
+IIT Roorkee, IIITDM Jabalpur, MNIT Jaipur, NIT Patna, IIT Guwahati
+4
+Ongoing
+Cyber security (Dark Web)
+January 20 - 31, 2025
+NIT Patna, IIITDM Jabalpur, IIT Roorkee, MNIT Jaipur, IIT Guwahati
+5
+New
+AI and Deep Learning
+February 01 - 23, 2025
+IIITDM Jabalpur, MNIT Jaipur, IIT Roorkee, NIT Patna, IIT Guwahati, NIT Warangal
+6
+New
+Technology-enabled Teaching, Learning & process for Institutes
+February 03 - 14, 2025
+IIT Guwahati, IIITDM Jabalpur, IIT Roorkee, NIT Patna, MNIT Jaipur
+7
+New
+VLSI Design using Open source tools
+February 10 - 21, 2025
+IIT Guwahati, IIITDM Jabalpur, IIT Roorkee, NIT Patna, MNIT Jaipur
+8
+New
+IoT Applications with Sensors, Embedded Systems, and Data Analytics
+February 17 - 28, 2025
+IIT Roorkee, NIT Patna, IIITDM Jabalpur, MNIT Jabalpur, IIT Guwahati
+9
+New
+Advanced Optimization Techniques using MATLAB
+February 17 - 28, 2025
+MNIT Jaipur, IIITDM Jabalpur, IIT Roorkee, IIT Guwahati, NIT Patna
+10
+New
+Intricacies of Analog & Mixed Signal design
+February 17 - 28, 2025
+NIT Warangal, IIT Roorkee, IIITDM Jabalpur, MNIT Jaipur, NIT Patna, IIT Guwahati
+11
+New
+Quantum Computing
+February 17 - 28, 2025
+MNIT Jaipur, NIT Patna, IIT Roorkee, IIITDM Jabalpur, IIT Guwahati
+12
+Upcoming
+Biometrics Security in the Generative AI Era
+March 01-12, 2025
+IIITDM Jabalpur, MNIT Jaipur, IIT Roorkee, NIT Patna, IIT Guwahati

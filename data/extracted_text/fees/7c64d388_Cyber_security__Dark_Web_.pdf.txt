@@ -1,0 +1,64 @@
+Title: OngoingCyber security (Dark Web)
+URL: http://ict.iiitdmj.ac.in/Winter FDP_2025/Cyber security (Dark Web).pdf
+Source Page: http://ict.iiitdmj.ac.in/WinterFDP_2025.html
+Pages: 1
+Category: fees/fee-structure
+Status: current
+
+Jointly Organized by
+Registration link– Please fill in the  registration form 
+using the following link:
+https://forms.gle/HNP4gkiBxVJbo9Ew9
+Registration fee: INR 500/-
+Last Date for Registration: January 18, 2025
+January 20 - 31, 2025 : Online live streaming
+Schedule and Course Contents  
+[January 20 - 31, 2025, 9-11, 16 to 18 hours ] 
+▪ Overview of Cyber Security and Security Fundamentals - Basic Cryptography and its importance in Cyber security, Cryptography Hash functions
+▪ Analysis of different attacks with hands-on DNS Scanning, Port Scanning, Phishing, Command Injection, SQL Injection, XSS
+▪ AI and ML for Cyber Security
+▪ Web Security - SQL injection, XSS, CSRF, etc. Web App Penetration Testing, Cloud Security and Forensics - Data security in cloud, Big data and cyber security
+▪ Network Security - DNS, ICMP, ARP attacks, IP Sec, BGP Sec, etc., Browser based attacks
+▪ Software Security - Buffer overflow, Integer overflow, Format string vulnerabilities
+▪ Applications of Cyber Security Mechanisms, Cyber Security Assurance and Law, Cyber Forensics
+▪ System Hacking, Enumeration and vulnerability Scanning
+▪ Multimedia Forensics
+▪ Security over IoT, Blockchain based IOT Security
+▪ Some optional topics-
+▪ IDS- Intrusion Detection System
+▪ Wireless Vulnerabilities - 802.11 Wireless Vulnerabilities, Hacking Wi-Fi networks By Passing Windows logon system
+▪ Security Tools - DVWA, Snort, Metasploit, Wireshark, NMAP, Nessus, Openssl, etc.
+Dr Neelam Dayal, 
+Joint- Principal Coordinator, IIITDM Jabalpur
+Email: neelam.dayal@iiitdmj.ac.in, 
+Mobile: 91-9473619501
+Prof. M P Singh and Dr. Shyam Singh Rajput, 
+Principal Coordinator, NIT Patna 
+Email: mps@nitp.ac.in, shyam.rajput.cs@nitp.ac.in
+Online payment details:
+• Internet banking
+Beneficiary Name: PDPM IIITDM Jabalpur
+Bank Name: INDIAN BANK
+A/C  No. : 50018692852
+IFSC Code: IDIB000M694
+• UPI ID: iiitdmj@indianbk
+• Dr. Mayank Swarnkar (IIT BHU),
+• Dr. Mayank Agrawal (IIT Patna)
+• Prof. K. V. Arya (ABV-IIITM Gwalior),
+• Dr. Neelam Dayal (IIITDM Jabalpur),
+• Prof. Somnath Tripathi (IIT Patna),
+• Dr. Ramesh B. Battula (MNIT Jaipur),
+• Dr. Emmanuel S. Pilli (MNIT Jaipur)
+Coordinators 
+ RESOURCE PERSONS
+Registration Details
+Contact Details
+• Email: academy@iiitdmj.ac.in, eict@iiitdmj.ac.in
+• Mr. Durgesh Kushwaha (+91 7898670354)
+Online Winter Faculty Development Programme
+Cyber security (Dark Web) 
+IIITDM Jabalpur
+ IIT Guwahati
+MNIT Jaipur
+NIT Patna
+ IIT Roorkee

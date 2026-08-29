@@ -1,0 +1,213 @@
+Title: FDP-Data Science, 5th Feb.2018-9th Feb. 2018
+URL: http://ict.iiitdmj.ac.in/course/Data_Science_Brochure.pdf
+Source Page: http://ict.iiitdmj.ac.in/Programmes.html
+Pages: 6
+Category: forms/institutional-forms
+Status: historical
+
+DATA SCIENCE
+(UNFOLD THE LAYERS OF KNOWLEDGE)
+Acropolis Institute of Technology & Research
+Faculty Development Program on
+5th - 9th Feb 2018
+Organized By:
+Department of Computer Science & Engineering
+Under the Aegis of 
+E & ICT Academy, IIITDM, Jabalpur
+An initiative of Ministry of Electronics
+& Information Technology Government of India
+
+--- PAGE BREAK ---
+
+Department of Computer Science
+Acropolis Institute of Technology & Research
+Dr. Abhay Kothari  |  Dr. Amit Khare  |  Prof. Preeti Jain
+ORGANIZING COMMITTEE
+PATRONS
+Mr. Ashish Sojatia
+Group Chairman, Acropolis Group
+of Institutions, Indore
+Mr. Gaurav Sojatia
+Chairman, Acropolis Institute
+of Technology & Research, Indore
+Mr. Anand Sojatia
+Secretary, Acropolis Group of Institutions, Indore
+ADVISORY COMMITTEE
+Prof. M.K. Dube
+Vice Chairman, Acropolis Group
+of Institutions, Indore
+Dr. Shamsher Singh
+Vice Chairman, Academics,
+Acropolis Group of Institutions, Indore
+Dr. S.C. Sharma
+Director,  Acropolis Institute
+of Technology & Research, Indore
+CONTACT US:
+Prof. Deepak Agrawal
+deepakagrawal@acropolis.in
+Mob.: +91 8602791971
+Prof. Rahul Moriwal
+rahulmoriwal@acropolis.in
+Mob.: +91 9893788513
+CO-ORDINATORS
+Prof. Aparajita Ojha
+Professor CSE & Chief Coordinator,
+E&ICT Academy, IIITDM, Jabalpur
+Dr. Shilpa Bhalerao
+Professor, CSE Department,
+Acropolis Institute of Technology
+& Research, Indore
+Dr. Sanjay Bansal
+Professor & Head, CSE Department,
+Acropolis Institute of Technology
+& Research, Indore
+Mr. Ashok Sojatia
+Chairman BOG, Acropolis Group
+of Institutions, Indore
+CHIEF PATRONS
+Prof. S.G. Deshmukh
+Oﬀiciating Director, PDPM IIITDM, Jabalpur
+and Director, ABV IIITM, Gwalior
+
+--- PAGE BREAK ---
+
+Registration Form
+Name : 
+Designation : 
+Category : 
+Quali/f_ication : 
+Department : 
+Organization : 
+Mobile : 
+E-mail : 
+Experience :
+(Teaching/ Industry)
+Amount :  (Online/DD)
+Date : 
+DD/ Transaction No :  
+Bank Name & Branch : 
+Objective of Attending :
+the Workshop
+Mr./Ms. Designation
+has been permitted to attend all session of the FDP during the period from 5th 
+February 2018 to 9th February 2018 at AITR, Indore.
+Sponsorship Certificate
+Signature of the Candidate
+Submit Scanned copy of DD/Bank Trans. Along with this /f_illed-up form
+to ensure your participation
+Oﬃcialseal Signature
+(Head of Institution)
+
+--- PAGE BREAK ---
+
+Acropolis Group is pioneer in Education sector of Indore. It has been established 
+in 2005.  Acropolis Group of Institutions consists of following institutes:
+§ Acropolis Institute of Technology & Research
+§ Acropolis Faculty of Management & Research
+§ Acropolis Technical Campus
+§ Acropolis Institute of Management Studies & Research
+§ Acropolis Institute of Pharmaceutical Education & Research
+About Acropolis Group of Institutions
+Acropolis Institute of Technology and Research is started with vision to be an 
+academic  leader for the development of human potential so as to meet the global  
+challenges. We, the each institute, community members from teachers and 
+researchers to other staﬀ members and students at Acropolis, aspire to establish a 
+system of quality assurance, which would on a continuous basis evaluate and 
+monitor the quality of education and training imparted at the institute, improve 
+the teaching and learning process and ultimately develop the institute as a center 
+of excellence. We will, thus, be contributing to the growth of quality technical 
+education.
+About Acropolis Institute of Technology & Research
+About Department of Computer Science & Engineering
+The department strives to produce competent and quali/f_ied computer 
+professionals and researchers to serve the community and profession with moral 
+values and ethics. Department is running undergraduate course BE and Master 
+course M.Tech.  Curriculum of courses is same as given by RGTU Bhopal. Apart 
+from this curriculum department provides facility to update student’s skills & 
+knowledge as per the requirement of industries in the form of certi/f_ication 
+courses like Oracle, Microsoft, EMC2 etc.
+Department has organised many workshops on latest and cutting edge 
+technologies like Big Data, Hadoop, IOS, Andriod, Ruby on Rails. Department has 
+many tie-ups with the industry to help students get Industrial trainings as a part 
+of their curriculum and also helps them getting placements.
+About Elctronics & ICT Academy, IIITDMJ
+Ministry of Electronics & Information Technology, Government of India has 
+instituted seven Electronics & ICT Academy with one Academy at PDPM IIITDM 
+Jabalpur with the primary objective preparing manpower for two important 
+mission- ‘Digital India’ and ‘Make in India’ . The Academy aims at the design and 
+implementation of scalable training program in niche area of Electronics & ICT 
+for the development of required knowledge base, skills and tools to unleash the 
+talent of Indian population. The Academy at PDPM IIITDMJ runs high quality 
+specialized courses for faculty, students and unemployed graduates. In addition, 
+the Academy conducts customized training program and research promotion 
+workshops for corporate sector and educational institutions. The Academy is 
+envisioned to become a central hub of activities on training, consultancy work 
+and entrepreneurship programs
+
+--- PAGE BREAK ---
+
+In last few years, world has witnessed as explosion of quantity and wide variety 
+of data produced or as by product of digital services. The analysis of huge data is 
+highly important in /f_ield in government, marketing, medicine, /f_inance , business 
+and beyond. Therefore, course objectives are:
+§ Enlighten the concept of Data Science such as Machine Learning, Data   
+ Visualization, R Language etc. 
+§ To learn the fundamental of Data Science and generate the interest of
+ audience in research issues in data science.
+§ To command on theory and hands on practice on R language.
+Objectives
+Expected Outcomes
+Course Content
+Prerequisite
+Enhancement of Knowledge in Data Science, awareness of tools for 
+implementation in problem solving so as to address challenges in data science 
+and  provide research orientation in this /f_ield.
+Basic programming concept, Basic Mathematics and Statistics. 
+About Data Science, its requirements, state-of-art, perspectives, Big Data 
+Concept, component of Data Science, Populations and samples, Statistical 
+modeling, Linear Regression probability distributions, Fitting a model vectors, 
+Matrices, and all the operations Introduction to R . its Installation, purpose, 
+functions EDA, EDA tools its Philosophy, process of Data science with case study
+Regression, KNN and K-means Feature Generation (brainstorming, role of domain 
+expertise, and place for imagination) - Feature Selection algorithms – Filters; 
+Wrappers; Decision Trees; Random Forests Basic principles, ideas and tools for 
+data visualization,  Examples of inspiring (industry) projects - Exercise: create 
+your own visualization of a complex dataset
+
+
+--- PAGE BREAK ---
+
+Experts from Well-Known Premium Institutes:
+Dr. Madhukar Dayal, Associate Professor, Information Systems. IIM, Indore.
+Dr. Maya Ingle Professor, SCS & IT DAVV, Indore.
+Mr. Siddharth  S. Tungare, Data Scientist.
+Mr. Animesh Kumar, Cofounder, 47-Billion.
+Dr. Aradhana Goutam Associate Professor, IES Management College & Research 
+Center, Mumbai.
+Resource Persons
+Who Should Attend
+This program is open to faculty and research scholars from all the college and 
+universities. Industry personnel working in the concerned/ allied discipline may 
+also apply.
+Boarding and Lodging
+Facilities will be made available upon prior request with applicable charges. 
+Participants must inform for the same before 30th January 2017.
+Contact Person:
+Prof. Ritesh Khedekar
+riteshkhedekar@acropolis.in
+Mob.: +91-98266-40142
+How To Apply
+Interested candidates can /f_ill the online form available at www.aitr.ac.in or 
+download and send the complete application form along with the scanned copy 
+of the DD/ Online transaction detail as registration fee through mail on or before 
+30th January 2018.
+Online Payment Details
+Acropolis Institute of Technology and Research, Indore
+Account Number 1936005700000050
+INDORE, JAWAHAR MARG, INDDORE
+City: INDORE
+IFSC Code: PUNB0193600
+Registration Fees
+1. Faculty & Research scholar
+ Gen/OBC - Rs. 1000/-, SC/ST Rs. 500/-
+2. Industry Person: Rs. 5000/-

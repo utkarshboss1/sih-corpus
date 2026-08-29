@@ -1,0 +1,23 @@
+{
+  "id": "page-a7f48bd773cf",
+  "title": "Jagrati | Login",
+  "url": "https://jagrati.iiitdmj.ac.in/accounts/login/",
+  "source_page": "https://jagrati.iiitdmj.ac.in/",
+  "source_domain": "jagrati.iiitdmj.ac.in",
+  "source_type": "html",
+  "category": "cells",
+  "subcategory": "student-bodies",
+  "local_path": "data/pages/a7f48bd773cf.json",
+  "text_path": "data/pages/a7f48bd773cf.txt",
+  "html_path": "data/pages/a7f48bd773cf.html",
+  "content_type": "text/html",
+  "file_hash": "0cd30cee5b56ff8803f6a2fd2678e05f6a0cba25ce1bd779fec09b71d6bf2dec",
+  "character_count": 265,
+  "language": "en",
+  "published_date": null,
+  "effective_from": null,
+  "academic_year": null,
+  "version": null,
+  "status": "current",
+  "retrieved_at": "2026-08-29T13:05:42.641029+00:00"
+}

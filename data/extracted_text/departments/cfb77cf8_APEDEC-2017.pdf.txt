@@ -1,0 +1,213 @@
+Title: Advances in Power Electronics Devices, Converters and Digital Controllers-July 03-07, 2017
+URL: http://ict.iiitdmj.ac.in/course/APEDEC-2017.pdf
+Source Page: http://ict.iiitdmj.ac.in/Programmes.html
+Pages: 2
+Category: departments/department-profiles
+Status: historical
+
+PATRON
+COURSE COORDINATORS 
+ADDRESS FOR 
+CORRESPONDENCE
+Dr. Vinod K. Singh, Director MANIT, 
+Bhopal
+Dr. Pramod Kumar Jain, Director, 
+IIITDM, Jabalpur
+MANIT, BHOPAL
+Dr. R.K. Nema, Professor
+rk_nema@yahoo.com, (M): 9425376497 
+Dr. Shailendra Jain, Professor 
+sjain68@gmail.com, (M): 94065 40720 
+Dr. Savita Nema, Professor & Head
+s_nema@yahoo.com, (M): 9425607497
+Dr. Pankaj Swarnkar, Assistant Professor
+p_swarnkar@yahoo.co.in (M): 9754129339
+IIITDM, JABALPUR
+Dr. P. N. Kondekar, Professor 
+pnkondekar@gmail.com, (M): 09425805445
+Dr. R. K. Nema, 
+Professor
+Department of Electrical Engineering,    
+MANIT Bhopal – 462 003 (M.P.)
+Ph: 0755 4051400, 4051406
+0755 4051410, 4051417.   
+Note : All post/email correspondence must be 
+addressed with the subject “APEDEC 2017”
+ABOUT MANIT BHOPAL
+About Electronics & ICT 
+Academy, IIITDM Jabalpur
+ELIGIBILITY
+Maulana Azad National Institute of Technology 
+(MANIT), Bhopal is an Institute of National 
+Importance, formerly known as Maulana Azad 
+College of Technology (MACT). The Department of 
+Electrical Engineering offers two M.Tech. courses, 
+one in Electrical Drives and other in Power System. 
+It also offers Doctoral programs leading to PhD 
+degree. The Department has well developed 
+laboratories and state of art CAD lab. 
+Bhopal, the capital of Madhya Pradesh, is also 
+known as city of lakes. It is well connected to all 
+parts of the country by rail and air. The institute is 
+about 9 km from Bhopal railway station, and 07 km 
+from Habibganj station. 
+Department of Electronics and Information 
+Technology, Government of India has instituted 
+seven Electronics and ICT Academies with one 
+academy at PDPM, IIITDM Jabalpur with the 
+primary objective of preparing manpower for two 
+important missions -'Digital India' and 'Make in 
+India'. The academy aims at scalable training 
+programmes in niche areas of Electronics and ICT 
+for the development of required knowledge base, 
+skills and tools to unleash the talent of Indian 
+population. In addition to the faculty development 
+programmes on fundamental and advanced 
+topics, the Academy conducts customized training 
+programmes for corporate sector and research 
+promotion workshops in emerging areas. The 
+Academy is envisioned to become a central hub of 
+activities on training, research, consultancy work 
+and entrepreneurship programmes.
+Faculty from degree level academic 
+institutions, in Electrical, Electronics & 
+Communication, Electrical & Electronics Engg. are 
+eligible to attend. Research Scholars/M.Tech 
+students may also be considered subjected to 
+seats availability. Participants from Govt. 
+organizations Industry, and PSU may also apply.
+TITUTS EN  I O L F A TN ECOI HT NA ON LD OA GZ YA  - A BN HA OL PU AA LM
+A P E
+De C
+APEDEC-2017
+dvances in ower lectronics
+vices, onverters and Digital 
+Controllers
+July 03-07, 2017
+Under Electronics and ICT Academy
+An Initiative of 
+Ministry of Electronics and Information Technology
+Government of India
+Organised By
+DEPARTMENT OF ELECTRICAL ENGINEERING
+Maulana Azad National Institute of 
+Technology Bhopal – 462 003
+         Ph. : 0755-2671416, 2670417
+Fax: 0755-2671428, 2670562
+www.manit.ac.in
+&
+Indian Institute of Information 
+Technology, Design and Manufacturing 
+Dumna Airport Road, Jabalpur
+Tel: +91-761-2632 044, 2632696 
+Email: academyjbp@gmail.com
+      
+  
+FACULTY DEVELOPMENT PROGRAM
+
+--- PAGE BREAK ---
+
+CONTENT
+The major topics covered in  the FDP  are :
+lPower Devices Basics: VDMOS and Silicon 
+Limit, Bipolar vs MOS power devices.
+l? Breaking Si limit using Super Junction, R  and on
+Voltage breakdown relationship.
+l? SJ Mosfet and its Application, SiC switches and 
+its applications. 
+l? Converter Basics & Ancillary Issues: Driver 
+Circuit and Snubber Circuit Design.
+l? PWM Converters: Principle, Design and 
+applications.
+l? High Power Factor Converters and Multilevel 
+Inverters.
+l? Switched Mode DC-DC Converters. 
+l? Controller Design of DC-DC Converters.
+l? Modeling & Simulation of Power Electronics 
+Converters. 
+l? Power Converters in Electrical Drives and 
+Consumer electronics Applications. 
+l? Microcontroller and DSPs Application in Power 
+Electronics Converters.
+l? Laboratory Exercise and Practice.
+Experts are mainly drawn from organising 
+Institution MANIT and IIITDM. In addition, 
+expert shall also be invited from IITs / NITs / 
+IIITs / IIITDMs and other reputed institutions / 
+industries.
+ABOUT THE FACULTY
+Participants Registration 
+Faculty of  Academic Rs. 1500/-
+Research Scholar Rs. 1000/-
+Industries/PSU and other Rs. 5000/-
+organizations
+Category Fees
+institutes 
+INTRODUCTION
+ACCOMMODATION AND TA/DA
+HOW TO APPLY 
+Development of Power Semiconductor Devices 
+and Microelectronic Technology has revolutionized 
+the applications in Electrical and Electronics 
+Engineering with the focus on Smooth Control & 
+Improved Efficiency. In recent years, Power 
+Electronic converters are widely employed to 
+control flow of power to almost all types of 
+electrical and electronics appliances ranging from 
+few watts to MWs. With this widespread use of 
+power electronics a one week short term training 
+program is proposed with following objectives :
+l? To apprise participants with conventional and 
+advanced power semiconductor devices and 
+converters.
+l? To develop knowledge, and skill for simulation 
+and design of Power Electronics Converter and 
+Controller by selecting suitable power devices 
+and driver and ancillary circuits for a given 
+application.
+l? To develop modeling and simulation skill for 
+power electronics design.
+Limited accommodation for participants 
+shall be arranged in Institute's Guest house/ 
+hostels on advance request on chargeable 
+basis.
+Apply online through link http://bit.ly/2oXFP7Q 
+After receiving provisional confirmation, send 
+duly completed registration form along with 
+DD for registration fee drawn in favor of 
+"Director MANIT, Bhopal" to the Course 
+Coordinators. Participation will be confirmed 
+only after receipt of registration form along with 
+DD of applicable Fees. The last date of 
+submitting the Registration form is 28 June 
+2017.
+Name: _________________________________
+Designation:  ____________________________  
+Qualification:  ____________________________
+Organization: ____________________________
+_______________________________________
+Teaching Experience:  _____________________
+Mailing Address: _________________________   
+_______________________________________
+Phone : ________________________________
+Email: _________________________________   
+Payment Details
+Signature of Applicant
+Date: .................          Signature of Sponsoring
+Authority with seal 
+REGISTRATION FORM
+FACULTY DEVELOPMENT 
+PROGRAM
+A P E
+De C
+APEDEC-2017
+dvances in ower lectronics
+vices, onverters and Digital 
+Controllers
+July 03-07, 2017
+   
+ 
+Bank DD No.& Date Amount
+The Course fees include course material 
+working lunch and snacks. 
+COURSE FEES

@@ -1,0 +1,23 @@
+{
+  "id": "page-fdd07883b165",
+  "title": "Sign in - Google Accounts",
+  "url": "https://jagrati.iiitdmj.ac.in/oauth/login/google-oauth2/",
+  "source_page": "https://jagrati.iiitdmj.ac.in/accounts/login/",
+  "source_domain": "jagrati.iiitdmj.ac.in",
+  "source_type": "html",
+  "category": "cells",
+  "subcategory": "student-bodies",
+  "local_path": "data/pages/fdd07883b165.json",
+  "text_path": "data/pages/fdd07883b165.txt",
+  "html_path": "data/pages/fdd07883b165.html",
+  "content_type": "text/html",
+  "file_hash": "62d821b71b663fdf3583d4884fb3336cf87cb368e561bf4b2eee355b82417f72",
+  "character_count": 163,
+  "language": "en",
+  "published_date": null,
+  "effective_from": null,
+  "academic_year": null,
+  "version": null,
+  "status": "current",
+  "retrieved_at": "2026-08-29T13:07:25.492806+00:00"
+}

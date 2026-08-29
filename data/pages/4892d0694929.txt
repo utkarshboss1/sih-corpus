@@ -1,0 +1,180 @@
+Title: deLogic Lab
+URL: http://delogic.iiitdmj.ac.in/projects.html
+Category: examinations/exam-rules
+Status: historical
+
+deLogic Lab
+Since its inception, deLOGIC Lab had close affinity to industrial research. In order to realize the core philosophies behind deLOGIC Lab, various government and industry funded projects are undertaken.
+Research Projects
+Consultancy Projects
+Ongoing
+Development of low weight nanostructured Functionally Graded Materials for high strength applications by hybrid asymmetric rolling and incremental forming methods
+Funding Agency:
+DST-RSF
+Grant:
+Rs. 47.73 lakhs
+Period:
+36 months [Sanctioned in 2022]
+Development of Low - Cost 3D Printing Technology for Personalized Nutritious Food Preparation
+Funding Agency:
+SERB - CRG
+Grant:
+Rs. 38.61 Lakhs
+Period:
+36 months [Sanctioned on 28 February 2023]
+Additive Manufacturing and Internet of Things based flexible Healthcare and effective Pandemic Management
+Funding Agency:
+DST-NSTMIS
+Grant:
+Rs. 26.59 lakhs
+Period:
+36 months [Sanctioned on 23 January 2023]
+Portable and Minimally invasive Device to treat Pneumothorax, Hydropneumothorax and Hemothorax
+Funding Agency:
+BIRAC
+Grant:
+Rs. 47.37 lakhs
+Period:
+36 months [Sanctioned on 27 January 2023]
+Center for Excellence in the field of Smart Manufacturing and Condition Monitoring (FIST Engineering Sciences Level I Project)
+Funding Agency:
+DST (FIST Scheme)
+Grant:
+Rs. 194.4 Lakhs
+Period:
+2018 to 2023
+Completed
+Scale effect approach to evaluate the erosion mechanism and performance features in micro abrasive water jet machining process: A study of new approach based on process parameters and materials microstructures
+Funding Agency:
+SERB TARE
+Grant:
+Rs. 18.30 lakhs
+Period:
+36 months [Sanctioned on 18 November 2020]
+Numerical modeling and development of new methods for hybrid metal forming of complex parts of ultra-high strength (UHS) materials
+Funding Agency:
+DST-RFBR
+Grant:
+Rs. 19.644 Lakhs
+Period:
+2019 to 2021
+Development of Induction-Conduction Based Material Deposition System for Metal Additive Manufacturing
+Funding Agency:
+DST-AMT
+Grant:
+Rs. 42.34 Lakhs
+Period:
+2018 to 2021
+Development of Adaptive Double Sided Incremental Forming Process for Dieless Manufacturing
+Funding Agency:
+IMPRINT-India (MHRD, DHI)
+Grant:
+Rs. 247.72 lakhs
+Period:
+2017 to 2022
+Development of Induction-Conduction Based Material Deposition System for Metal Additive Manufacturing
+Funding Agency:
+Advanced Manufacturing Technology (AMT) Program
+Grant:
+Rs. 42.34 lakhs
+Period:
+2018 to 2022
+Numerical modeling and development of new methods for hybrid metal forming of complex parts of ultra-high strength (UHS) materials
+Funding Agency:
+DST-RFBR
+Grant:
+Rs. 19.64 lakhs
+Period:
+2019 to 2021
+In-process monitoring of Stamping Process of a thin plate
+Funding Agency:
+DST-JSPS
+Grant:
+Rs. 8.76 lakhs
+Period:
+June 2017 to June 2019
+Design of a Frugal Laundry Solution
+Funding Agency:
+DST-JSPS
+Grant:
+Rs. 2.99 lakhs
+Period:
+June 2017 to June 2019
+Process Development for the Fabrication of Free Form Components through Incremental Sheet Forming
+Funding Agency:
+BRNS/DAE
+Grant:
+Rs. 87.83 Lakhs
+Period:
+November 2012 to December 2017
+Development of Additive-Subtractive Integrated RP System for Improved Part Quality
+Funding Agency:
+DST
+Grant:
+Rs. 19.50 Lakhs
+Duration:
+2014 to 2017
+Design of Stove / Chulha for Rural Masses of India
+Funding Agency:
+MSMEs Design Clinic
+Grant:
+Rs. 1.5 Lakhs
+Duration:
+4 Months
+Development of a micro pump with NEMS sensing function for an automatic blood collecting and measurement system
+Funding Agency:
+DST-JSPS
+Grant:
+Rs. 4.38 Lakhs
+Duration:
+2 Years
+Geometric Modeling, Analysis and Design for Generic Definitions of Custom-Engineered Cutting Tools
+Funding Agency:
+DST
+Grant:
+Rs. 25.26 Lakhs
+Duration:
+4 Years
+Development of Virtual Laboratory on Automated systems (Mechatronics)
+Funding Agency:
+MHRD
+Grant:
+Rs. 41 Lakhs
+Duration:
+April 2010 to October 2013
+Development of Virtual Laboratory on Manufacturing
+Funding Agency:
+DST
+Grant:
+Rs. 41 Lakhs
+Duration:
+April 2010 to October 2013
+Geometric Modeling of Cutting Tools using Reverse Engineering
+Funding Agency:
+DST
+Grant:
+Rs. 11 Lakhs
+Duration:
+2000 to 2003
+Integration of Design and Analysis Phase in Product Development Cycle
+Funding Agency:
+MHRD
+Grant:
+Rs. 15 Lakhs
+Duration:
+NA
+Development of Integrated CAD/CAM Lab at N.I.T. Kurukshetra
+Funding Agency:
+World Bank(TECHAID IV)
+Grant:
+NA
+Duration:
+NA
+Tracking and Analysis of Metro Bus Service of Jabalpur City Transport Services Ltd. (JCTSL)
+Funding Agency:
+District Administration, Jabalpur
+Grant:
+Rs. 1.5 Lakhs
+Duration:
+2008-2009
+© 2022 deLOGIC Lab. All Rights Reserved.

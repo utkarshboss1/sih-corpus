@@ -1,0 +1,25 @@
+Title: deLogic Lab
+URL: http://delogic.iiitdmj.ac.in/research.html
+Category: research/research-projects
+Status: historical
+
+deLogic Lab
+Research Areas
+Ongoing Research
+CAD
+Reverse Engineering
+Heterogenous Modelling
+Computational Support to Product Design
+Advance Manufacturing
+Dieless Manufacturing
+Hybrid Manufacturing
+Additive Manufacturing
+Design
+Uncertainity in Design
+Universal Design
+Sustainable Design
+Knowledge based Engineering (KBE) in Design
+Smart Manufacturing
+Cyber-Physical System
+Industry 4.0
+© 2022 deLOGIC Lab. All Rights Reserved.

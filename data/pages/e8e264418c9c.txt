@@ -1,0 +1,99 @@
+Title: Electronics and ICT Academy - IIITDM Jabalpur
+URL: http://ict.iiitdmj.ac.in/fepa.html
+Category: calendars/academic-calendar
+Status: historical
+
+Electronics and ICT Academy - IIITDM Jabalpur
+Home
+Governance
+Programmes
+People
+States
+Contact Us
+Quick Links
+About Us
+About the Academy
+About IIITDM Jabalpur
+About Jabalpur
+Apply Online
+Important Information for all courses
+Job Openings
+Our Partners
+IIITM Gwalior
+IIT Indore
+MANIT Bhopal
+Accommodation
+All the selected participants will be provided boarding & lodging in the institute premise on nominal charges (as mentioned in the table). No Travelling allowance will be paid by the Academy.
+Finite Element Practice and Applications
+October 31 to November 04, 2017
+Download Schedule
+Download Brochure
+Apply Online
+Course objectives:
+This course is designed to provide training on basics of Finite  Element Method (FEM) and its implementation using ANSYS and  MATLAB. It is a practice oriented course where the participants  will be exposed to case studies and some recent trends in  applications of FEM.
+Aim of the course is to enable the participants understand how  to apply the FEM in obtaining approximate solutions to the  boundary value problems. Starting with the basic principles of  FEM, the course will cover finite element construction,  convergence, and different types of finite elements suitable for a  variety of applications.
+Lab sessions will be conducted to train the participants on  MATLAB PDE tool box and FEM software package ANSYS.
+Course Content:
+Finite Element for 1D:
+Linear  bar element, Quadratic bar element, Concept of stiffness matrix, Steps in  finite element formulation: elements, assembly, boundary condition, solution,  Need for higher order elements, Convergence through examples.
+Finite Element for 2D:
+Weighted  residual method, Beam element, CST element, 4 and 8 noded quadrilateral  element, Lagrangian and serendipity family, Isoparametric elements, Full,  selective and reduced integration, Some case studies.
+3D solid element:
+Tetrahedral  and hexahedral elements, Some case studies.
+Thermal Analysis: Transient  analysis, Solution of heat transfer problems, Some case studies.
+Dynamic Analysis:
+Modal  analysis, Eigen values and Eigen vectors, Practice sessions on modal, harmonic  and transient analysis.
+Nonlinear and Multiphysics  applications:
+Nonlinear finite elements and applications.
+Lab sessions will be conducted  for each of the units using industry standard FEA software package ANSYS and  MATLAB tool box.
+Resource Persons:
+Prof.  Puneet Mahajan
+Professor,  IIT Delhi
+Prof.  Aparajita Ojha
+Professor,  PDPM IIITDM Jabalpur
+Prof.  Vijay Kumar Gupta
+Professor,  PDPM IIITDM Jabalpur
+Dr.  Gautam Dutta
+,
+Associate  Professor, PDPM IIITDM Jabalpur
+Dr.  Sundararajan, Natarajan
+Assistant  Professor, IIT Madras
+Dr.  Shivdayal Patel
+Assistant  Professor, PDPM IIITDM Jabalpur
+Mr.  Kumar Kartikeya
+ANSYS India Ltd., Pune
+Who can attend:
+Programme is open to faculty from  all the colleges and universities preferably from the states of M.P.,  Chhattisgarh, and Maharashtra. Industry personnel working in the  concerned/allied discipline may also apply. Limited seats are available for  research scholars.
+How to apply :
+Online: The participants may log  on to the website ict.iiitdmj.ac.in and fill up the application form selecting  the name of the course.
+You may also send scanned copy of  your completed application form to academyiiitdmj@gmail.com. Application format  may be downloaded from the website (Also given in this brochure). Print out of  the filled in application form duly endorsed by the forwarding authority and a  demand draft of applicable amount (as given below) in favour of
+'Electronics  and ICT Academy, IIITDMJ'
+payable at Jabalpur may be sent to the  address given below. No Traveling Allowance will be paid by the Academy.
+Important Dates:
+Last Date of Online Registration:
+August 10, 2017
+October 13, 2017
+Spot Registration also available  if seats are available.
+Course Dates: October 31 to November 04, 2017
+Registration Fee:
+Academic : Gen./OBC) Rs. 500/-  (ST/SC)
+Industry : Rs. 5000/-
+(includes course material + lunch  + tea)
+Accommodation charges (if  needed):
+Rs. 1000/- (includes breakfast +  dinner)
+Course Coordinators:
+Prof. Vijay Kumar Gupta
+Email:
+vkgupta@iiitdmj.ac.in
+Prof. Aparajita Ojha
+Email:
+aojha@iiitdmj.ac.in
+Website: ict.iiitdmj.ac.in
+Contact us:
+Electronics and ICT Academy
+PDPM Indian Institute of  Information Technology,
+Design and Manufacturing,  Jabalpur,
+Dumna Airport Road, Jabalpur  482005
+academyiiitdmj@gmail.com
+Website: ict.iiitdmj.ac.in
+Copyright © ict.iiitdmj.ac.in
